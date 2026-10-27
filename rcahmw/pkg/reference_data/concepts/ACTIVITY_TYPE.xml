@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+
+<!-- Add survey types to FISH Event Types thesaurus -->
+
+<skos:ConceptScheme rdf:about="http://localhost:8000/78b7e400-99dc-386c-a3d4-ba9e012dc3ed">
+    <dcterms:identifier xml:lang="en">{"id": "55fe0335-e055-4a01-a73b-ec7adb21dedc", "value": "http://purl.org/heritagedata/schemes/agl_et"}</dcterms:identifier>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/d34af480-0815-37f7-818d-cd14dde404f2"/>
+</skos:ConceptScheme>
+
+<skos:Concept rdf:about="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4">
+    <skos:prefLabel xml:lang="en">{"id": "1c9fca74-95f1-437d-8ae2-0a83046c99c1", "value": "Metric Survey"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/78b7e400-99dc-386c-a3d4-ba9e012dc3ed"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f23981b-46e1-3643-a3dd-748716563d76"/>
+</skos:Concept>
+
+<skos:Concept rdf:about="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6">
+    <skos:prefLabel xml:lang="en">{"id": "247e3214-ed79-4a82-8cf0-4a72cce0183d", "value": "360 Degree Photographic Survey"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/78b7e400-99dc-386c-a3d4-ba9e012dc3ed"/>
+    <skos:broader rdf:resource="http://localhost:8000/9cd94279-bd17-3389-a16a-d1c20f2775a9"/>
+</skos:Concept>
+
+<skos:Collection rdf:about="http://localhost:8000/2953436b-3673-40e8-a521-ab34801800db">
+
+    <!-- Non Intrusive Event -->
+    <skos:member>
+        <skos:Concept rdf:about="http://localhost:8000/d34af480-0815-37f7-818d-cd14dde404f2">
+            <!-- Survey -->
+            <skos:member>
+                <skos:Concept rdf:about="http://localhost:8000/8f23981b-46e1-3643-a3dd-748716563d76">
+                    <skos:member rdf:resource="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4"/>
+                    <!-- Photographic Survey -->
+                    <skos:member>
+                        <skos:Concept rdf:about="http://localhost:8000/9cd94279-bd17-3389-a16a-d1c20f2775a9">
+                            <skos:member rdf:resource="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6"/>
+                        </skos:Concept>
+                    </skos:member>
+                </skos:Concept>
+            </skos:member>
+        </skos:Concept>
+    </skos:member>
+
+</skos:Collection>
+
+</rdf:RDF>
