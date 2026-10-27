@@ -4,36 +4,39 @@
   xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
-  <skos:Concept rdf:about="http://localhost:8000/56aa2e6e-0a14-4d8b-881f-f2c4ce422ab0">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="http://localhost:8000/5127b828-6183-4795-a8b8-0d1ccafcbc5d">
-        <dcterms:title xml:lang="en">{"id": "4468fe1a-e8cb-4774-bbc7-a464194d9534", "value": "Pew Type"}</dcterms:title>
-        <skos:hasTopConcept rdf:resource="http://localhost:8000/84c2da7b-3a83-455b-be61-4f268e5ebbf3"/>
-        <skos:hasTopConcept rdf:resource="http://localhost:8000/212a8008-43e6-47eb-b9eb-d4fc72c597d1"/>
-        <skos:hasTopConcept rdf:resource="http://localhost:8000/56aa2e6e-0a14-4d8b-881f-f2c4ce422ab0"/>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">{"id": "f5e1d609-dda9-4555-a8c4-1fbe7e8d6461", "value": "Chairs"}</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="http://localhost:8000/212a8008-43e6-47eb-b9eb-d4fc72c597d1">
-    <skos:inScheme rdf:resource="http://localhost:8000/5127b828-6183-4795-a8b8-0d1ccafcbc5d"/>
-    <skos:prefLabel xml:lang="en">{"id": "e9b0f80a-327f-4471-b306-06be73854f94", "value": "Bench"}</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="http://localhost:8000/84c2da7b-3a83-455b-be61-4f268e5ebbf3">
-    <skos:inScheme rdf:resource="http://localhost:8000/5127b828-6183-4795-a8b8-0d1ccafcbc5d"/>
-    <skos:prefLabel xml:lang="en">{"id": "79e8124c-e382-4e9f-9810-2ed66be40938", "value": "Box"}</skos:prefLabel>
-  </skos:Concept>
 
-  <skos:Collection rdf:about="http://localhost:8000/347ded4a-e5e7-44b1-b8a5-ad84fcfbb129">
-    <skos:prefLabel xml:lang="en">{"id": "58df512b-09d5-48ff-af1a-afb29f492bec", "value": "Pew Type"}</skos:prefLabel>
+<!-- Add chairs to FISH Components thesaurus as a subtype of Pew (Bench Pew and Box Pew already exist) -->
+
+<skos:ConceptScheme rdf:about="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8">
+    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://www.archesproject.org/488e13fb-62d5-3943-a915-dfa4187fe8e8"}</dcterms:identifier>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7"/>
+</skos:ConceptScheme>
+
+<skos:Concept rdf:about="http://localhost:8000/56aa2e6e-0a14-4d8b-881f-f2c4ce422ab0">
+    <skos:prefLabel xml:lang="en">{"id": "f5e1d609-dda9-4555-a8c4-1fbe7e8d6461", "value": "Chairs"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
+    <skos:broader rdf:resource="http://localhost:8000/d3174bd2-5856-34ef-9f48-671fb1cf1306"/>
+</skos:Concept>
+
+<skos:Collection rdf:about="http://localhost:8000/1a161d2b-5887-4ad2-800e-ffa073f3b2bd">
+
+    <!-- Fixtures And Fittings -->
     <skos:member>
-    <skos:Concept rdf:about="http://localhost:8000/84c2da7b-3a83-455b-be61-4f268e5ebbf3"/>
+        <skos:Concept rdf:about="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7">
+            <!-- Seat -->
+            <skos:member>
+                <skos:Concept rdf:about="http://localhost:8000/c6de64af-8ed7-3e55-a7ef-fc02b86834cd">
+                    <!-- Pew -->
+                    <skos:member>
+                        <skos:Concept rdf:about="http://localhost:8000/d3174bd2-5856-34ef-9f48-671fb1cf1306">
+                            <skos:member rdf:resource="http://localhost:8000/56aa2e6e-0a14-4d8b-881f-f2c4ce422ab0"/>
+                        </skos:Concept>
+                    </skos:member>
+                </skos:Concept>
+            </skos:member>
+        </skos:Concept>
     </skos:member>
-    <skos:member>
-    <skos:Concept rdf:about="http://localhost:8000/56aa2e6e-0a14-4d8b-881f-f2c4ce422ab0"/>
-    </skos:member>
-    <skos:member>
-    <skos:Concept rdf:about="http://localhost:8000/212a8008-43e6-47eb-b9eb-d4fc72c597d1"/>
-    </skos:member>
-  </skos:Collection>
+
+</skos:Collection>
+
 </rdf:RDF>
