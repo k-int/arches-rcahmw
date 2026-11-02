@@ -16,6 +16,18 @@
                 <skos:Concept rdf:about="http://localhost:8000/91a80f08-2834-4d6e-a839-1a1edf5ba605">
                     <skos:prefLabel xml:lang="en">{"id": "ad5d8355-a8b0-4a10-bfda-28356faf4794", "value": "Capacity"}</skos:prefLabel>
                     <skos:inScheme rdf:resource="http://localhost:8000/a36a2686-a809-4195-9c5d-b578a1a51508"/>
+                    <skos:narrower>
+                        <skos:Concept rdf:about="http://localhost:8000/a061884a-ee95-4d15-8fb1-4c9ee20cd2f8">
+                            <skos:prefLabel xml:lang="en">{"id": "04b47c8e-c808-45f8-a694-50a9783d5619", "value": "Capacity (Seated)"}</skos:prefLabel>
+                            <skos:inScheme rdf:resource="http://localhost:8000/a36a2686-a809-4195-9c5d-b578a1a51508"/>
+                        </skos:Concept>
+                    </skos:narrower>
+                    <skos:narrower>
+                        <skos:Concept rdf:about="http://localhost:8000/b1f5a87b-cf9a-47e4-a49c-25b1e9dbd448">
+                            <skos:prefLabel xml:lang="en">{"id": "c1f8e605-dbd3-49d1-91f0-3b82bbda2486", "value": "Capacity (Standing)"}</skos:prefLabel>
+                            <skos:inScheme rdf:resource="http://localhost:8000/a36a2686-a809-4195-9c5d-b578a1a51508"/>
+                        </skos:Concept>
+                    </skos:narrower>
                 </skos:Concept>
             </skos:hasTopConcept>
 
@@ -41,7 +53,10 @@
                     <skos:Concept rdf:about="http://localhost:8000/ab9b8d15-2711-421c-8aa2-38dd63f0c03d"/>
                 </skos:member>
                 <skos:member>
-                    <skos:Concept rdf:about="http://localhost:8000/91a80f08-2834-4d6e-a839-1a1edf5ba605"/>
+                    <skos:Concept rdf:about="http://localhost:8000/91a80f08-2834-4d6e-a839-1a1edf5ba605">
+                        <skos:member rdf:resource="http://localhost:8000/a061884a-ee95-4d15-8fb1-4c9ee20cd2f8"/>
+                        <skos:member rdf:resource="http://localhost:8000/b1f5a87b-cf9a-47e4-a49c-25b1e9dbd448"/>
+                    </skos:Concept>
                 </skos:member>
                 <skos:member>
                     <skos:Concept rdf:about="http://localhost:8000/d9f2a08c-f08c-44ef-bc75-524a166d11d9"/>
