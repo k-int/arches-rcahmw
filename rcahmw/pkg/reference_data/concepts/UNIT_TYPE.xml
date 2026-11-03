@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
 
-    <dcterms:identifier xml:lang="en">{"id": "6aec6e02-6973-4a65-9032-76e3fe190469", "value": "http://www.archesproject.org/b3612595-fdad-48e0-a0ff-b380685aa6f3"}</dcterms:identifier>
-
     <skos:ConceptScheme rdf:about="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3">
         <dcterms:identifier xml:lang="en">{"id": "6aec6e02-6973-4a65-9032-76e3fe190469", "value": "http://www.archesproject.org/b3612595-fdad-48e0-a0ff-b380685aa6f3"}</dcterms:identifier>
         <skos:hasTopConcept rdf:resource="http://localhost:8000/e4cad321-5269-4f63-b8bd-68c77ab1daf7"/>
