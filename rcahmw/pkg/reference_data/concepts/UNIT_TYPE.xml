@@ -9,20 +9,20 @@
     </skos:ConceptScheme>
 
     <skos:Concept rdf:about="http://localhost:8000/e4cad321-5269-4f63-b8bd-68c77ab1daf7">
-        <skos:prefLabel xml:lang="en">Currencies</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "47b6fe80-f8f8-46d4-a760-291f1a40ccf5", "value": "Currencies"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3"/>
         <skos:topConceptOf rdf:resource="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3"/>
         <skos:narrower rdf:resource="http://localhost:8000/47b1e453-bb56-451d-8cda-fdcda0826818"/>
     </skos:Concept>
 
     <skos:Concept rdf:about="http://localhost:8000/47b1e453-bb56-451d-8cda-fdcda0826818">
-        <skos:prefLabel xml:lang="en">Pound Sterling (GBP)</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "8186b8c2-45ed-4f88-9821-5e996edb30b5", "value": "Pound Sterling (GBP)"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3"/>
         <skos:broader rdf:resource="http://localhost:8000/e4cad321-5269-4f63-b8bd-68c77ab1daf7"/>
     </skos:Concept>
 
     <skos:Concept rdf:about="http://localhost:8000/27e6511b-004d-4164-8648-c9e257c51bda">
-        <skos:prefLabel xml:lang="en">People</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">{"id": "4389b8fa-9c83-47fd-b37b-8298dbcc9c35", "value": "People"}</skos:prefLabel>
         <skos:inScheme rdf:resource="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3"/>
         <skos:topConceptOf rdf:resource="http://localhost:8000/b3612595-fdad-48e0-a0ff-b380685aa6f3"/>
     </skos:Concept>
