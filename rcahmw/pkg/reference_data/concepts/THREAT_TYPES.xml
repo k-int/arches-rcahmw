@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7">
+    <dcterms:title xml:lang="en">{"id": "688d3d13-155b-41cd-911b-95d0b144b51d", "value": "HEDS Threat Type"}</dcterms:title>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "63b56a14-8b66-4ed0-88f2-d6ecb84b6f48", "value": "ANTI-SOCIAL BEHAVIOUR"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/036b208f-308d-4ddb-b619-417f5b6f9889">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d7105703-820a-4c2b-9ae6-0521e41dcb82", "value": "FLY-POSTING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "8d5a9040-a990-4157-b97d-51e7ae91edd8", "value": "GOSOD POSTERI'N ANGHYFREITHLON"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "13b57e1c-e40c-4ebc-8e81-4a2cba800ce7", "value": "The illegal application of promotional materials to historic surfaces"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:broader rdf:resource="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/60341ce5-9411-4c54-9b85-c567942415ff">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "34ade2bb-7aa5-47d6-a6be-861cad182168", "value": "FLY-TIPPING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7efce041-bc00-4b3a-ba05-487ed37a6f71", "value": "TIPIO SBWRIEL YN ANGHYFREITHLON"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f2d9d813-0c2d-4864-832f-cf3f948021e2", "value": "The illegal dumping of waste"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:broader rdf:resource="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/12197053-1a6f-4a8f-8e0d-271930b44b61">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "3fff4315-dfa0-4834-a480-84ee641c8399", "value": "LITTERING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e021c32b-2080-4f41-8ad3-16b06133c325", "value": "TAFLU SBWRIEL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "033593e3-902c-4f98-b466-fcf29b4b8c95", "value": "The accumulation of litter damaging archaeological features and deposits."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:broader rdf:resource="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3b74164e-8958-4fca-aa18-f7d74ab4af01">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "7284bdb4-beb0-405e-bbc3-35cad4b17b49", "value": "PUBLIC DEFECATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "599262be-47bc-4333-9057-171bc37d7ece", "value": "GWNEUD BAW'N GYHOEDDUS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5b503269-585e-4625-922c-a6a5c8ea6016", "value": "Damage caused to historic spaces and surfaces by public defecation."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/501946b4-f8c2-471b-89bb-3141d68207b1">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "5884cdc9-2ab1-4bfd-bce7-407fc91896f0", "value": "PUBLIC URINATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "55cb329d-6143-41c4-abaf-ea05cff2ae74", "value": "PASIO D\u0174R YN GYHOEDDUS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "048dd61b-a19e-4473-a25f-7d70f944f583", "value": "Damage caused to historic spaces and surfaces by public urination."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/368be467-be1f-46e0-9434-b2a6db42171c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "2071e042-7ab0-4747-a556-adc480855a69", "value": "THEFT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0adedff8-4a03-414c-95cb-80cbb1cf2e30", "value": "DWYN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8bf48cb3-ea38-4f8a-b9a0-b31176f79f77", "value": "Theft of materials such as stone or metal impacting on structures; theft of other portable items impacting on the integrity of the site e.g. Nighthawking"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:broader rdf:resource="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a9b122e8-817a-4104-8221-6b41f205e05f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "8430a035-2703-45e0-96a1-fba667d937fa", "value": "VANDALISM"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "213d1696-08a5-4f32-8e1f-9c3ffb3616d8", "value": "FANDALIAETH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "24e4ed26-b035-447d-ad3c-ec91949fd2ce", "value": "Deliberate damage caused by humans. Term related to GRAFFITI and narrow term of anti-social behaviour."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "00f7a9a9-b318-4ad5-ac92-ae90ab331198", "value": "ASSET MANAGEMENT"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/902bc2d9-3966-4cdc-9b6d-c167733cb315">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "e7c9d864-cf0a-4c3d-a994-7ffcc08d25b3", "value": "ADAPTIVE RE-USE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "de1b8188-771b-4e4c-bc16-9f172cf86ea1", "value": "AILDDEFNYDDIO\u2019N ADDASOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9424f266-6157-4eea-82e4-3b69d4e6f385", "value": "The reusing of an older structure for a new function or purpose. Extensive restoration of the interior and exterior may be involved, e.g. the conversion of a warehouse into apartments. Related term to CONVERSION; ALTERATION; DEVELOPMENT; AGRICULTURAL RE-USE. Use specific term where known."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5f11cef7-9fd9-4bcd-b55e-33b640b7abde">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "bff51773-278c-4997-ba14-5f4ed455ad63", "value": "AGRICULTURAL RE-USE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b8d4efad-80fb-428e-b11e-9e9b0f15f701", "value": "AILDDEFNYDDIO\u2019N AMAETHYDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5cf210d9-3c7f-4d9b-9f85-d2cfd5c23e8a", "value": "Re-use of feature for agricultural purposes e.g. using a former domestic/religious (etc.) building to store agricultural materials or shelter cattle."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "b35b4fe2-bef1-4c25-a5a7-0b4e4485ae48", "value": "ALTERATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "55feea7c-659f-4b32-8f67-290b1f6e650d", "value": "NEWID"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8c76bcb4-1bea-4733-9685-bcdd02bc04aa", "value": "Work intended to change the function and/or appearance of an historic asset."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7936ee4d-c2f3-4487-9166-0475624d077f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "de329353-0942-4a8d-a05a-c11fabe40a67", "value": "CONVERSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a27fde01-5a0f-4cb1-9741-47635b26faf8", "value": "ADDASU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a2b94d47-7fdd-406d-87fe-9e60845b32d8", "value": "The practice of changing the number of units or creating new units within an existing residential or other structure. Narrow term of DEVELOPMENT and related term to ALTERATION."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/54d87e26-65ca-47df-b5f2-937105f77384">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "dd683e43-12ac-4827-82c3-1a9a9d7141ba", "value": "REDECORATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7ceec523-5f70-49ce-91fb-6766a01845ce", "value": "AILADDURNO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "92b00145-9b2c-44b3-b9d7-63533dbbf7dc", "value": "Application of paint or other decorative textures to historic painted surfaces. Narrow term of ALTERATION"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/15707589-b9bf-42ee-9c54-5c540d838086">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "76ac449a-73fb-4bde-9cea-c34e8c1f420d", "value": "RETROFITTING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5a64d1cb-68c7-45c4-a0b6-ec77fa3d339e", "value": "\u00d4L-OSOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "08f87b20-c1c6-4d1c-93f7-3c0b8b14b9ab", "value": "The upgrading of an existing building to meet regulations or requirements, e.g. for health and safety, fire, or environment improvements such as insulation. Narrow term of ALTERATION"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5d13f782-a520-4d0f-9fdd-ab8490c9ab62">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f3a71865-0f06-4940-8815-7f9790e0be86", "value": "CLEANING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3a9e58b2-4c8b-461e-9431-9b98ade1aa09", "value": "GLANHAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a580f6e0-a233-4ee9-b0d1-4d5a5cd96b92", "value": "The impact of cleaning on historic assets, which although may be considered positive, can be undertaken using inappropriate methods and substances if guidance is not sought, causing damage to historic surfaces."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/bfa8d525-9524-46e4-99cd-3347cadc7a9a">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "e27a0bb6-cb1b-4c42-b1ba-9827cae0685d", "value": "DEMOLITION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b3aadcdf-aecf-4991-9dc7-28e65dc787c4", "value": "DYMCHWEL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2b8bccdc-0bed-45bd-bc82-b0ca6467b879", "value": "Defined in planning law as amounting to the pulling down of a building or monument so that it is destroyed completely or at least to a very significant extent."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2b76e5a3-b610-4a7f-89ce-9db3dac18020">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "dedebe0a-957b-4ab7-81a1-31bafed31f53", "value": "DESTRUCTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "43215f17-a904-4450-9e8e-08a61e2c3b89", "value": "DINISTRIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "76fa6e4e-c377-4536-88f1-ee70ad1de853", "value": "The action or process of causing so much damage to a heritage asset that it no longer exists or cannot be repaired."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/59e7895c-8f12-44be-a435-ad87c3a2e904">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "4a2ae3de-25cd-4951-a507-8bebe43356ca", "value": "DEVELOPMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a31a71c8-1cb5-44d7-afa1-1e14e74fc991", "value": "DATBLYGIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0294d170-aa5d-451d-b276-71991b5158da", "value": "General development which impacts upon heritage asset(s)."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/14ebe831-a4f5-46d7-8757-37a89606879a">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "771709c2-844f-4796-ae85-484563b0b788", "value": "REDEVELOPMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0107f0b2-b2fc-4322-a32d-7a93dfe54460", "value": "AILDDATBLYGIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9c3dc85b-2f49-4684-a6b6-c850cd0fb6ba", "value": "Unsympathetic redevelopment of an asset including redevelopment of industrial areas by demolishing and replacing buildings. Most likely to apply to standing buildings. Narrow term of DEVELOPMENT Related terms to ALTERATION; CONVERSION; ADAPTIVE RE-USE"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/59e7895c-8f12-44be-a435-ad87c3a2e904"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a3915b63-c087-4f48-bb5e-219468fca28f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "0ae87684-3fe9-4e2b-b927-3bd5b187ef8e", "value": "FENCING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5eb765a7-4f1d-4292-aa44-4e167e4bbe13", "value": "FFENSIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3b4b73e3-6220-47f9-8569-2f476df6485b", "value": "New or replacement fencing impacting upon an asset"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ca1166e7-01a3-4c17-8f47-8fe88f8d604d">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "da70c85a-fc35-4151-aef6-2a349aedc174", "value": "FLOODING OPERATIONS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0e0a4307-82f3-4c88-9a7b-1fd611b90521", "value": "GWEITHREDIADAU GORLIFO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f14156e0-2251-4f09-9edf-7a49eb57add1", "value": "The deliberate act of covering with water or another liquid or partially liquid surface."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/30fc27bb-790d-4bca-886d-a54dd5574e40">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "c58f6136-0a03-45cc-9210-c6e94ce3006d", "value": "HEDGEROW REMOVAL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "accb2a61-e25f-423d-a5c6-d1c421f1ac3e", "value": "GWAREDU GWRYCHOEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "fc27f7bc-6250-425b-8a35-569471fbee8c", "value": "The removal of hedgerows impacting on archaeological features and landscapes"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/099ce8b7-486f-4126-ab5c-2bed3831bb18">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "3fa04c76-2af1-4915-ae79-ddafdbe2744c", "value": "HORTICULTURE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fe6c050e-2ade-4b98-9bae-45960669bcda", "value": "GARDDWRIAETH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "02fd4a1f-d49e-42b9-affe-f2ffa429d784", "value": "Inappropriate horticultural practices"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/168b2cc4-2094-4bb0-a22a-32fea511566f">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "985c10f5-e341-4e80-8962-7ba42f4f0cdc", "value": "LANDSCAPING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3346a887-d44f-4b2f-9bfd-11614feee61f", "value": "TIRLUNIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f8ad28ef-941d-44dc-bc1a-f59f0dfcf711", "value": "The redesign of the landscape on or around a feature that usually involves earthmoving and the erection of structures"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d18b4968-847a-4a47-88cb-d35572cf56ed", "value": "NEGLECT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "137cd0ac-0bf9-406b-86da-1db7793bd9d7", "value": "ESGEULUSO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bddcf36d-c302-4c57-a8c3-f5227f4d78ff", "value": "A lack of maintenance, especially to built structures, causing damage. Use specific term, e.g. DERELICTION; WATER INGRESS; VEGETATION ENCROACHMENT"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/083760dc-f699-4a06-b23a-16beb6204d79">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "507859a8-193e-401e-932e-14906aaefca4", "value": "DERELICTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d21b966a-0502-42a4-a637-1a15b66d3b79", "value": "ADFEILIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cb36cc3f-bf79-4cfe-a15c-c7dc5a0b1cde", "value": "Falling into a state of dilapidation. Narrower term of NEGLECT"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/423a3c39-8957-4644-bea2-9fe97b7ded6c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "6075cfaa-3c08-4ac9-9ded-f73876b13ab9", "value": "ROT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a1cc01a8-cf74-4fa2-9735-a937115d20a9", "value": "PYDRU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9f4cf98c-f7b7-4f8f-9019-795e2b4e72a4", "value": "The decay or deterioration of organic structural elements to a building or monument. Narrow term of NEGLECT"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7d24d880-b123-4de7-86db-49961f836dfe">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "412ff681-8136-4e5b-9cfd-326071cdc986", "value": "RELOCATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "543c8401-a620-4789-a16f-06579bcfa4c8", "value": "ADLEOLI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0c6f3eba-421d-47df-97f6-126446b9e5ee", "value": "The physical relocation of an asset, e.g. to a visitor attraction"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/380249c5-102f-43c0-bfc7-f2ebb087f1d3">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "01a42d0a-eee6-49ed-9222-e9d43c2cc459", "value": "STONE ROBBING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "bd11d9f6-1ff0-4749-8849-8c05e625842f", "value": "DWYN MEINI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0f19abd8-31c5-4f7a-afcd-b47601c31f5d", "value": "Removal of stone from historic assets (generally a ruined building)"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/1b0d7b51-433f-4e7d-935f-de9fd71a8573">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "dd4279e3-ad83-40b7-b0c5-e32a2c7bcc69", "value": "STRUCTURAL COLLAPSE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5ca4f0f8-2dc9-488e-b69f-ee7cc56e27d6", "value": "STRWYTHUR AR FIN DISGYN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "184b08f3-91bd-4ad1-a7d1-401adaeead6b", "value": "The poor condition of a feature or structure either through neglect, or deliberate or accidental damage, has led it to being under threat from collapse."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dea0fb5a-35aa-48df-ad93-b62e19b12dc9">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "18c377d9-03c6-4342-a5ab-7672980cc1a5", "value": "UTILITIES INFRASTRUCTURE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "646a6e51-7bdd-431a-a0a7-668fa0455a15", "value": "SEILWAITH CYFLEUSTODAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ba00087a-ab18-4270-93ab-f04499c80831", "value": "The impact of energy, water and communications networks on a feature e.g. poles, cables, water mains etc"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dedb7675-c7cc-4a44-8500-c4e694977f3c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "a507264d-3884-459a-ae08-a1b45d27b2a9", "value": "VEGETATION ENCROACHMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a6ae21ea-3fc6-4f41-823b-e869faee3052", "value": "LLYSTYFIANT YN TRESMASU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1684fb47-f445-4724-b648-de98be25754d", "value": "Growth of vegetation impacting upon an archaeological feature e.g. bracken, reeds, scrub, tree roots"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c01e7e55-bf40-481f-a45a-dc9933d03ed2">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "40243783-1c7c-47f5-b0ca-f2cf0f75d632", "value": "VEGETATION ENCROACHMENT - BUILDING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "4ee66c03-aae4-433a-911d-52104a8c7ba4", "value": "LLYSTYFIANT YN TRESMASU - ADEILAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8fcf970c-8648-4f42-adbf-2ce2edeee645", "value": "Growth of vegetation impacting on a standing building"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/dedb7675-c7cc-4a44-8500-c4e694977f3c"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7de84dfb-37f0-440c-abf7-82479dd043c7">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "607228a1-a9b6-4c34-8430-53f649ffd711", "value": "WATER INGRESS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0fd87c22-0553-4311-bb3c-fcadcb10f363", "value": "D\u0174R YN DOD I MEWN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e670e969-b395-4cbc-8bee-d6a793f66945", "value": "The specific damage caused to a building by the ingress of water"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a6920fd2-f40f-42f6-be6f-8eec447d13cf">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "489690ae-4c8f-4def-81b7-28ed2afa39ad", "value": "WOODLAND"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "79ef4f96-705e-4aad-b734-cb90af8404f9", "value": "COETIR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2ef2040b-d7dd-4f9e-b055-129625da2749", "value": "The creation and management of woodland."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/96de952c-c501-421b-b3ef-e4e0dccadd47">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "968bc925-81f0-4e8c-99c7-3e2e23af8d00", "value": "UNMANAGED WOODLAND"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e83cebd8-79d5-4099-9846-e52a7716e3e5", "value": "COETIR NAS RHEOLIR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5c760ae8-1e44-4259-8a17-0bcfb55802dc", "value": "Unmanaged semi-natural/natural/planted woods"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/a6920fd2-f40f-42f6-be6f-8eec447d13cf"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "66b6e38b-cde8-4604-8fac-09b7ebcba5d2", "value": "ENVIRONMENTAL CRIME"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "885bb15d-317a-452e-8d96-5ed020abc0af", "value": "EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "85478d44-5639-4fef-b112-307484e1d669", "value": "ERYDU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2f09ff19-83b4-43de-8e2b-055bd5603545", "value": "The slow destruction or wearing away of features, usually caused by natural processes such as wind or water"}</skos:scopeNote>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/08c9685c-d9b5-4646-93d1-1a786429f955">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "4d1a1234-5a00-4641-a13b-03638260f51c", "value": "COASTAL MANAGEMENT PRACTICES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "4ab87898-07ae-4199-9c8a-e995f4a470e8", "value": "ARFERION RHEOLI ARFORDIROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "fe63c2db-5b43-4f1f-9a3a-df05f1d2c2c7", "value": "The creation and management of sea defences impacting on historic assets. This includes direct physical impact and the less obvious effect from changes to sediment removal and deposition."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/aa53b506-1875-4144-a153-fd3e41a84c9e">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "01a60fbf-91bc-4860-9d64-1149f380292b", "value": "NATURAL EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f881fe01-3c55-4e5d-bccd-480aee5369c1", "value": "ERYDU NATURIOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "be79ae65-db92-4b6f-b6fe-fd192a6e0b89", "value": "The slow destruction or wearing away of features, usually caused by natural processes such as wind or water. Use COASTAL EROSION if relevant"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a5c0a8dc-6823-4b89-b86c-bccaa27cdccb">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "fed0d325-e277-41bb-b7d8-39cff983e8e0", "value": "COASTAL EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "8e540648-3677-4bb4-8446-7ee1b882d78c", "value": "ERYDU ARFORDIROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ed72969f-7ce8-4b30-9e07-9f4640ee7223", "value": "Frequently catastrophic coastal erosion such as sudden collapse, landslide and burial or exposure of features. May be the result of extreme weather events. Narrower term of NATURAL EROSION."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/aa53b506-1875-4144-a153-fd3e41a84c9e"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f3c2b1b0-9d39-4ebb-809a-041286b24e7c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "ce892a58-ee59-47a2-b5c7-8d3f387b4caa", "value": "STOCK EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9a5304b7-f1df-430b-970a-f1f1f12b58ae", "value": "ERYDU OHERWYDD STOC"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c4dcb488-a174-41c6-b4f8-a986c699b203", "value": "Trampling of the feature by animals (usually sheep or cattle)"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9f5301f4-c446-456b-a529-5132d0653860">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "04b39e72-bf66-4ff5-a829-d8bc8a5f76ad", "value": "VEHICLE EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5cb95f35-ded8-40b3-afef-fbd4249a431e", "value": "ERYDU GAN GERBYDAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2e0cfc44-6f73-40e4-8912-bc7c5fe508b9", "value": "The damage caused to a feature by the movement of vehicular traffic across it. Narrow term of EROSION"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/29d875c3-5b82-4bf2-9935-3ddc579d3f02">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "6a828a9f-0f99-4aa1-9344-e889d0a015d6", "value": "VISITOR EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "015e71be-c514-40e6-a8f8-cbf517530cbc", "value": "ERYDU GAN YR YMWELWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0e3973a1-9e8e-4395-8c42-a19ebcd126cb", "value": "The damage caused to a feature by the movement of people across it"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5a747db8-bc97-4a39-b5d0-f3b99b1fef8b">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "20122df8-df8f-4f70-8ae5-30d19ac19fae", "value": "WATER EROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5fba6d86-9c2e-4caf-ad2f-0fed17566e7b", "value": "ERYDU OHERWYDD D\u0174R"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e432a652-53d4-4b89-b93f-abc058a83a74", "value": "The specific damage caused by the flow of water across the feature. Narrow term of EROSION"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3af057da-c0e9-4bb3-a653-690ab8cc1ce5">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "dc857bd9-1a3a-4d1b-b1cb-b3d725611cc2", "value": "WEATHERING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c9cbe3eb-bc38-468f-8502-a53f88a34454", "value": "HINDREULIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6314eaf9-fc3c-483b-884f-e3ea8a645279", "value": "The physical and chemical process of weakening and breaking up stone, including freeze-thaw, exfoliation, chemical and biological impacts. Narrow term of EROSION"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "2bfb290e-f065-427e-a07a-9e3b464221f6", "value": "EXCAVATION"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a5d1df44-4a8c-482c-96a5-1daf16333c3d">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "4a98bd75-6ccf-4279-a5fd-241d9da33566", "value": "EXCAVATION - ARCHAEOLOGICAL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3ca896c0-4efb-4769-91b5-61af5d4f3ead", "value": "CLODDIO - ARCHAEOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "20776879-a795-422f-8839-41360c0e97e5", "value": "The archaeological excavation of a feature"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/096f2e23-1ccd-4555-895c-0fd776977e54">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "59da21a0-eee8-4f99-9964-aeba6cf9d426", "value": "EXCAVATION \u2013 NON-ARCHAEOLOGICAL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "1666e3dd-61ea-4a58-bbe9-aa9042f5b918", "value": "CLODDIO \u2013 ANARCHAEOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9d21c3e8-bdf8-428e-a9b3-7e310d184ec6", "value": "The non-archaeological excavation of a feature for example during the course of construction. Related term to DEVELOPMENT; UTILITIES INFRASTRUCTURE; EXTRAVTIVE INDUSTRY;"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "be00bb0c-4b6f-45a4-83e6-9f3fe37721cf", "value": "INTENTIONAL DAMAGE"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/24061940-880f-41a7-98b0-f1b89ef614de">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "541ceaa2-c94a-4764-bd0c-fe8b281abab8", "value": "CRIMINAL DAMAGE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0e26d34f-4abc-4121-8160-c635a6021de5", "value": "DIFROD TROSEDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9ff7f7fd-bda7-4bd2-aba3-003cde08f0d6", "value": "The act of deliberate and illegal damage to an asset."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0ad340a0-e8d3-4598-9b7a-dee9bbd2b282">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f3f66f53-990a-4267-9f1d-3016a4e4b4a6", "value": "FIRE SETTING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "da9ce771-0ec7-423a-98e0-f061e4aa0554", "value": "CYNNAU T\u00c2N"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d6c35c11-50da-4a33-adba-0a323ab5c0ef", "value": "The deliberate act of starting a fire with intent to cause damage"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f6c693d5-5ffb-4d93-92c0-d796961f43b7">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "e55c90f3-78da-49d1-8eee-858040ea8659", "value": "GRAFFITI"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "60fdfb25-5035-425b-a1ec-6950c6d561c1", "value": "GRAFFITI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1f219615-64d8-46f8-900d-de07decc7426", "value": "The application of graffiti to historic surfaces. Related term to VANDALISM"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6d135cb9-1c01-49af-b14c-bc5248250232">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "8f4fe36f-828d-4a47-b08a-e415b4877bbb", "value": "POLLUTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ef913b6b-c016-4615-91ff-88ff4fb88ee6", "value": "LLYGREDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "18fc0d91-7549-4ac4-973e-74f65fd67ea3", "value": "Degradation of one or more elements or aspects in the environment by noxious industrial, chemical or biological wastes, from debris or manufactured products and from mismanagement of natural and environmental resources, e.g. the damage caused to standing buildings from vehicle emissions"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+    <skos:broader rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9dfd40b8-bdba-4b0e-ba75-bd33bc4ca677">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "1a1f87ac-3fa1-4e8b-9cd8-c1fb61b6f95d", "value": "TIPPING OPERATIONS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9927f171-cb4f-420c-b8b2-b6ee1292a2a9", "value": "GWEITHREDIADAU TIPIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f953127f-8553-4e08-b23e-7a2b70d8958f", "value": "Tipping soil or spoil or depositing building or other materials or matter (including waste materials or refuse). Includes authorised and unauthorised tipping. Related term to FLY-TIPPING"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "6abf3c70-46c5-428c-a4aa-e0b16ffcaac4", "value": "LAND MANAGEMENT"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0abcf0dd-d136-4b4f-8c42-9dd244490ab8">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "081c528c-4032-48b2-95bc-63b210b1902e", "value": "ANIMAL BURROWING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d1733b11-6709-44d2-877e-26a060535229", "value": "TYLLU GAN YR ANIFAIL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bf6f63cd-3747-43db-91fa-78192727e6ba", "value": "Burrowing by animals such as rabbits"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/21b3b005-2062-4e87-86af-c234b83125f1">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "2d981b9c-2b3e-463f-a867-7d544e138038", "value": "CLEARANCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fd35bf63-9ed9-4b35-ac82-8d39a17987b1", "value": "CLIRIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "40f1e45c-50be-4c2d-bf37-348d531a3048", "value": "The removal of stones to the margins of fields in order to improve the agricultural potential of the land. Removed stones are usually piled up to make clearance cairns."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3191b9fe-1205-4967-bbe8-3505117e6a06">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f55cd726-26e2-4639-b5f7-4981243c70a0", "value": "DESICCATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "088208fd-a57b-4dc9-ad3b-c55153433a05", "value": "SYCHU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9406c832-4976-4286-9683-2f0de7c0504b", "value": "The removal of moisture or drying out of an archaeological feature, such as the drying out of archaeological deposits in wetland environments."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/538d1b95-7dbe-4471-a7c4-79674f5ad507">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "b4dda272-8b29-4a43-ad2c-2bbe60fa658f", "value": "DREDGING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "eb2c036c-f8af-4650-961b-95d47dd65e32", "value": "TREILLIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2678d4ba-a2d2-4de1-bb87-d84fd88d6e11", "value": "Gathering or pulling out of material using a dredging device"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8ab93736-1680-4778-8075-7cdec718830c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "786b3351-db48-4a22-a8b4-79a1d499740f", "value": "EFFLUENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9802481a-578f-4bc1-8a22-5cfd7e38526e", "value": "ELIFION"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c5fa9b1e-96c7-488a-9e8c-bbb61e6958e3", "value": "Discharges or outflows of water, waste, solids or liquids from ground drainage system or subsurface storage facility"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/fc5f94be-6a4a-4feb-9d1a-d9b5708f1a73">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "25bdee06-3805-446b-8525-afa198538a22", "value": "ENVIRONMENTAL MITIGATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "df74e7e9-b1e8-414f-b997-17a8d0fbdc90", "value": "LLINIARU AMGYLCHEDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a1a466fd-36f5-4892-b0b1-0590be0968bb", "value": "Measures taken in advance of a disaster aimed at decreasing or eliminating its impact on society or the environment."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/874c1433-46c5-4002-b891-9ec050042c6c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "faea9e42-5de4-45e6-80f7-c0a95389ffdb", "value": "EXTRACTIVE INDUSTRY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "cebc7484-ca26-482d-903f-e8f5cd2204be", "value": "DIWYDIANT ECHDYNNU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cd1ac0f0-d137-4ba5-a2c1-f535e930aa47", "value": "The removal of material from the feature or the impacts of extractive industries on the feature eg quarrying or mining"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6e4764fe-a628-440d-b000-1d2810acc427">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f372c14e-2395-420e-a307-7a87b92581a2", "value": "FLOODING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "24fe814f-2642-454b-9d97-865801965950", "value": "LLIFOGYDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ca76c271-26ec-4a9c-8f39-67f7f86ba2f5", "value": "The impact of coastal or inland flooding on features"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/72c0e4a2-f988-4d51-bc8e-5618d11e6a3e">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "282e8068-e91d-4e73-9dbb-50bb2130eea2", "value": "FORESTRY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "bba180bc-7af5-4441-84ef-d870081f6753", "value": "COEDWIGAETH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b9bd1ba3-031e-4839-bc57-6500a3de1301", "value": "The creation and management of forestry plantations."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8d2dd7ec-0d49-4c3e-b8b3-8f916f62f5dc">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "020df160-c0a5-4fa5-8177-240c66c485cb", "value": "INDUSTRY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "218193f9-d430-4876-9cf3-3e4fcd58724c", "value": "DIWYDIANT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "caabef70-66d3-4c8c-ac4e-84c2d2341e2b", "value": "Industrial processes or structures impacting on the feature"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/bd7f3e74-e634-474a-885a-92d9d82e9b90">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "469192b1-5745-4659-a8e4-d3d8d7bf786c", "value": "LAND DEGRADATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "28ddc6e9-4957-4e7f-9fe0-b9024719bafc", "value": "TIR YN DIRADDIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2c20c170-6c9a-41d6-90f8-cd9de1c05621", "value": "Progressive deterioration of land quality or land forms resulting from natural phenomena or human activity."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/390d32b9-f5c6-4d1e-a9dd-2df2babc4e97">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f4f795ef-c11d-40e4-97df-ea89037cc65b", "value": "PLOUGHING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9364893b-e5a0-4939-a94f-39d54a6de2c8", "value": "AREDIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "19e26452-7b36-4e5e-87a1-94efbe59c036", "value": "The specific destruction caused by the use of a plough"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/060918ed-8d56-4cd2-9c20-6bc0a4a7c220">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d0f693d6-58fd-4603-93f3-a9ee751e4734", "value": "ARABLE CLIPPING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6c796965-be81-4a04-ba44-4587da2a9dfc", "value": "CLIPIO GAN DIR \u00c2R"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1c579aff-380a-44ae-ae1e-fc22e9a42d73", "value": "Singular or multiple episode(s) of cultivation that encroach on the edges of monuments. Narrow term of PLOUGHING"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/390d32b9-f5c6-4d1e-a9dd-2df2babc4e97"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/adfacfbb-a378-4ddf-8afb-57982cc5b839">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "e8e71b4d-01ef-438b-b087-dcaf0b4f841c", "value": "STATIC FISHERIES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "137c8e1e-1cfc-4337-b063-edd1fecea04a", "value": "PYSGODFEYDD STATIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d89aa727-64b1-4763-a5fc-f9f78a3adfad", "value": "The existence or creation of static fisheries impacting on the feature"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/42c01346-e9ed-47c0-b04b-e610b0637468">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "152dd336-cc0d-4d75-afa2-7ea7be92ebb4", "value": "SUBSIDENCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7ae93aa2-4d5c-433d-b9e8-ef5e15d0511b", "value": "YMSUDDIANT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1da4fb77-ac63-4a4e-a335-84592bd3ec6d", "value": "Movement of the ground that causes deflection and/or rotation of structures above or adjacent to it. Causes can be either natural or through human activity"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d830e355-0f02-4d40-8427-603a80ed8f69">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d235de6a-1c64-4314-8f43-61e68851971b", "value": "TREE FELLING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7d91dfd5-36f6-42ce-ba2e-8383df9391db", "value": "CWYMPO COED"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3172eccd-d1bc-4c81-8b3f-8c6089e85b03", "value": "The deliberate action of felling trees"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "a15fdd80-da84-40b2-8954-3258137db319", "value": "MARINE/RIVERINE MANAGEMENT"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6b82f02f-2cfa-4319-a1e3-472f4f020e1e">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "365b8a42-6143-4b28-b282-e2bc3025c767", "value": "OFFSHORE DRILLING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ca35756c-bb19-4bde-abfa-86b82f90e829", "value": "DRILIO AR Y M\u00d4R"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "90f12128-956b-47a8-a10e-0b696f0bb67c", "value": "Extractive and other drilling and boring operations in the maritime zone"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d87ca870-dcff-439b-8762-f0f141f13d79", "value": "NATURAL IMPACTS"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/30b425f2-d965-457a-a16f-a44d5b94b130">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "cf162d86-152d-4aff-8744-12389e937b85", "value": "CORROSION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a389ad81-dc66-4bc8-8b54-31d52552db89", "value": "CYRYDU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6c1094b2-ad61-456a-bd8c-42c6001713ef", "value": "Corrosion including ferrous and non-ferrous corrosion or split up."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/14a0070c-1d97-453b-9e69-405b8a8adbaf">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "c815897b-0951-41df-89c3-5bb68c1d77f3", "value": "FIRE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d3fb9931-948a-4274-ba34-b75e8f071db8", "value": "T\u00c2N"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7c9b0572-6906-473e-b089-02b9d3d362d6", "value": "The impact of fire on the feature \u2013 e.g. upland grass fires. Related term to FIRE SETTING"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0636f381-c8fe-485c-839c-6ac9db6c7d70">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "945a3eed-2cad-4461-95bc-ab3478a05562", "value": "LANDSLIDE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ffb16490-f3eb-4bfc-8901-cf2099f05dd5", "value": "TIRLITHRIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f2268c22-60c6-4b06-bb32-e5ecfe9a198b", "value": "The movement of a mass of material downslope."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/046a3ff8-c0e2-4069-9e62-a17ca137896c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "4068ecc1-e048-45db-b33d-df4a53c96227", "value": "PEST DAMAGE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d6d0d84a-f3cb-4a32-9fb3-1d65c4c1eb24", "value": "DIFROD GAN BLA"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7acdf290-a991-45a8-aa63-bb2ddde33436", "value": "Damage caused to assets by animals, birds and insects."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f41b4829-922a-4746-9b1d-d1f50885a44e">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "3e3fccb8-88e5-4a71-b811-7e7f37ec6c31", "value": "SALT CRYSTALLISATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e1654d1d-304f-4ae1-81f7-09655c46775e", "value": "HALENAU'N GRISIALU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2922bdca-33b8-4d78-9db7-bbe85448a066", "value": "The dissolution, transportation and recrystallisation of soluble salts in porous stonework."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2fa60211-cc27-4140-820e-4e7befe489f1">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f5855108-2c67-48ef-bf2a-23ed99e2ee50", "value": "TREE THROW"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0affb223-5e18-4f50-b021-75003c4e1695", "value": "TAFLIAD COED"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "48b1bc15-3277-47fc-867e-011320db1529", "value": "The damage caused to an archaeological feature by an individual tree"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "45f65e8a-cb93-4977-b4f1-a3f0dbee6047", "value": "NO THREAT"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3588e955-c17b-4f4e-8a23-95c35af5ee01">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f601894c-1991-44a1-9ab5-44d9cdf5ab54", "value": "NIL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c6677a19-51a0-475a-8267-c161ba621680", "value": "DIM"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "03d8b775-ecd1-43f0-b31f-28b52a356918", "value": "No threat identified"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/140b4a2f-1e09-4a9d-9695-a88c41181d51">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "72ecf6c1-7531-4426-b1d2-dce17ee208e9", "value": "NOT APPLICABLE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "355a4ace-5019-404b-9777-175d69f083dc", "value": "DDIM YN GYMWYS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0562d6ef-55c1-4f83-bc96-bf139f63188e", "value": "The identification of a threat does not apply to this feature (eg known only from documents)"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "f062b976-c5c5-44d0-baaa-0f1b01bdb92d", "value": "OTHER HUMAN IMPACTS"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ea0e1fbe-dbdf-451f-a791-20536b383bcc">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "5c533174-c3a0-437a-b946-065297eec712", "value": "UNAUTHORISED ACCESS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "694c03bd-2a71-4c48-97ac-4eee6397c947", "value": "MYNEDIAD HEB AWDURDOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e9a7db49-04e1-44d1-9f5d-bee613d5cb20", "value": "Accessing historic sites without permission, use specific type where possible"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/bd1d15f7-8900-4d23-bf96-8185c1c488ac">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "ae806d77-855f-407b-a141-9caee18d0dbf", "value": "UNAUTHORISED CAMPING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7ca712be-f018-4564-aa2d-c41d0508e054", "value": "GWERSYLLA HEB AWDURDOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "aabfa65a-2e80-4490-8952-af0cf155ad1d", "value": "Camping without permission on historic assets. Impacts may include evidence of fires/barbeques/ damage to vegetation including removal of trees for firewood. Narrow term of UNAUTHORISED ACCESS."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/ea0e1fbe-dbdf-451f-a791-20536b383bcc"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/93cb8950-50aa-491b-a2a0-f9671456d10c">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d99bd1d7-3dcf-4a3a-b6ed-3fec3a736dc3", "value": "UNAUTHORISED DIVING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6d1673d2-80c3-446a-8bb1-402cfe9ffbc9", "value": "PLYMIO HEB AWDURDOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bfdf8ed7-ec1c-408f-81a1-af0fd8485056", "value": "Unauthorised diving on submerged historic assets."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0754d4c1-bbab-4016-a06e-15a8f0e777ab">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "78769fab-8d00-4e7f-981b-a3fed9ce9b4d", "value": "UNAUTHORISED WORKS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f8227e55-2687-4369-b3f5-a5b3a8585e06", "value": "GWAITH HEB AWDURDOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5bec2589-d910-442b-8bdb-3ba2e64acb9c", "value": "Operations of any description affecting a Scheduled Monument that have not been authorised by formal consent"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7912d8ba-811a-44f0-b9b1-0d5ce1c72e25">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "886566ae-9fb7-4d5e-9743-91eecb9ae1b0", "value": "VEHICLE IMPACT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "93e6705b-3d52-46e7-8238-a31f1d77dbca", "value": "TRAWIAD GAN GERBYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f791325c-0615-4385-ba61-4199f945446e", "value": "The damage caused by the action of a vehicle striking an asset, e.g. bridges"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "325837a8-15dc-45f1-bf72-72fed6861571", "value": "RECREATIONAL ACTIVITY"}</skos:prefLabel>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c933c65e-e59f-495b-95ca-ac4df2e6f8c7">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "31a66860-8c12-4491-8ce2-1857d4c41de0", "value": "CAVING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "998c084b-c157-433a-882d-c5139a6d83c5", "value": "OGOFEUO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2028dd38-d126-4ef5-a04b-a60f864dddde", "value": "A specific activity involving the investigation and exploration of caves. Related to VISITOR EROSION."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/18d5a7ba-1e70-4631-a38e-4d22a6e097eb">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "d6d03e87-800f-46b2-98f9-dbc5cf4814aa", "value": "METAL DETECTING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5e741961-65fa-4c78-a706-1c33b96fc337", "value": "CANFOD METELAU"}</skos:prefLabel>
+    <skos:altLabel xml:lang="cy">{"id": "755d3d72-fb26-470b-8118-3fd3c52d43be", "value": "DOD O HYD I FETELAU"}</skos:altLabel>
+    <skos:scopeNote xml:lang="en">{"id": "da90e4f5-92f1-4ae3-a900-c8f6052f66d1", "value": "The use of metal detectors and subsequent removal of material from the feature"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f7113aef-c09a-4b04-ac3d-30b5eacfaff9">
+    <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
+    <skos:prefLabel xml:lang="en">{"id": "8386569e-0416-451a-9de9-573d9aab1edc", "value": "URBAN EXPLORATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7016d795-41e6-4053-a50e-b6a012dc5e67", "value": "CHWILOTA TREFOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8081fecb-cee7-48b0-9056-e6d681a59276", "value": "Unauthorised access to historic and often ruinous sites for the purposes of curiosity and dissemination of images."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/bb634d99-9ce2-4132-ab41-b5d1164da6a4">
+    <skos:prefLabel xml:lang="en">{"id": "ef395024-a9df-4710-b3f5-85830388b459", "value": "HEDS Threat Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7"/>
+    </skos:member>
+  </skos:Collection>
+  <rdf:Description rdf:about="http://localhost:8000/f3f621f0-5606-4566-ab37-df2e52e0c3d9">
+    <skos:member rdf:resource="http://localhost:8000/036b208f-308d-4ddb-b619-417f5b6f9889"/>
+    <skos:member rdf:resource="http://localhost:8000/60341ce5-9411-4c54-9b85-c567942415ff"/>
+    <skos:member rdf:resource="http://localhost:8000/12197053-1a6f-4a8f-8e0d-271930b44b61"/>
+    <skos:member rdf:resource="http://localhost:8000/3b74164e-8958-4fca-aa18-f7d74ab4af01"/>
+    <skos:member rdf:resource="http://localhost:8000/501946b4-f8c2-471b-89bb-3141d68207b1"/>
+    <skos:member rdf:resource="http://localhost:8000/368be467-be1f-46e0-9434-b2a6db42171c"/>
+    <skos:member rdf:resource="http://localhost:8000/a9b122e8-817a-4104-8221-6b41f205e05f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/ca6f9896-e77f-456c-8632-87403e957e8f">
+    <skos:member rdf:resource="http://localhost:8000/902bc2d9-3966-4cdc-9b6d-c167733cb315"/>
+    <skos:member rdf:resource="http://localhost:8000/5f11cef7-9fd9-4bcd-b55e-33b640b7abde"/>
+    <skos:member rdf:resource="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f"/>
+    <skos:member rdf:resource="http://localhost:8000/5d13f782-a520-4d0f-9fdd-ab8490c9ab62"/>
+    <skos:member rdf:resource="http://localhost:8000/bfa8d525-9524-46e4-99cd-3347cadc7a9a"/>
+    <skos:member rdf:resource="http://localhost:8000/2b76e5a3-b610-4a7f-89ce-9db3dac18020"/>
+    <skos:member rdf:resource="http://localhost:8000/59e7895c-8f12-44be-a435-ad87c3a2e904"/>
+    <skos:member rdf:resource="http://localhost:8000/a3915b63-c087-4f48-bb5e-219468fca28f"/>
+    <skos:member rdf:resource="http://localhost:8000/ca1166e7-01a3-4c17-8f47-8fe88f8d604d"/>
+    <skos:member rdf:resource="http://localhost:8000/30fc27bb-790d-4bca-886d-a54dd5574e40"/>
+    <skos:member rdf:resource="http://localhost:8000/099ce8b7-486f-4126-ab5c-2bed3831bb18"/>
+    <skos:member rdf:resource="http://localhost:8000/168b2cc4-2094-4bb0-a22a-32fea511566f"/>
+    <skos:member rdf:resource="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1"/>
+    <skos:member rdf:resource="http://localhost:8000/7d24d880-b123-4de7-86db-49961f836dfe"/>
+    <skos:member rdf:resource="http://localhost:8000/380249c5-102f-43c0-bfc7-f2ebb087f1d3"/>
+    <skos:member rdf:resource="http://localhost:8000/1b0d7b51-433f-4e7d-935f-de9fd71a8573"/>
+    <skos:member rdf:resource="http://localhost:8000/dea0fb5a-35aa-48df-ad93-b62e19b12dc9"/>
+    <skos:member rdf:resource="http://localhost:8000/dedb7675-c7cc-4a44-8500-c4e694977f3c"/>
+    <skos:member rdf:resource="http://localhost:8000/7de84dfb-37f0-440c-abf7-82479dd043c7"/>
+    <skos:member rdf:resource="http://localhost:8000/a6920fd2-f40f-42f6-be6f-8eec447d13cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/ba35fd94-b82c-410f-bd3f-58977d6db63f">
+    <skos:member rdf:resource="http://localhost:8000/7936ee4d-c2f3-4487-9166-0475624d077f"/>
+    <skos:member rdf:resource="http://localhost:8000/54d87e26-65ca-47df-b5f2-937105f77384"/>
+    <skos:member rdf:resource="http://localhost:8000/15707589-b9bf-42ee-9c54-5c540d838086"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/59e7895c-8f12-44be-a435-ad87c3a2e904">
+    <skos:member rdf:resource="http://localhost:8000/14ebe831-a4f5-46d7-8757-37a89606879a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1">
+    <skos:member rdf:resource="http://localhost:8000/083760dc-f699-4a06-b23a-16beb6204d79"/>
+    <skos:member rdf:resource="http://localhost:8000/423a3c39-8957-4644-bea2-9fe97b7ded6c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/dedb7675-c7cc-4a44-8500-c4e694977f3c">
+    <skos:member rdf:resource="http://localhost:8000/c01e7e55-bf40-481f-a45a-dc9933d03ed2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/a6920fd2-f40f-42f6-be6f-8eec447d13cf">
+    <skos:member rdf:resource="http://localhost:8000/96de952c-c501-421b-b3ef-e4e0dccadd47"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/d469c1fc-d1ef-4669-b6d9-c83e6f9e2383">
+    <skos:member rdf:resource="http://localhost:8000/036b208f-308d-4ddb-b619-417f5b6f9889"/>
+    <skos:member rdf:resource="http://localhost:8000/60341ce5-9411-4c54-9b85-c567942415ff"/>
+    <skos:member rdf:resource="http://localhost:8000/12197053-1a6f-4a8f-8e0d-271930b44b61"/>
+    <skos:member rdf:resource="http://localhost:8000/368be467-be1f-46e0-9434-b2a6db42171c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/68dcb878-ef7e-4514-b3d9-73812f2ce127">
+    <skos:member rdf:resource="http://localhost:8000/08c9685c-d9b5-4646-93d1-1a786429f955"/>
+    <skos:member rdf:resource="http://localhost:8000/aa53b506-1875-4144-a153-fd3e41a84c9e"/>
+    <skos:member rdf:resource="http://localhost:8000/f3c2b1b0-9d39-4ebb-809a-041286b24e7c"/>
+    <skos:member rdf:resource="http://localhost:8000/9f5301f4-c446-456b-a529-5132d0653860"/>
+    <skos:member rdf:resource="http://localhost:8000/29d875c3-5b82-4bf2-9935-3ddc579d3f02"/>
+    <skos:member rdf:resource="http://localhost:8000/5a747db8-bc97-4a39-b5d0-f3b99b1fef8b"/>
+    <skos:member rdf:resource="http://localhost:8000/3af057da-c0e9-4bb3-a653-690ab8cc1ce5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/aa53b506-1875-4144-a153-fd3e41a84c9e">
+    <skos:member rdf:resource="http://localhost:8000/a5c0a8dc-6823-4b89-b86c-bccaa27cdccb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0">
+    <skos:member rdf:resource="http://localhost:8000/a5d1df44-4a8c-482c-96a5-1daf16333c3d"/>
+    <skos:member rdf:resource="http://localhost:8000/096f2e23-1ccd-4555-895c-0fd776977e54"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/4888415c-287c-4755-bcf9-6b9f4350cb56">
+    <skos:member rdf:resource="http://localhost:8000/24061940-880f-41a7-98b0-f1b89ef614de"/>
+    <skos:member rdf:resource="http://localhost:8000/bfa8d525-9524-46e4-99cd-3347cadc7a9a"/>
+    <skos:member rdf:resource="http://localhost:8000/0ad340a0-e8d3-4598-9b7a-dee9bbd2b282"/>
+    <skos:member rdf:resource="http://localhost:8000/f6c693d5-5ffb-4d93-92c0-d796961f43b7"/>
+    <skos:member rdf:resource="http://localhost:8000/0a42b1ad-c272-4225-bef4-7342b41f8bb1"/>
+    <skos:member rdf:resource="http://localhost:8000/6d135cb9-1c01-49af-b14c-bc5248250232"/>
+    <skos:member rdf:resource="http://localhost:8000/368be467-be1f-46e0-9434-b2a6db42171c"/>
+    <skos:member rdf:resource="http://localhost:8000/9dfd40b8-bdba-4b0e-ba75-bd33bc4ca677"/>
+    <skos:member rdf:resource="http://localhost:8000/a9b122e8-817a-4104-8221-6b41f205e05f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/c8551b77-ff48-4caf-b153-87ca65bd6769">
+    <skos:member rdf:resource="http://localhost:8000/0abcf0dd-d136-4b4f-8c42-9dd244490ab8"/>
+    <skos:member rdf:resource="http://localhost:8000/21b3b005-2062-4e87-86af-c234b83125f1"/>
+    <skos:member rdf:resource="http://localhost:8000/08c9685c-d9b5-4646-93d1-1a786429f955"/>
+    <skos:member rdf:resource="http://localhost:8000/3191b9fe-1205-4967-bbe8-3505117e6a06"/>
+    <skos:member rdf:resource="http://localhost:8000/59e7895c-8f12-44be-a435-ad87c3a2e904"/>
+    <skos:member rdf:resource="http://localhost:8000/538d1b95-7dbe-4471-a7c4-79674f5ad507"/>
+    <skos:member rdf:resource="http://localhost:8000/8ab93736-1680-4778-8075-7cdec718830c"/>
+    <skos:member rdf:resource="http://localhost:8000/fc5f94be-6a4a-4feb-9d1a-d9b5708f1a73"/>
+    <skos:member rdf:resource="http://localhost:8000/874c1433-46c5-4002-b891-9ec050042c6c"/>
+    <skos:member rdf:resource="http://localhost:8000/a3915b63-c087-4f48-bb5e-219468fca28f"/>
+    <skos:member rdf:resource="http://localhost:8000/6e4764fe-a628-440d-b000-1d2810acc427"/>
+    <skos:member rdf:resource="http://localhost:8000/ca1166e7-01a3-4c17-8f47-8fe88f8d604d"/>
+    <skos:member rdf:resource="http://localhost:8000/72c0e4a2-f988-4d51-bc8e-5618d11e6a3e"/>
+    <skos:member rdf:resource="http://localhost:8000/30fc27bb-790d-4bca-886d-a54dd5574e40"/>
+    <skos:member rdf:resource="http://localhost:8000/099ce8b7-486f-4126-ab5c-2bed3831bb18"/>
+    <skos:member rdf:resource="http://localhost:8000/8d2dd7ec-0d49-4c3e-b8b3-8f916f62f5dc"/>
+    <skos:member rdf:resource="http://localhost:8000/bd7f3e74-e634-474a-885a-92d9d82e9b90"/>
+    <skos:member rdf:resource="http://localhost:8000/168b2cc4-2094-4bb0-a22a-32fea511566f"/>
+    <skos:member rdf:resource="http://localhost:8000/390d32b9-f5c6-4d1e-a9dd-2df2babc4e97"/>
+    <skos:member rdf:resource="http://localhost:8000/adfacfbb-a378-4ddf-8afb-57982cc5b839"/>
+    <skos:member rdf:resource="http://localhost:8000/f3c2b1b0-9d39-4ebb-809a-041286b24e7c"/>
+    <skos:member rdf:resource="http://localhost:8000/42c01346-e9ed-47c0-b04b-e610b0637468"/>
+    <skos:member rdf:resource="http://localhost:8000/9dfd40b8-bdba-4b0e-ba75-bd33bc4ca677"/>
+    <skos:member rdf:resource="http://localhost:8000/d830e355-0f02-4d40-8427-603a80ed8f69"/>
+    <skos:member rdf:resource="http://localhost:8000/dea0fb5a-35aa-48df-ad93-b62e19b12dc9"/>
+    <skos:member rdf:resource="http://localhost:8000/a6920fd2-f40f-42f6-be6f-8eec447d13cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/390d32b9-f5c6-4d1e-a9dd-2df2babc4e97">
+    <skos:member rdf:resource="http://localhost:8000/060918ed-8d56-4cd2-9c20-6bc0a4a7c220"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/f1dd1ea6-f82d-4a61-9812-09888499a955">
+    <skos:member rdf:resource="http://localhost:8000/538d1b95-7dbe-4471-a7c4-79674f5ad507"/>
+    <skos:member rdf:resource="http://localhost:8000/8ab93736-1680-4778-8075-7cdec718830c"/>
+    <skos:member rdf:resource="http://localhost:8000/6b82f02f-2cfa-4319-a1e3-472f4f020e1e"/>
+    <skos:member rdf:resource="http://localhost:8000/adfacfbb-a378-4ddf-8afb-57982cc5b839"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/8f5f5e9b-2405-4c48-8993-04b447f86dbe">
+    <skos:member rdf:resource="http://localhost:8000/0abcf0dd-d136-4b4f-8c42-9dd244490ab8"/>
+    <skos:member rdf:resource="http://localhost:8000/30b425f2-d965-457a-a16f-a44d5b94b130"/>
+    <skos:member rdf:resource="http://localhost:8000/3191b9fe-1205-4967-bbe8-3505117e6a06"/>
+    <skos:member rdf:resource="http://localhost:8000/14a0070c-1d97-453b-9e69-405b8a8adbaf"/>
+    <skos:member rdf:resource="http://localhost:8000/6e4764fe-a628-440d-b000-1d2810acc427"/>
+    <skos:member rdf:resource="http://localhost:8000/bd7f3e74-e634-474a-885a-92d9d82e9b90"/>
+    <skos:member rdf:resource="http://localhost:8000/0636f381-c8fe-485c-839c-6ac9db6c7d70"/>
+    <skos:member rdf:resource="http://localhost:8000/046a3ff8-c0e2-4069-9e62-a17ca137896c"/>
+    <skos:member rdf:resource="http://localhost:8000/f41b4829-922a-4746-9b1d-d1f50885a44e"/>
+    <skos:member rdf:resource="http://localhost:8000/42c01346-e9ed-47c0-b04b-e610b0637468"/>
+    <skos:member rdf:resource="http://localhost:8000/2fa60211-cc27-4140-820e-4e7befe489f1"/>
+    <skos:member rdf:resource="http://localhost:8000/dedb7675-c7cc-4a44-8500-c4e694977f3c"/>
+    <skos:member rdf:resource="http://localhost:8000/5a747db8-bc97-4a39-b5d0-f3b99b1fef8b"/>
+    <skos:member rdf:resource="http://localhost:8000/3af057da-c0e9-4bb3-a653-690ab8cc1ce5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/e52b6a0e-5268-4a84-bad4-1c7eeb9ebb2e">
+    <skos:member rdf:resource="http://localhost:8000/3588e955-c17b-4f4e-8a23-95c35af5ee01"/>
+    <skos:member rdf:resource="http://localhost:8000/140b4a2f-1e09-4a9d-9695-a88c41181d51"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/1b12b4ab-dc95-4586-8122-59a671e13b85">
+    <skos:member rdf:resource="http://localhost:8000/6d135cb9-1c01-49af-b14c-bc5248250232"/>
+    <skos:member rdf:resource="http://localhost:8000/ea0e1fbe-dbdf-451f-a791-20536b383bcc"/>
+    <skos:member rdf:resource="http://localhost:8000/93cb8950-50aa-491b-a2a0-f9671456d10c"/>
+    <skos:member rdf:resource="http://localhost:8000/0754d4c1-bbab-4016-a06e-15a8f0e777ab"/>
+    <skos:member rdf:resource="http://localhost:8000/7912d8ba-811a-44f0-b9b1-0d5ce1c72e25"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/ea0e1fbe-dbdf-451f-a791-20536b383bcc">
+    <skos:member rdf:resource="http://localhost:8000/bd1d15f7-8900-4d23-bf96-8185c1c488ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/e666c176-907c-45ed-a5ed-b6887030c9a7">
+    <skos:member rdf:resource="http://localhost:8000/c933c65e-e59f-495b-95ca-ac4df2e6f8c7"/>
+    <skos:member rdf:resource="http://localhost:8000/f6c693d5-5ffb-4d93-92c0-d796961f43b7"/>
+    <skos:member rdf:resource="http://localhost:8000/099ce8b7-486f-4126-ab5c-2bed3831bb18"/>
+    <skos:member rdf:resource="http://localhost:8000/18d5a7ba-1e70-4631-a38e-4d22a6e097eb"/>
+    <skos:member rdf:resource="http://localhost:8000/ea0e1fbe-dbdf-451f-a791-20536b383bcc"/>
+    <skos:member rdf:resource="http://localhost:8000/93cb8950-50aa-491b-a2a0-f9671456d10c"/>
+    <skos:member rdf:resource="http://localhost:8000/f7113aef-c09a-4b04-ac3d-30b5eacfaff9"/>
+    <skos:member rdf:resource="http://localhost:8000/9f5301f4-c446-456b-a529-5132d0653860"/>
+    <skos:member rdf:resource="http://localhost:8000/29d875c3-5b82-4bf2-9935-3ddc579d3f02"/>
+  </rdf:Description>
+</rdf:RDF>
