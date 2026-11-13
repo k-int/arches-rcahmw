@@ -103,7 +103,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "3b8b6163-01fe-4b01-ba23-be5de00ee18b", "value": "VISUAL IMPACT ASSESSMENT"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "7ff917de-49f3-4426-872c-5378963f2e74", "value": "ASESIAD O\u2019R EFFAITH WELEDOL"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "cafd5817-fd9b-446a-8edb-043400212801", "value": "A systematic analysis of the possible visual impacts resulting from a proposed development and the investigation of the means available to mitigate the effects of such proposals prior to implementation. Visual impact is defined as a change in the appearan"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "cafd5817-fd9b-446a-8edb-043400212801", "value": "A systematic analysis of the possible visual impacts resulting from a proposed development and the investigation of the means available to mitigate the effects of such proposals prior to implementation. Visual impact is defined as a change in the appearance of a place and its surroundings."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
   </skos:Concept>
 
@@ -121,7 +121,6 @@
     <skos:prefLabel xml:lang="cy">{"id": "a85e436c-c99a-4f39-9894-4549be5e8274", "value": "YMYRRAETH AMGYLCHEDDOL"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "9a31091c-d9f4-42ab-8910-2fe152fb3eff", "value": "An intervention that uses techniques of environmental archaeology to investigate the archaeological resource."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
-    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
   </skos:Concept>
 
   <skos:Concept rdf:about="http://localhost:8000/ad08bb14-4ed7-42b1-a56a-356162a35b8b">
@@ -297,6 +296,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "eb70aa91-bf72-46f9-a61f-9087c39c6015", "value": "MARINE SURVEY"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "f1e75dcb-5bf4-4652-8248-48f91fa50bff", "value": "AROLWG MOROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9a781e34-d557-4884-be5a-9bb054cf35e9", "value": "An event that uses techniques of archaeological marine survey to investigate the archaeological resource. Use more specific term where appropriate."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
     <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
   </skos:Concept>
@@ -420,7 +420,7 @@
   <skos:Concept rdf:about="http://localhost:8000/f2aab9fd-ca2b-4fba-b2ff-4bd4598b812d">
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "6532ff95-6d94-4e36-ad5f-7deff23181eb", "value": "CASUAL OBSERVATION"}</skos:prefLabel>
-    <skos:prefLabel xml:lang="cy">{"id": "7de08433-60bc-4d77-84dd-6af541ca06d1", "value": "CASUAL OBSERVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7de08433-60bc-4d77-84dd-6af541ca06d1", "value": "ARSYLWI WRTH FYND HEIBIO"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "5d3bd00e-fe6e-4f66-88c0-9916ebb1149a", "value": "The unplanned observation of archaeological features or the recovery of artefacts of interest, for example either random finds by members of the public or the unplanned observation of archaeological features during the course of unmonitored developments."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
   </skos:Concept>
@@ -437,7 +437,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "2dc417aa-b660-4b85-b7e0-b7e271cb8318", "value": "GEOTECHNICAL INVESTIGATION"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "18f95c67-086d-4053-b057-ff1a5997e541", "value": "ARCHWILIAD GEOTECHNEGOL"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "048b2fe6-1495-4802-8385-c4f822327f52", "value": "Any subsurface investigation conducted to assist with the technical rather than archaeological aspects of a proposed development or extraction scheme. For example, to obtain information on the physical properties of soil, sediments and bedrock around a"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "048b2fe6-1495-4802-8385-c4f822327f52", "value": "Any subsurface investigation conducted to assist with the technical rather than archaeological aspects of a proposed development or extraction scheme. For example, to obtain information on the physical properties of soil, sediments and bedrock around a proposed development area."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
   </skos:Concept>
 
@@ -469,7 +469,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "fc459c9e-0d7f-4848-8117-4f6f945444fe", "value": "HISTORIC AREA ASSESSMENT"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "ed8f369d-8d5e-43b5-b5ef-10d50b210924", "value": "ASESIAD ARDAL HANESYDDOL"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "d8b1d1af-d59a-47d6-9e20-987a9d15de45", "value": "An overview of the historical and architectural development, character and heritage assets of a settlement or area. An HAA may result in the creation, at varying levels of intensity, of individual site-based records informed by area context and/or GIS map"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "d8b1d1af-d59a-47d6-9e20-987a9d15de45", "value": "An overview of the historical and architectural development, character and heritage assets of a settlement or area. An HAA may result in the creation, at varying levels of intensity, of individual site-based records informed by area context and/or GIS mapping."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
   </skos:Concept>
 
@@ -485,7 +485,7 @@
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "825d0239-a9e5-4f81-9b5c-ddb08f98266a", "value": "POST EXCAVATION ASSESSMENT"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "8dc6e203-6dad-4f22-8133-d4a2c3a86de9", "value": "ASESIAD \u00d4L-GLODDIAD"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "1ddc9f2b-60df-4dc2-8f8d-74ea9fef58de", "value": "An analysis of the potential of an excavation archive to aid research, interpretation and assessment of the archaeological resource. May include a synthesis of structures and features, detailed stratigraphic analysis as well as specialist assessments of"}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "1ddc9f2b-60df-4dc2-8f8d-74ea9fef58de", "value": "An analysis of the potential of an excavation archive to aid research, interpretation and assessment of the archaeological resource. May include a synthesis of structures and features, detailed stratigraphic analysis as well as specialist assessments."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
   </skos:Concept>
 
@@ -1220,7 +1220,6 @@
   </rdf:Description>
   <rdf:Description rdf:about="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff">
     <skos:member rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
-    <skos:member rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
     <skos:member rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
     <skos:member rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
     <skos:member rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
