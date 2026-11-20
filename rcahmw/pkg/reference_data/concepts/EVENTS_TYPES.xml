@@ -539,7 +539,7 @@
 
   <skos:Concept rdf:about="http://localhost:8000/191af584-4673-4593-b85a-cd0ec2dba799">
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
-    <skos:prefLabel xml:lang="en">{"id": "adcd6ece-ae12-409c-86f2-aae00b3145ca", "value": "AERIAL PHOTOGRAPH INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "adcd6ece-ae12-409c-86f2-aae00b3145ca", "value": "AERIAL IMAGERY INTERPRETATION"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "2027f878-23fd-4c98-a1b5-c24f70404e46", "value": "DEHONGLI AWYRLUNIAU"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "329aadec-1afd-42e1-a94e-d18c31e506ae", "value": "The interpretation of information on aerial photographs from aircraft, remote-controlled aircraft (drones) or satellites, usually resulting in records of archaeological sites and landscapes. This may result in GIS outputs such as polygon layers or use in '3D' rendering and terrain mapping, digital elevation models or other analysis, models or imagery to communicate findings."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
