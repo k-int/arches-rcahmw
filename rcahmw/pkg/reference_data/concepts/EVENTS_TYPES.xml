@@ -284,6 +284,12 @@
     <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
   </skos:Concept>
 
+  <skos:Concept rdf:about="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "1c9fca74-95f1-437d-8ae2-0a83046c99c1", "value": "METRIC SURVEY"}</skos:prefLabel>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
   <skos:Concept rdf:about="http://localhost:8000/473cde47-0988-45b1-b7c6-b783af35a7e6">
     <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
     <skos:prefLabel xml:lang="en">{"id": "e8b78e4b-db94-4d3f-8172-90e5f9cba526", "value": "TOPOGRAPHIC SURVEY"}</skos:prefLabel>
@@ -495,6 +501,12 @@
     <skos:prefLabel xml:lang="cy">{"id": "4c2de6f9-b3f4-4003-9336-a9d4d1bb306c", "value": "AROLWG FFOTOGRAFFIG"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "a840aa33-5646-4206-abe2-8696e2ff8da6", "value": "The taking of photographs to record archaeological and architectural sites or features of interest. For survey using an airborne vehicle or UAV please use AERIAL PHOTOGRAPHY."}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "247e3214-ed79-4a82-8cf0-4a72cce0183d", "value": "360 DEGREE PHOTOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
   </skos:Concept>
 
   <skos:Concept rdf:about="http://localhost:8000/4f604a45-8cfe-4a16-a91e-a206df992330">
@@ -1191,6 +1203,7 @@
     <skos:member rdf:resource="http://localhost:8000/11db0525-8fcf-4577-9d8b-e326c04aeb18"/>
     <skos:member rdf:resource="http://localhost:8000/3f039a1f-98cd-4415-8568-ab40190b6ab4"/>
     <skos:member rdf:resource="http://localhost:8000/e73f0857-d406-43d6-a65c-c3c73efe4343"/>
+    <skos:member rdf:resource="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4"/>
     <skos:member rdf:resource="http://localhost:8000/473cde47-0988-45b1-b7c6-b783af35a7e6"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023">
@@ -1234,6 +1247,7 @@
     <skos:member rdf:resource="http://localhost:8000/4999ffa5-47ad-48a3-85a5-c156efb6cce0"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056">
+    <skos:member rdf:resource="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6"/>
     <skos:member rdf:resource="http://localhost:8000/4f604a45-8cfe-4a16-a91e-a206df992330"/>
     <skos:member rdf:resource="http://localhost:8000/e4017aac-a4d5-450c-be3c-cd7e4733c45e"/>
     <skos:member rdf:resource="http://localhost:8000/02bd329a-6485-4e62-8bec-83a8f10aa2fc"/>
