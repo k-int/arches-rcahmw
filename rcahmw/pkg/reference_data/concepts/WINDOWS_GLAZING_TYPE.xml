@@ -8,7 +8,7 @@
 <!-- Add Glazing and glazing types to FISH Components thesaurus -->
 
 <skos:ConceptScheme rdf:about="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8">
-    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://www.archesproject.org/488e13fb-62d5-3943-a915-dfa4187fe8e8"}</dcterms:identifier>
+    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://purl.org/heritagedata/schemes/eh_com"}</dcterms:identifier>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/195d2dda-6498-37cb-9316-6a6c93eab8d6"/>
 </skos:ConceptScheme>
 

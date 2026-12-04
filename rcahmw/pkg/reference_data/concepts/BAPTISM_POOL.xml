@@ -9,7 +9,7 @@
 <!-- Make Baptism Pool preferred label for Immersion Font and add external and internal baptism pool children -->
 
 <skos:ConceptScheme rdf:about="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8">
-    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://www.archesproject.org/488e13fb-62d5-3943-a915-dfa4187fe8e8"}</dcterms:identifier>
+    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://purl.org/heritagedata/schemes/eh_com"}</dcterms:identifier>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7"/>
 </skos:ConceptScheme>
 
