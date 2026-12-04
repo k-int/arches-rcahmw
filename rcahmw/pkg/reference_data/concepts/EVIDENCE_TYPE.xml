@@ -99,7 +99,7 @@
   <skos:Concept rdf:about="http://localhost:8000/41198c42-51dd-44c8-8b66-5f208367d1cf">
     <skos:prefLabel xml:lang="en">{"id": "e31f7e4c-0db7-49d9-8d1e-b4223423a8ae", "value": "MARINE GEOPHYSICAL EVIDENCE"}</skos:prefLabel>
     <skos:prefLabel xml:lang="cy">{"id": "aab99752-9958-438a-a554-d85bd442a0d4", "value": "TYSTIOLAETH GEOFFISEGOL FOROL"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "e585ec2e-379e-465a-b314-bd7e166fbd44", "value": "Monument on the sea bed or submerged in water whose presence is indicated or proven by marine geophysical survey. Use for all monument types except WRECK. In the case of an identified wreck use WRECK. Resulting evidence may be presented in the form of geophysical plots, graphs or interpretive imagery."}</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">{"id": "e585ec2e-379e-465a-b314-bd7e166fbd44", "value": "Monument on the sea bed or submerged in water whose presence is indicated or proven by marine geophysical survey. Use for all monument types except WRECK. In the case of an identified wreck use WRECKAGE. Resulting evidence may be presented in the form of geophysical plots, graphs or interpretive imagery."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/2516f4a6-0796-4134-8f81-2c349beed347"/>
     <skos:broader rdf:resource="http://localhost:8000/5bfa91a7-863d-4a9d-9196-41740a51ab46"/>
   </skos:Concept>
@@ -210,8 +210,8 @@
   </skos:Concept>
   <skos:Concept rdf:about="http://localhost:8000/6d162946-42e8-4639-b598-baeea83ab851">
     <skos:prefLabel xml:lang="en">{"id": "ac8dd860-45ee-4402-9a26-46aeef8d059d", "value": "MOVED STRUCTURE"}</skos:prefLabel>
-    <skos:prefLabel xml:lang="cy">{"id": "5f31b0c8-2d2b-4d1f-bacf-93599d21beec", "value": "ADEILADWAITH A SYMUDWYD WEDI\u2019I SYMUD"}</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">{"id": "c1a62822-0fd7-4ab5-9b7c-890364f07c66", "value": "A construction or object (such as a gravestone) which has been moved from its original site either through active human intervention or natural processes such as erosion. For buildings which have been moved use MOVED BUILDING."}</skos:scopeNote>
+    <skos:prefLabel xml:lang="cy">{"id": "5f31b0c8-2d2b-4d1f-bacf-93599d21beec", "value": "ADEILADWAITH A SYMUDWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c1a62822-0fd7-4ab5-9b7c-890364f07c66", "value": "A construction or object (such as a gravestone) which has been moved from its original site either through active human intervention or natural processes such as erosion."}</skos:scopeNote>
     <skos:inScheme rdf:resource="http://localhost:8000/2516f4a6-0796-4134-8f81-2c349beed347"/>
     <skos:broader rdf:resource="http://localhost:8000/f5f9b493-fae8-480e-a497-019d8d2da1dd"/>
   </skos:Concept>
