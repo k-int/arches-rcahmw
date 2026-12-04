@@ -60,8 +60,8 @@
                 <skos:Concept rdf:about="http://localhost:8000/fb278851-9d06-380f-a0f4-d59ca5d5c669">
                     <skos:member>
                         <skos:Concept rdf:about="http://localhost:8000/8e44a107-44fa-3cb9-8ece-6264befadeb3">
-                            <skos:member rdf:resource="49846c7f-8fa3-4757-b777-235b894436f7"/>
-                            <skos:member rdf:resource="26d3e937-6048-4899-8e9a-93a9aad3d3cd"/>
+                            <skos:member rdf:resource="http://localhost:8000/49846c7f-8fa3-4757-b777-235b894436f7"/>
+                            <skos:member rdf:resource="http://localhost:8000/26d3e937-6048-4899-8e9a-93a9aad3d3cd"/>
                         </skos:Concept>
                     </skos:member>
                 </skos:Concept>        
