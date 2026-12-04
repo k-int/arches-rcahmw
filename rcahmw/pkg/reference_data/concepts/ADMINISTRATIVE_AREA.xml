@@ -6569,7 +6569,7 @@
 
   <skos:Collection rdf:about="http://localhost:8000/acb5feaf-e491-4e53-bff2-2801167fd65a">
     <skos:prefLabel xml:lang="en">{"id": "e2cee9c6-792a-4c6b-a598-4a1cce5415ae", "value":
-      "Administrative Area"}</skos:prefLabel>
+      "Administrative Area Name"}</skos:prefLabel>
     <skos:member>
       <skos:Concept rdf:about="http://localhost:8000/be52a3e7-44f7-45da-a4dc-e58145fe2f65">
         <skos:member rdf:resource="http://localhost:8000/172e4f9a-5ea1-4255-a30a-2700235dc1e2" />
