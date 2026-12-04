@@ -426,8 +426,8 @@
 
   <skos:Concept rdf:about="http://localhost:8000/096f2e23-1ccd-4555-895c-0fd776977e54">
     <skos:inScheme rdf:resource="http://localhost:8000/2ca243eb-6c61-4e58-8382-abe3bda1f2d7"/>
-    <skos:prefLabel xml:lang="en">{"id": "59da21a0-eee8-4f99-9964-aeba6cf9d426", "value": "EXCAVATION \u2013 NON-ARCHAEOLOGICAL"}</skos:prefLabel>
-    <skos:prefLabel xml:lang="cy">{"id": "1666e3dd-61ea-4a58-bbe9-aa9042f5b918", "value": "CLODDIO \u2013 ANARCHAEOLEGOL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "59da21a0-eee8-4f99-9964-aeba6cf9d426", "value": "EXCAVATION - NON-ARCHAEOLOGICAL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "1666e3dd-61ea-4a58-bbe9-aa9042f5b918", "value": "CLODDIO - ANARCHAEOLEGOL"}</skos:prefLabel>
     <skos:scopeNote xml:lang="en">{"id": "9d21c3e8-bdf8-428e-a9b3-7e310d184ec6", "value": "The non-archaeological excavation of a feature for example during the course of construction. Related term to DEVELOPMENT; UTILITIES INFRASTRUCTURE; EXTRAVTIVE INDUSTRY;"}</skos:scopeNote>
     <skos:broader rdf:resource="http://localhost:8000/48860795-7d7c-4298-bb98-9bec7b3c7ef0"/>
   </skos:Concept>
