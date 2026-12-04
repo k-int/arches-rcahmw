@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600">
+    <dcterms:title xml:lang="en">{"id": "3842fbca-c78c-447c-92ed-ab8c6c72fd68", "value": "HEDS Condition Rating"}</dcterms:title>
+    <dcterms:title xml:lang="cy">{"id": "dea52913-65a2-4140-98a5-94afe7004d38", "value": "BARN AM GYFLWR"}</dcterms:title>
+    <dcterms:description xml:lang="en">{"id": "dc0e8dbf-a2c0-4956-81b5-73841fed163b", "value": "The current or last known condition rating assessment of a monument in relation to state of preservation, perceived damage decay or deterioration. This information should be recorded by all parties undertaking field survey, condition assessment or monitoring of a site or monument, each time a survey is carried out."}</dcterms:description>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/fdeafad2-03c5-4198-b50a-acddd7149bc8"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/8c37f564-a58b-4603-83f1-8134f2cfd22b"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/d114863b-3a5b-4abe-993b-59f3b755aaac"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/7e0407a4-6d7d-42e6-99c2-6bf9ff616a30"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/490384c1-ef8f-4eab-8d36-3d242ce1022f"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/ee25a3fe-1589-4721-80a1-aa906ecf6df0"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/dba17f1f-9537-4b90-bf82-22761b6e5ee3"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/fdeafad2-03c5-4198-b50a-acddd7149bc8">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "8188b785-e973-4de8-81a1-030725f306e0", "value": "VERY GOOD"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "33ad053a-edda-4ca6-8050-ee59ac0d4b9d", "value": "DA IAWN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f63d0126-a945-423e-8c9d-5323b442837b", "value": "Very little sign of or no intrusive vegetation, erosion or other damage/deterioration. No sign of active damage. All or nearly all features are well preserved for the period they represent."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "cedc9f3b-09f2-475e-9f6a-9e0964a790c4", "value": "1"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8c37f564-a58b-4603-83f1-8134f2cfd22b">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "e199cfdf-828b-4920-8f78-d86f693ad914", "value": "GOOD"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7cbb3bc3-8738-473d-9286-f031bfea2207", "value": "DA"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "30006b4e-5452-4e1e-921f-ca7fbfda8406", "value": "The form and structure of the monument survives well and damage is limited. May be some intrusive vegetation or erosion scars or minor localised problems, affecting a small proportion of the site. The damage or deterioration of the monument at its present level does not require any management or conservation measures."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "a849fd6b-3fcd-4f59-9eed-32433fad979e", "value": "2"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d114863b-3a5b-4abe-993b-59f3b755aaac">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "51570bf8-c7e9-4f6b-842f-90d63937b914", "value": "FAIR"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "84d5cb0b-34ef-4c03-991b-31789dec6944", "value": "TEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cebba4e6-20de-4e54-848c-8d7e48055cb5", "value": "Some damage or part destruction of features is apparent. Some elements may be obscured by more recent changes. Any damage or deterioration is localised and does not affect the integrity of the site as a whole. For buildings, this indicates the site is structurally sound, but in need of minor repairs."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "63777868-decd-4608-be7d-09fad77e4b57", "value": "3"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7e0407a4-6d7d-42e6-99c2-6bf9ff616a30">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "745e09d2-9bce-4127-b44b-d7cfe1b516bc", "value": "POOR"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5586c5e9-5bf9-4460-8fa4-d782312d42a3", "value": "GWAEL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cc3c495b-f8fa-449a-b087-2c7d986b7d51", "value": "Damage or decay to the majority of features has occurred and active damage is apparent. The site has major localised problems that affect the form and integrity of the site. For buildings this may be indicated by presence of water penetration, rot, etc and the need for major repairs."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "bc149885-ed47-4475-9393-1df6709d9492", "value": "4"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/490384c1-ef8f-4eab-8d36-3d242ce1022f">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "5d83df63-f579-4ed1-9c96-92b1b29a6778", "value": "VERY POOR"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9430d685-7bd1-4a52-be3f-9f7a5442863f", "value": "GWAEL IAWN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "af03e422-b643-4681-80ad-cd35fe7f2c9c", "value": "The majority of features are so damaged or missing that it is difficult to understand original form. Structural integrity may be compromised or feature has become unstable. The site has extensive problems severely affecting the form and structure of the monument. For buildings, this indicates structural failure or evident instability, or damage by a major fire or other disaster."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "79903a2f-c748-4e0c-a697-6603bc276811", "value": "5"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ee25a3fe-1589-4721-80a1-aa906ecf6df0">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "34c3c77e-8c6b-4126-98c8-541293a7fa48", "value": "DESTROYED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a7320b08-b532-4e04-823c-9784d11fd71c", "value": "DINISTRIWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b2f5e455-9f4b-40f7-bdc2-3a5ff8c78885", "value": "All features of interest are known to be completely destroyed. No further information can be gained from future investigation of the site. If buried features, foundations or basements remain, or potentially remain, use Very Poor."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "ee6568e1-7c52-4724-b221-0c223ff8f2a5", "value": "6"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dba17f1f-9537-4b90-bf82-22761b6e5ee3">
+    <skos:inScheme rdf:resource="http://localhost:8000/917a0214-fba8-4950-9db9-1a304103d600"/>
+    <skos:prefLabel xml:lang="en">{"id": "ea168ce9-cfb2-4db9-87e4-ff16da74fa09", "value": "NOT KNOWN"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "603fbe66-5387-464f-9a83-9261fb377ee2", "value": "ANHYSBYS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "411397cf-a745-43e8-88b9-a584ce5fe1ca", "value": "No information available. Features of interest could not be investigated at the time of assessment for any reason, e.g. obscured by vegetation or building work, or site could not be found."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "44d90275-b124-4ecb-ae99-b2992b1813f2", "value": "7"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/1dcc646f-59d6-47e5-b5d8-a61553e5b875">
+    <skos:prefLabel xml:lang="en">{"id": "9ec0b786-f88e-44ba-a004-0f4971412126", "value": "HEDS Condition Rating"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fdeafad2-03c5-4198-b50a-acddd7149bc8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8c37f564-a58b-4603-83f1-8134f2cfd22b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d114863b-3a5b-4abe-993b-59f3b755aaac"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7e0407a4-6d7d-42e6-99c2-6bf9ff616a30"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/490384c1-ef8f-4eab-8d36-3d242ce1022f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ee25a3fe-1589-4721-80a1-aa906ecf6df0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dba17f1f-9537-4b90-bf82-22761b6e5ee3"/>
+    </skos:member>
+  </skos:Collection>
+</rdf:RDF>

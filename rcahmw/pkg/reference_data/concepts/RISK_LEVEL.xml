@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903">
+    <dcterms:title xml:lang="en">{"id": "0e2fc106-0a25-423a-9793-dae02bd11a09", "value": "HEDS Risk Level"}</dcterms:title>
+    <dcterms:title xml:lang="cy">{"id": "9bf78036-fdea-4385-8ed6-06954bd5c9c6", "value": "LEFEL RISG"}</dcterms:title>
+    <dcterms:description xml:lang="en">{"id": "1260b429-470f-4a1d-9966-86a492e802c9", "value": "The Risk Level of a monument is determined according to the combination of the criteria assessed (condition rating, identified threats, significance of threats and vulnerability of the monument). Risk level is recording the level of risk as a result of the combination of the significance of one or more threats and vulnerability of the monument to each threat type. This information should be recorded by parties undertaking risk assessment work or monitoring or recording work that relies on this information to create suitable management or conservation plans for the site."}</dcterms:description>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/9307b1e0-c6bd-4374-976e-0f8e7758191c"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/717ffe16-37ef-45c3-9040-e33a86af489a"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/add6e568-7fa0-4b98-b66b-9c7be00f58fa"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/cee298bf-11db-4508-8c56-d9db918ce753"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/05df1ac3-b183-422a-aed7-033d76d1df82"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/9307b1e0-c6bd-4374-976e-0f8e7758191c">
+    <skos:inScheme rdf:resource="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903"/>
+    <skos:prefLabel xml:lang="en">{"id": "76cdbdf1-6fd7-4871-af50-323af557eff2", "value": "IMMEDIATE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "55824b8d-01c0-4c81-99f1-7fdb9b204b7b", "value": "DI-OED"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "57d8c0e6-2665-4836-a09a-a0f6d717f54d", "value": "Active identifiable threat or threats, which are having a severe impact upon the monument and require immediate mitigation."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "dba3c341-46d5-4828-ba9c-23814e064a0f", "value": "1"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/717ffe16-37ef-45c3-9040-e33a86af489a">
+    <skos:inScheme rdf:resource="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903"/>
+    <skos:prefLabel xml:lang="en">{"id": "a9cd8632-47d1-46fa-9cee-7c96e2d0c5cd", "value": "HIGH"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "03c694e8-9707-4974-b799-0092f1b55671", "value": "UCHEL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bef591a4-6dff-4133-a655-d39b437db4ae", "value": "Active identifiable threat or threats, which are or have the potential to impact severely upon the monument. Various threats impacting on the site are active and continuing - this will eventually result in an assessment of immediate if no action is taken to reduce the level of risk."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "3937ed53-b042-404a-b468-a1056195fe25", "value": "2"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/add6e568-7fa0-4b98-b66b-9c7be00f58fa">
+    <skos:inScheme rdf:resource="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903"/>
+    <skos:prefLabel xml:lang="en">{"id": "8834c95e-4c1c-4492-a77c-d174db4e9b01", "value": "MEDIUM"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "50a40da3-8780-4935-bdd3-da6953b12e98", "value": "CANOLIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "133dce0a-55c3-4629-a317-48c54a2ea7fa", "value": "There is a continuing medium level of risk to the site if the threats are not resolved however, the results of the threats will not have a severe impact upon the monument in the short to medium term."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "0f4e9311-363b-4310-82d3-2a6c7647360e", "value": "3"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/cee298bf-11db-4508-8c56-d9db918ce753">
+    <skos:inScheme rdf:resource="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903"/>
+    <skos:prefLabel xml:lang="en">{"id": "ac76e7ab-14a5-42eb-aa68-776fd6f332ca", "value": "LOW"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b10e2380-419f-44fb-83bb-0db06ebd5741", "value": "ISEL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "972ca31d-f339-414e-932c-f6d92429e63c", "value": "The level of risk is low and any identified threats are being managed effectively."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "0eb91264-0455-40af-bea9-45906e693b0d", "value": "4"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/05df1ac3-b183-422a-aed7-033d76d1df82">
+    <skos:inScheme rdf:resource="http://localhost:8000/92674d27-9ccf-4975-a31c-c9b41d6b2903"/>
+    <skos:prefLabel xml:lang="en">{"id": "c2207170-6456-409e-8595-89bf2fca68e0", "value": "UNCERTAIN"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "92e3ac24-93d0-46f3-b78c-6434f2eb3752", "value": "ANSICR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2cc9cd83-11cb-4112-8d41-34f3ca75ab87", "value": "The risk to the site could not be determined."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "73a0cc69-9ad9-4865-82b9-caef3f673aaf", "value": "5"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/337d566a-71e9-4c59-b4e6-24a37e8b8737">
+    <skos:prefLabel xml:lang="en">{"id": "aa22279a-cda3-4acd-b291-c99dc28aa48a", "value": "HEDS Risk Level"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9307b1e0-c6bd-4374-976e-0f8e7758191c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/717ffe16-37ef-45c3-9040-e33a86af489a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/add6e568-7fa0-4b98-b66b-9c7be00f58fa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cee298bf-11db-4508-8c56-d9db918ce753"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/05df1ac3-b183-422a-aed7-033d76d1df82"/>
+    </skos:member>
+  </skos:Collection>
+</rdf:RDF>
