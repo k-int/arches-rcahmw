@@ -28,7 +28,7 @@
 </skos:Concept>
 
 <skos:Collection rdf:about="http://localhost:8000/1a161d2b-5887-4ad2-800e-ffa073f3b2bd">
-    <skos:prefLabel xml:lang="en">{"id": "45f3157e-cfb5-407d-8565-6f910581e281", "value": "FISH Components Thesaurus"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "b1db45d9-b7bf-4423-a27c-f5262cc14a67", "value": "FISH Components Thesaurus"}</skos:prefLabel>
 
     <skos:member>
         <skos:Concept rdf:about="http://localhost:8000/195d2dda-6498-37cb-9316-6a6c93eab8d6">
