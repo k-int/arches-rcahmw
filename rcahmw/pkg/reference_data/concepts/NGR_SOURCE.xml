@@ -10,8 +10,7 @@
                 <arches:sortorder xml:lang="en">{"id": "13d9d87e-04db-4f4f-b82f-ed382284232c",
                     "value": "4"}</arches:sortorder>
                 <skos:scopeNote xml:lang="en">{"id": "78df8f66-e3fd-46e4-b2a5-ed44f7a9822b",
-                    "value": "Grid reference obtained by a handheld Global Positioning System that
-                    has not been calibrated to a base station."}</skos:scopeNote>
+                    "value": "Grid reference obtained by a handheld Global Positioning System that has not been calibrated to a base station."}</skos:scopeNote>
                 <skos:prefLabel xml:lang="cy">{"id": "42fe8086-08b6-49f1-9741-1c0b508416d8",
                     "value": "System leoli fyd-eang yn y llaw"}</skos:prefLabel>
                 <skos:inScheme
@@ -23,8 +22,7 @@
                 <arches:sortorder xml:lang="en">{"id": "36268fa7-1cff-40ec-a9a3-e3039d0be493",
                     "value": "3"}</arches:sortorder>
                 <skos:scopeNote xml:lang="en">{"id": "19cbb904-1ae3-47e1-9d24-30ce4780f1bc",
-                    "value": "Grid reference obtained by using a Global Positioning System that is
-                    calibrated using an accurately established base station."}</skos:scopeNote>
+                    "value": "Grid reference obtained by using a Global Positioning System that is calibrated using an accurately established base station."}</skos:scopeNote>
                 <skos:prefLabel xml:lang="cy">{"id": "f3c6cd9f-a590-41b2-b104-5aafa5ff3d85",
                     "value": "System leoli fyd-eang wahaniaethol"}</skos:prefLabel>
                 <skos:inScheme
@@ -44,8 +42,7 @@
                 <skos:prefLabel xml:lang="en">{"id": "3b9cb925-77d4-47e7-8421-798002996cb6",
                     "value": "Online map resources"}</skos:prefLabel>
                 <skos:scopeNote xml:lang="en">{"id": "f5a0067b-00f4-40a0-8d22-8560afbb40bf",
-                    "value": "Grid reference has been obtained using an on-line mapping system other
-                    that the Ordnance Survey such as Bing Maps or Google Earth."}</skos:scopeNote>
+                    "value": "Grid reference has been obtained using an on-line mapping system other than the Ordnance Survey such as Bing Maps or Google Earth."}</skos:scopeNote>
             </skos:Concept>
         </skos:hasTopConcept>
         <skos:hasTopConcept>
@@ -55,8 +52,7 @@
                 <arches:sortorder xml:lang="en">{"id": "c3ab3fdd-1607-45d7-bb24-3ca966be8cad",
                     "value": "1"}</arches:sortorder>
                 <skos:scopeNote xml:lang="en">{"id": "ec0f1776-adf4-43a4-9b51-dd934e9b64cd",
-                    "value": "Grid reference obtained from a modern digital version of Ordnance
-                    Survey mapping, such as LandLine."}</skos:scopeNote>
+                    "value": "Grid reference obtained from a modern digital version of Ordnance Survey mapping, such as LandLine."}</skos:scopeNote>
                 <skos:inScheme
                     rdf:resource="http://localhost:8000/69853217-919d-4f64-896b-ef728538612f" />
                 <skos:prefLabel xml:lang="en">{"id": "1fc8fff8-60b5-44c6-a653-385990de19e1",
@@ -66,8 +62,7 @@
         <skos:hasTopConcept>
             <skos:Concept rdf:about="http://localhost:8000/8ccfa56e-5b54-4997-bfef-6a21c8cfbb85">
                 <skos:scopeNote xml:lang="en">{"id": "23473bc2-abed-4217-b02a-172d6b7c9320",
-                    "value": "Grid reference has been obtained from a hand-held device such as a
-                    mobile phone."}</skos:scopeNote>
+                    "value": "Grid reference has been obtained from a hand-held device such as a mobile phone."}</skos:scopeNote>
                 <skos:inScheme
                     rdf:resource="http://localhost:8000/69853217-919d-4f64-896b-ef728538612f" />
                 <arches:sortorder xml:lang="en">{"id": "c0dbfaf6-9d97-4fc7-8853-306131d165fe",
@@ -85,8 +80,7 @@
                 <skos:inScheme
                     rdf:resource="http://localhost:8000/69853217-919d-4f64-896b-ef728538612f" />
                 <skos:scopeNote xml:lang="en">{"id": "b323a09a-37e0-45b3-aee9-be71f1acec85",
-                    "value": "Grid reference derived from a pre-1936 Ordnance Survey map that used
-                    the Cassini projection."}</skos:scopeNote>
+                    "value": "Grid reference derived from a pre-1936 Ordnance Survey map that used the Cassini projection."}</skos:scopeNote>
                 <skos:prefLabel xml:lang="cy">{"id": "b2328d73-d18a-4deb-8938-25756bc25173",
                     "value": "Map cyfres y siroedd gan yr Arolwg Ordnans"}</skos:prefLabel>
                 <arches:sortorder xml:lang="en">{"id": "a54674b0-aa9a-415d-98b2-e3ebc1cd1a4e",
