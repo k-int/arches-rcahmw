@@ -30,14 +30,14 @@
 </skos:Concept>
 
 <skos:Collection rdf:about="http://localhost:8000/1a161d2b-5887-4ad2-800e-ffa073f3b2bd">
-    <skos:prefLabel xml:lang="en">{"id": "45f3157e-cfb5-407d-8565-6f910581e281", "value": "FISH Components Thesaurus"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "b1db45d9-b7bf-4423-a27c-f5262cc14a67", "value": "FISH Components Thesaurus"}</skos:prefLabel>
     <skos:member>
         <skos:Concept rdf:about="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7">
             <skos:member>
                 <skos:Concept rdf:about="http://localhost:8000/2aa74576-71bb-3bb6-807e-38517346e7ae">
-                    <skos:member rdf:resource="5dbf5860-2801-4732-a4c8-99917ae76e12"/>
-                    <skos:member rdf:resource="e6104450-99a0-4794-9e8d-e9a9a8dfd6a0"/>
-                    <skos:member rdf:resource="cb6f5329-1640-421d-89b6-0db47e62efd7"/>
+                    <skos:member rdf:resource="http://localhost:8000/5dbf5860-2801-4732-a4c8-99917ae76e12"/>
+                    <skos:member rdf:resource="http://localhost:8000/e6104450-99a0-4794-9e8d-e9a9a8dfd6a0"/>
+                    <skos:member rdf:resource="http://localhost:8000/cb6f5329-1640-421d-89b6-0db47e62efd7"/>
                 </skos:Concept>        
             </skos:member>
         </skos:Concept>

@@ -13,38 +13,38 @@
 
 <skos:Concept rdf:about="http://localhost:8000/364a4899-ae7f-4071-8f8a-53b56e9ba08b">
     <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
-    <skos:prefLabel xml:lang="en">{"id": "359410e8-ffe2-4ca3-97e9-ded0b70f5dee", "value": "Piano"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "359410e8-ffe2-4ca3-97e9-ded0b70f5dee", "value": "Piano Organ"}</skos:prefLabel>
     <skos:broader rdf:resource="http://localhost:8000/14de7a43-6ecb-3b5c-84e8-a1b21eeeac50"/>
 </skos:Concept>
 
 <skos:Concept rdf:about="http://localhost:8000/d9da4f69-ff2f-4f9f-9bd7-5eead9052ad1">
     <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
-    <skos:prefLabel xml:lang="en">{"id": "32de150a-ab97-4bf3-a717-56f1de75fa44", "value": "Electric"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "32de150a-ab97-4bf3-a717-56f1de75fa44", "value": "Electric Organ"}</skos:prefLabel>
     <skos:broader rdf:resource="http://localhost:8000/14de7a43-6ecb-3b5c-84e8-a1b21eeeac50"/>
 </skos:Concept>
 
 <skos:Concept rdf:about="http://localhost:8000/bc7750c8-468b-4dd9-b45d-97d1e5853f28">
     <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
-    <skos:prefLabel xml:lang="en">{"id": "c33160ac-afb3-455b-bdca-ddfc37d26ed1", "value": "Pipe"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "c33160ac-afb3-455b-bdca-ddfc37d26ed1", "value": "Pipe Organ"}</skos:prefLabel>
     <skos:broader rdf:resource="http://localhost:8000/14de7a43-6ecb-3b5c-84e8-a1b21eeeac50"/>
 </skos:Concept>
 
 <skos:Concept rdf:about="http://localhost:8000/e06fa612-9315-443a-bbec-59f2d0a33f33">
     <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
-    <skos:prefLabel xml:lang="en">{"id": "f14e7673-43cc-4d26-affe-a2e57c348eb8", "value": "Harmonium"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "f14e7673-43cc-4d26-affe-a2e57c348eb8", "value": "Harmonium Organ"}</skos:prefLabel>
     <skos:broader rdf:resource="http://localhost:8000/14de7a43-6ecb-3b5c-84e8-a1b21eeeac50"/>
 </skos:Concept>
 
 <skos:Collection rdf:about="http://localhost:8000/1a161d2b-5887-4ad2-800e-ffa073f3b2bd">
-    <skos:prefLabel xml:lang="en">{"id": "45f3157e-cfb5-407d-8565-6f910581e281", "value": "FISH Components Thesaurus"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "b1db45d9-b7bf-4423-a27c-f5262cc14a67", "value": "FISH Components Thesaurus"}</skos:prefLabel>
     <skos:member>
         <skos:Concept rdf:about="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7">
             <skos:member>
                 <skos:Concept rdf:about="http://localhost:8000/14de7a43-6ecb-3b5c-84e8-a1b21eeeac50">
-                    <skos:member rdf:resource="364a4899-ae7f-4071-8f8a-53b56e9ba08b"/>
-                    <skos:member rdf:resource="d9da4f69-ff2f-4f9f-9bd7-5eead9052ad1"/>
-                    <skos:member rdf:resource="bc7750c8-468b-4dd9-b45d-97d1e5853f28"/>
-                    <skos:member rdf:resource="e06fa612-9315-443a-bbec-59f2d0a33f33"/>
+                    <skos:member rdf:resource="http://localhost:8000/364a4899-ae7f-4071-8f8a-53b56e9ba08b"/>
+                    <skos:member rdf:resource="http://localhost:8000/d9da4f69-ff2f-4f9f-9bd7-5eead9052ad1"/>
+                    <skos:member rdf:resource="http://localhost:8000/bc7750c8-468b-4dd9-b45d-97d1e5853f28"/>
+                    <skos:member rdf:resource="http://localhost:8000/e06fa612-9315-443a-bbec-59f2d0a33f33"/>
                 </skos:Concept>        
             </skos:member>
         </skos:Concept>
