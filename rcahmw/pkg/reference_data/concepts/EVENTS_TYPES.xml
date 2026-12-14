@@ -1,0 +1,1344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655">
+    <dcterms:title xml:lang="en">{"id": "467eba62-f59b-498c-8d35-8482c622a773", "value": "HEDS Event Type"}</dcterms:title>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/dd7c086a-a41d-4541-a643-d40fadbe6527"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "bb001b44-5a40-4f78-9a7e-d8771a07873f", "value": "INTRUSIVE EVENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "233444d5-4cce-4e52-bf8e-d5e2d47d15ef", "value": "DIGWYDDIAD YMWTHIOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "99416012-e3fa-437c-b9e0-9601659e4d8f", "value": "Broad term for an event that has an effect on the monument"}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "3b02afb7-5007-4b9a-aaf6-665db45140cf", "value": "1"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a6943160-a791-4af1-85df-5caee0bdb3bc", "value": "ARCHAEOLOGICAL INTERVENTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "8b384161-8902-43a1-aeb5-9ce2c83f41f3", "value": "YMYRRAETH ARCHAEOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f55ba46f-dab5-437a-8986-0a6dc207707e", "value": "An event that uses techniques of archaeological investigation to record a monument."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/739a0510-2c2e-46ac-b165-c62b72ef314f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f0a4d079-12f8-48b7-aa0d-2f36295f282c", "value": "ANTIQUARIAN EXCAVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "562c03db-8224-4f72-828f-2f8734c064cd", "value": "CLODDIAD HYNAFIAETHOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ed3a01da-aec4-4d8d-987c-ec2c1ebdbf44", "value": "Excavations carried out by antiquarians (Those who studied sites and landscapes prior to archaeology and architectural history becoming established disciplines in the 19th century) and reported through publication or from unpublished manuscripts."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ccc4227c-0dda-4fc0-8da4-97ee4477cc02">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f41ca9dc-79e3-43f5-a0af-3572fd2f01c5", "value": "AUGER SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "30651b24-720f-497f-9b6a-f0e58d089871", "value": "AROLWG TARADROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f8c81694-8847-46b3-a19b-040e1b876432", "value": "Transect or area-based arrangements of drilled auger-holes used to describe deposits and collect samples. For example conducted as part of a peat survey."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+    <skos:broader rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/54ad0e90-5615-44f5-95af-dec8cf157cf8">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "17f00ee3-f07e-4760-8f3e-d0fe903e2f55", "value": "BOREHOLE SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "05f8b1fe-e8e2-489e-864b-9594d485bae0", "value": "AROLWG BOSIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9e2ec8fb-1529-4dba-b8f0-8a0fca4d386b", "value": "Type of survey involving the drilling of deep and narrow shafts in the ground used to describe deposits, understand stratigraphy and collect core samples."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9b599d9d-ccd7-4e3d-96f3-fef4725a3e9d">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a0702f4e-4a34-41be-8056-7a9c3c568c34", "value": "DESK BASED ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2f7eefce-8fe7-45de-a9b9-aa2e99821837", "value": "ASESIAD WRTH DDESG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f864c2e5-7f90-4b7c-99d1-023de985564b", "value": "A programme of assessment of the known or potential archaeological resource within a specified area or site on land, inter-tidal zone or underwater by the consultation and collation of existing written, graphic, photographic and electronic data."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d20f6202-6d6b-4afa-89fb-6efa4aae4c5f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f0cb646b-0d82-47a5-8afb-278721c5cc9e", "value": "EVALUATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "545dbd52-9f60-45c3-ac29-d042ca38df38", "value": "GWERTHUSIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8ee33118-ff50-4e55-abb3-74c84c063b6c", "value": "A limited programme of intrusive fieldwork which determines the presence or absence of archaeological features, structures, deposits, artefacts or ecofacts within a specified area or site on land, inter-tidal zone or underwater."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/32e422cd-e4f7-4b08-b271-137b5888ced3">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e90fcb16-5f5b-4a30-a99a-dae5f93d6a05", "value": "EXCAVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2cecc221-1c6d-47a0-b48e-9a5e308d0848", "value": "CLODDIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "47a32218-9529-4dcd-94d0-448c68a7006e", "value": "Controlled intrusive fieldwork which examines, records and interprets archaeological deposits, features and structures and, as appropriate, retrieves artefacts and ecofact remains within a specified area or site on land, inter-tidal zone or underwater."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0e29b74c-4a14-42ce-b5ba-d0c5b9d8bb95">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "23d332b3-72b9-4a12-b6d0-7d4aa5f011a8", "value": "FIELD OBSERVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e59b34d4-2c60-446a-ab1e-009e02ebf89b", "value": "ARSYLWI YN Y MAES"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bcb4ce6d-5ce7-457c-abc1-e9900548360e", "value": "Periodic visits being made to a site by an archaeologist to record archaeological deposits and recover finds that have come to light since the previous visit. An archaeological presence is not maintained during groundwork as it is with a watching brief."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3f5434d3-103a-45e9-bdab-29afa76782fe">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "bbd5ec2c-4954-41d0-a0c5-412e0381241f", "value": "METAL DETECTOR USE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2d59de37-cf97-43f4-906e-584e4cc6c3e6", "value": "DEFNYDDIO CANFODYDDION METELAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e9ff08d6-48e1-41b5-8d88-42d5b6d58705", "value": "The unsystematic use of a metal detector to hunt for and recover buried coins or artefacts; alternatively the use of a metal detector to locate metal artefacts on an archaeological excavation that otherwise would go unnoticed."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/55cd4b33-b47d-4989-9883-dce4288c658e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "3b8b6163-01fe-4b01-ba23-be5de00ee18b", "value": "VISUAL IMPACT ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7ff917de-49f3-4426-872c-5378963f2e74", "value": "ASESIAD O\u2019R EFFAITH WELEDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cafd5817-fd9b-446a-8edb-043400212801", "value": "A systematic analysis of the possible visual impacts resulting from a proposed development and the investigation of the means available to mitigate the effects of such proposals prior to implementation. Visual impact is defined as a change in the appearance of a place and its surroundings."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9423e818-113b-41e1-a148-91f748579cc5">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "46458b4e-1615-4269-9d98-34787c236124", "value": "WATCHING BRIEF"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6936e57b-bda7-402c-8fcc-2c85f0c8c282", "value": "BRIFF GWYLIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5e20ae55-6126-49e3-af2a-56b621c90eb6", "value": "A formal programme of observation and investigation conducted during any operation carried out for non-archaeological reasons that may damage archaeological deposits. This will be within a specified area or site on land, inter-tidal zone or underwater."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "c4b847ad-e9a3-4efd-83d4-98b9bd273d7e", "value": "ENVIRONMENTAL INTERVENTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a85e436c-c99a-4f39-9894-4549be5e8274", "value": "YMYRRAETH AMGYLCHEDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9a31091c-d9f4-42ab-8910-2fe152fb3eff", "value": "An intervention that uses techniques of environmental archaeology to investigate the archaeological resource."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ad08bb14-4ed7-42b1-a56a-356162a35b8b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "6ec5256e-4ccb-47f8-9c05-f37016dfbbf8", "value": "CORE SAMPLING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3519d0d1-6361-4601-95cb-4b726798486b", "value": "SAMPLU CREIDDIAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "89b27c88-c117-404a-8225-701a39ccb94d", "value": "The retrieval of samples for laboratory analysis from buried features that have been sampled using coring equipment. Use for cases where the sampling method does not fit under Auger Survey or Borehole Survey."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/95a92261-9cb2-4d99-840e-4dcf7c4bd40b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "4bb0495d-5e81-4a22-b58e-60b0f347e133", "value": "DENDROCHRONOLOGICAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "da914c0f-46b6-4b4d-b4db-77c47c2b3aab", "value": "AROLWG DENDROCRONOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "380a97ff-56cc-49ff-ba32-e91bac25bc3e", "value": "The extraction of wood samples for dating analysis. Tree ring dating is the science of dating cultural and environmental events in the past by comparative study of the growth rings in trees and aged wood."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/cf025692-d6c7-4f92-81e3-749ca9d8053e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "21e0a9b9-6614-4d3c-8b3a-f4c80125e482", "value": "ENVIRONMENTAL SAMPLING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d5d630c0-e4f4-4ce9-b59b-0ed2599b8586", "value": "SAMPLU AMGYLCHEDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a69d28bf-4d80-46af-8f81-de66ee3a725c", "value": "Removal of samples from deposits, including archaeological contexts to recover information about past environments and economies, retrieve material for scientific dating and for the investigation of the deposits themselves e.g. formation processes."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c22fcead-2bdd-4264-a6d3-e1e322af0a9b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5d9c170e-7c42-4b54-af6a-3383186d7e56", "value": "GEOCHEMICAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "cac88305-1011-46ff-a83d-e0597ef7a487", "value": "AROLWG GEOCEMEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "72a298c5-e71b-47b8-80bb-2fa61344289a", "value": "The taking of samples at regular intervals from the surface of a study area in order to retrieve information on the different chemical elements present."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ffa461f9-70d0-4a89-a2e8-5b77f2173999">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "0491cbe5-4119-46e8-8ae6-68cb46619845", "value": "PHOSPHATE SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6f793398-bfe3-4cf3-a62a-16d9ca1f08af", "value": "AROLWG FFOSFFADAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "eeea5abc-370a-4839-a636-259a85bdab3a", "value": "The systematic collection of samples from a defined study area analysed for phosphate content. Elevated concentrations of phosphate are a generalised signature of human activity."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c22fcead-2bdd-4264-a6d3-e1e322af0a9b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/53770364-041e-4abe-9b90-6e4c643e9db5">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "6c792ff5-1385-42dd-8558-b89f34d5e1f9", "value": "X RAY FLUORESCENCE SURVEY (XRF)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6bb5b173-302a-4308-9702-5efb8efe55cf", "value": "AROLWG FFLWOROLEUEDD PELYDR X (XRF)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a217ad69-69f0-42fd-a30b-d2488f304734", "value": "The systematic use of portable X-Ray Fluorescence equipment to retrieve information on the different chemical elements present in the soil"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/c22fcead-2bdd-4264-a6d3-e1e322af0a9b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "4a659ea7-55e6-4cf1-abed-f8e67447ebc8", "value": "FIELD SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "402a5570-ce64-426d-b8f8-c39216d0c958", "value": "AROLWG MAES"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bbd0d542-9414-47e0-807d-11802a5f2053", "value": "An event that uses techniques of archaeological field survey to investigate the archaeological resource. Use more specific term where appropriate."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6d486061-19b9-4c65-9610-9127af85a3b4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "361688da-ef0c-4479-9163-42f59bf9be6b", "value": "ANTIQUARIAN OBSERVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "53ee819f-6789-4546-8958-cceb367b554f", "value": "SYLW HYNAFIAETHOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "48f9176e-1f79-4937-a7b5-8f737ea04a8c", "value": "Observations made by antiquarians (Those who studied sites and landscapes prior to archaeology and architectural history becoming established disciplines in the 19th century) and reported through publication or from unpublished manuscripts."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b4d0f312-cd5f-4496-b882-58067220c1aa">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "11f6c3b1-5053-4672-acce-b6a186adbaae", "value": "ARCHITECTURAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e6dab65d-a15a-4670-9e8a-f04acd6e6159", "value": "AROLWG PENSAERN\u00cfOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3c9cd7cd-0735-4753-872e-caf578c56fc7", "value": "Recording and analysis of built structures utilising close observation as well as manual or electronic survey equipment such as GPS and REDM (Reflectorless Electromagnetic Distance Measurement). Includes research, fieldwork and a report."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e732a354-2aab-4754-946c-7ac90e3f3182">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a9743063-43fa-496d-b7b5-1711dafa18fd", "value": "BOSING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "1b71b7f4-80ba-4b97-998b-456ea0b3123f", "value": "AROLWG BOSIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "37ffd2e1-0ebb-44b2-a439-39caae48d978", "value": "A subsurface detection method performed by striking the ground with a heavy wooden mallet or a lead-filled container on a long handle."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/468d099d-cf72-411e-a6f0-8f91af89c880">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "19b0548c-3ab8-4d5c-afdc-bb8d0a64631c", "value": "BUILDING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e2be9a45-7d75-4000-9faf-634e245a6a80", "value": "AROLWG O ADEILADAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ba708851-d61d-4423-ab4e-04672d78754a", "value": "A descriptive survey involving the systematic measurement and recording of the dimensions or features of a building. May also include the taking of photographs. Where the survey is accompanied by systematic investigation and analysis, use Architectural Survey."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/00e6dc68-6edc-4daa-b22e-76be899ec380">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "53111c17-1056-437b-a4ce-ec5e3d09d8e7", "value": "DOWSING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "222dba4c-196b-43ea-9caf-de8de84fbaed", "value": "AROLWG DEWINIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "04071db4-d69c-4842-8ac1-e37237ee66a4", "value": "The supposed detection of subsurface features by employing a twig, copper rod, pendulum, or other instrument. Discontinuous movements in these instruments are believed by some to record the existence of buried features."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/59f57be4-daf8-404f-8209-698fb0200d65">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "b5376a23-0c26-4700-9859-76a30f928ffa", "value": "FIELD VISIT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d97ead03-0e5f-45eb-bd08-3cdc2dcf6d16", "value": "YMWELIAD \u00c2\u2019R MAES"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d139c1ad-79ad-49ef-a9e6-677013119fcc", "value": "A site visit to ascertain the nature, extent and possibly condition of the site and its surrounding environs by means of a visual inspection from which a written and/or photographic record is made."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5c4e7500-7cd8-4a91-ac9e-39bcaabb5917">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5c38f03e-75b6-469d-ac6a-fcf5704f77d5", "value": "FIELD WALKING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9a3cfea4-9ab6-4803-9626-686f63ca0d62", "value": "AROLWG WRTH GERDDED Y CAEAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f646ba94-40a4-4007-a752-2b6e6f179580", "value": "The study of ground surfaces and collection of visible archaeological material. Fieldwalking can be carried out either unsystematically or systematically such as line-walking, grid collection and transect or quadrant sampling."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/033e2292-ff8e-4b98-85bf-ac5fc0179fd2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5700a85e-0492-48f5-9728-783bf3288503", "value": "GEOMORPHOLOGICAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e1c5c9fc-e4f6-4415-8e68-2cbed351e473", "value": "AROLWG GEOMORFFOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "dc7ca1d1-a96e-461c-a3e9-4870ccc77fbb", "value": "Field survey undertaken to investigate land formation processes often carried out in association with, or in the vicinity of, an archaeological site, or as part of a wider landscape project."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d90b1a33-b427-433f-bf95-6aebc849f987">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "7d90b707-a72a-4f85-8451-7daeebb4e4be", "value": "GRAVEYARD SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "41680099-4cd5-48e4-b6ad-ca01c1cd4fa7", "value": "AROLWG MYNWENT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6f2236f8-5286-483e-9e09-925011126706", "value": "The systematic survey and recording of graveyards and burial spaces recording the position of individual grave markers and the detail of any inscriptions."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ff4d3c90-12a9-40a2-9852-14accafbf237">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d6b77869-c28f-4310-980a-26daada52004", "value": "GROUND TRUTHING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "db6f11e6-686d-48bf-925d-9b0a24408090", "value": "AROLWG GWIRIO YN Y FAN A'R LLE"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "922dfabe-608d-46a9-8029-07d2e54e18aa", "value": "Field survey specifically to locate or attempt to confim physical evidence of features noted from remote sensing data, results and outputs such as airborne LiDAR survey or aerial photography."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/11db0525-8fcf-4577-9d8b-e326c04aeb18">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "c82d3502-7be4-4a56-880a-b2458b39cb1d", "value": "HEDGEROW SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "262ae1bf-e3f7-44d5-85a5-129f5170ade2", "value": "AROLWG O\u2019R GWRYCHOEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f45f84a6-4bb8-4771-89cb-8d83c1029feb", "value": "The assessment of the age of a hedge based on its nature, condition and the number and type of woody plant species present. Most surveys make use of Hooper\u2019s hypothesis which states that for every 27m a new woody species invades a hedge every 100 years."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3f039a1f-98cd-4415-8568-ab40190b6ab4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "be02025a-6adb-4a6a-a3d8-d84033d8e270", "value": "LASER SCANNING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fc8b02ba-0f0c-4158-b5d3-c9a9375ee294", "value": "AROLWG SGANIO-\u00c2-LASER"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "4044865c-bda7-49f2-8f91-d0031bd82f3b", "value": "The recording of a surface, or surfaces, using scanning technologies, to create a 3D model of the target structure/object."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e73f0857-d406-43d6-a65c-c3c73efe4343">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d711411a-2b0d-4609-b45a-d7fa2ba2831e", "value": "METAL DETECTING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e45473e3-5a52-4bce-a3e4-afd24e9992df", "value": "AROLWG CANFOD METELAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1f17f566-85dc-4567-9431-81263f81f5b9", "value": "Structured and carefully executed scanning of the ground surface with a metal detecting device in order to recover surface scatters of metal objects and plot them spatially within the study area; a technique useful in battlefield archaeology."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "1c9fca74-95f1-437d-8ae2-0a83046c99c1", "value": "METRIC SURVEY"}</skos:prefLabel>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/473cde47-0988-45b1-b7c6-b783af35a7e6">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e8b78e4b-db94-4d3f-8172-90e5f9cba526", "value": "TOPOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "29ce76e7-f138-4e4f-aaa8-852c8e12e003", "value": "AROLWG TOPOGRAFFIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e050c68d-6e8f-431d-96aa-c922f4d4a74a", "value": "The controlled measurement of natural and artificial landscape features to produce a measured plan or a 3D data set reading as a plan. Features are depicted by either hachures, symbols or contour lines."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "eb70aa91-bf72-46f9-a61f-9087c39c6015", "value": "MARINE SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f1e75dcb-5bf4-4652-8248-48f91fa50bff", "value": "AROLWG MOROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9a781e34-d557-4884-be5a-9bb054cf35e9", "value": "An event that uses techniques of archaeological marine survey to investigate the archaeological resource. Use more specific term where appropriate."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5ee7a458-9ef3-4809-97f1-89527ff28b75", "value": "MARINE GEOPHYSICAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "478822f2-29c7-46d9-86d0-0cd66d9d1ed6", "value": "AROLWG GEOFFISEGOL MOROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e09892f1-0bbc-437a-8c8f-6414a5d97a74", "value": "Marine sub-surface mapping of archaeological features using different sensing technologies. Use specific type where known."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8b4179ca-187f-4db1-a4ce-665997d39f88">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a5f2c413-9278-4052-953a-3d561f55a634", "value": "3D SEISMIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "1157bea5-a02b-45f6-8ae4-12da233d8ca1", "value": "AROLWG SEISMIG 3D"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e1dd2ad7-ebe3-4ae8-b1e0-17028ed446af", "value": "A maritime technique similar in theory to sub bottom profilers, however for 3D seismic surveys the receiver array is more complex involving multiple receivers so that a volume of sediment is studied rather than a single 2D line."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/150b6145-4498-440a-9230-8ddd5fbf75d4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "958d461f-c4bb-423a-91bf-9ab3d0e9471b", "value": "BATHYMETRIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ba1b419e-9cae-4035-8e23-441f273104d7", "value": "AROLWG BATHYMETRIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d74b81f4-5c2a-4d3b-b060-52d90d038bfb", "value": "A maritime investigation that records depth data which can be used to map submerged topography utilising echo sounders which emit a short acoustic pulse. Depth is calculated by measuring the time taken for the pulse to be reflected back to the transducer."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a3b11e9b-a77e-4fff-80b3-a3cce79ceaf1">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "4a08e212-c338-4248-82e6-f0f5ec96b288", "value": "MAGNETOMETRY SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ee921a2c-3220-44bc-9ceb-a07455b501d4", "value": "AROLWG MAGNETOMETREG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9f361637-da7f-4446-9bb8-a3e788f6f6f9", "value": "Survey using a magnetometer, a device capable of detecting variations in magnetic susceptibility between topsoils, subsoils and rocks, can also be used in a maritime context to detect variations in the magnetic field of seabed sediments."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9ba0f24b-d7b1-4bff-ae6d-b56f42b52444">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "58e57b2a-a8a4-4f78-9de5-a8adc6750dc2", "value": "MULTI BEAM ECHO SOUNDER SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e7bed0b6-05c3-49fe-b908-ba77f39b7aa9", "value": "AROLWG ECOSEINIWR AMLBALADR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2e757b9b-af82-4a89-ae24-1b0051d79b3a", "value": "An underwater technique used to create 3D terrain models and to record objects on the seabed through the comparative analysis of reflections from high frequency sound waves emitted in multiple beams allowing large swathes of the seabed to be surveyed."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/13b4cc55-8f9c-4a4a-ad7a-e0966743d801">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "ae645a56-682a-4116-b862-0465dc747d0a", "value": "SIDE SCAN SONAR SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "003c9310-858b-4a99-a485-40eb47bc296a", "value": "AROLWG SONAR SGANIO O'R OCHR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e20eb7fd-69f9-4b2c-b7a3-2696d5e1705a", "value": "Underwater investigation of the seabed, using side-looking sonar device that emits fan shaped acoustic pulses down toward the seafloor. The intensity of the acoustic reflections from the sea floor are recorded as an image of the seabed."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/122b02f2-dcab-441d-a684-bce5a4abfaf7">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a166094f-5643-489f-9813-890df94aac67", "value": "SINGLE BEAM ECHO SOUNDER SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e4da6da7-0eb7-44f0-b2b5-fe99803a62c5", "value": "AROLWG ECOSEINIWR UN PALADR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7477daee-a2ec-4cbd-bd19-a40524c98e63", "value": "An underwater technique that records bathymetric (depth) data by generating point depths in a line directly beneath the transducer mounted on a vessel as it progresses along the acquisition line."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/4c84c78a-86a6-409a-bfaf-d6fa251f1dac">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "80ecf2a0-7b8a-4e6d-9f8b-fdda40a60bec", "value": "SUB BOTTOM PROFILING SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "dbaaa392-21c4-4354-9325-4142b1d00e8c", "value": "AROLWG PROFFILIO ISWAELODOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cf6094e0-7952-4d39-b0bf-47dc14705331", "value": "Used to identify and measure various sediment layers that exist below the seabed. A sound source emits a signal vertically downwards and a receiver monitors the return signal that has been reflected off the seafloor and sub seabed sediment layers."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5899370a-e861-4882-8fc8-841f732acbb4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "c0f7a749-7d6c-4a24-a6e0-d65d3327ee89", "value": "SONAR SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d96df306-883d-48b3-ba9e-06361e211eef", "value": "AROLWG SONAR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f350bc6d-46c7-432a-ba3d-0b688912caae", "value": "Active sonar systems are based on the behaviour of sound waves in water; acoustic energy is transmitted and the time for the returning echo is measured to allow submerged seabed features to be mapped."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/34854cfe-cce6-4a60-9f89-afd405a11947">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "42b50dbb-73b2-421b-9b48-24012e33831e", "value": "UNDERWATER EVALUATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f939a305-ac99-4b11-b084-ce819340f901", "value": "GWERTHUSO TANDDWR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5292d486-796a-4d1f-a387-6d7f8b8aae00", "value": "A limited programme of intrusive fieldwork which determines the presence or absence of archaeological features, structures, deposits, artefacts or ecofacts within a specified underwater area through deployment of divers and/or an ROV."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b74c9ad8-11ec-4163-ad4c-ea742c0071ce">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "64a4eac1-7177-42cd-a71a-1887bfdc7c60", "value": "UNDERWATER EXCAVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e698cf7f-47a6-420e-ac20-9ca6795b8cbc", "value": "CLODDIO TANDDWR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "432b502c-2e46-4bed-93a0-b3208c696615", "value": "Controlled intrusive fieldwork which examines, records and interprets archaeological deposits, features and structures and, as appropriate, retrieves artefacts and ecofact remains within a specified underwater area through deployment of divers and/or an ROV."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/4f6972d4-1f65-4bf3-b8cd-e7aee6263fbb">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "68f7da70-d0e2-44d6-9a58-0d0030949df0", "value": "UNDERWATER SITE INSPECTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3107641d-c044-4033-8174-ea0c06e1dff8", "value": "ARCHWILIO SAFLE TANDDWR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "dc07c4c1-8e78-408e-89a8-4e09814b6023", "value": "An assessment of a known wreck or underwater archaeologcial site through diving or use of a Remotely Operated Vehicle (ROV)."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a4be13e0-fb82-4a54-b82d-46d3611f5fdb">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "ab257377-ba0b-462b-8a0b-74c8355f4a4a", "value": "UNDERWATER SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "019fc01a-2fec-4274-853d-15ff8276d22a", "value": "AROLWG TANDDWR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a5df0afc-3605-4e0e-9590-6cd7a4be231e", "value": "The non intrusive processes by which information is collected about the location, distribution and organisation of past human activities that are now submerged by water through deployment of divers and/or an ROV. The approaches can be either extensive or intensive depending on the objectives."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "84200ff2-4dc3-4ae1-b44f-91273d8eb8f1", "value": "NON ARCHAEOLOGICAL INTERVENTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2c39bf3a-0b4a-4dc9-bf78-1e6b8f860ed3", "value": "YMYRRAETH YN ANARCHAEOLEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "8bb63ff6-8a2c-4d29-a85a-96fe3a72c5c0", "value": "Any activities, that have a physical impact upon the archaeological resource where the purpose is not primarily archaeological research."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f2aab9fd-ca2b-4fba-b2ff-4bd4598b812d">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "6532ff95-6d94-4e36-ad5f-7deff23181eb", "value": "CASUAL OBSERVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7de08433-60bc-4d77-84dd-6af541ca06d1", "value": "ARSYLWI WRTH FYND HEIBIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "5d3bd00e-fe6e-4f66-88c0-9916ebb1149a", "value": "The unplanned observation of archaeological features or the recovery of artefacts of interest, for example either random finds by members of the public or the unplanned observation of archaeological features during the course of unmonitored developments."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2e35b137-42c1-4eae-be39-e9c3b16de4fb">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "12a7a019-1c0d-4557-9fec-7c77531b0b7c", "value": "ENVIRONMENTAL IMPACT ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f827af64-4edf-4f0d-8a79-e272e72d7cc1", "value": "ASESIAD O\u2019R EFFAITH AR YR AMGYLCHEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ef20c219-430e-4f98-aa8d-c0aacf10a3a7", "value": "An information gathering exercise to facilitate an understanding of the potential environmental impact of a development proposal; includes the collation of specialist reports from a variety of disciplines."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7a61b8b9-b0f5-49b4-ae54-4517d90dcbac">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "2dc417aa-b660-4b85-b7e0-b7e271cb8318", "value": "GEOTECHNICAL INVESTIGATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "18f95c67-086d-4053-b057-ff1a5997e541", "value": "ARCHWILIAD GEOTECHNEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "048b2fe6-1495-4802-8385-c4f822327f52", "value": "Any subsurface investigation conducted to assist with the technical rather than archaeological aspects of a proposed development or extraction scheme. For example, to obtain information on the physical properties of soil, sediments and bedrock around a proposed development area."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "858bedcf-f1bf-46a8-a3c1-d37679845128", "value": "NON INTRUSIVE EVENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5f7d7758-6081-4bc3-8c82-c7444cb39e98", "value": "DIGWYDDIAD ANYMWTHIOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d31d7a66-5a35-4c00-8ef6-cb5f1a724345", "value": "An event that does not have any effect on the monument or monuments which is or are its subject."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "37058d80-a2d1-43a6-b05c-2277aafc29ef", "value": "2"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "1e7c30a4-56ca-43df-b989-b73b18f26514", "value": "HERITAGE ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "100d8f2e-c2c8-471a-927c-5f755d36b902", "value": "ASESIAD TREFTADAETH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d32e3c6b-e7ae-4df9-a160-e74bbe8f2d53", "value": "An assesssment of the heritage value of the archaeological resource. Use narrower Term where possible"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5bdca7fe-b274-4157-9184-dd6580e7f5ec">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "486f1600-40f7-4710-83a0-18455ebd531c", "value": "ENVIRONMENTAL STATEMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "cc7883dc-46d9-4411-82b3-33f30579a306", "value": "DATGANIAD YNGL\u0176N \u00c2\u2019R AMGYLCHEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "98cb7ece-9458-400f-a849-a88b56beca04", "value": "A report of information provided by a developer in conjunction with an application for planning permission for a project."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/efa853a6-81d5-4e76-adc4-26268b3f2212">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "fc459c9e-0d7f-4848-8117-4f6f945444fe", "value": "HISTORIC AREA ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ed8f369d-8d5e-43b5-b5ef-10d50b210924", "value": "ASESIAD ARDAL HANESYDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d8b1d1af-d59a-47d6-9e20-987a9d15de45", "value": "An overview of the historical and architectural development, character and heritage assets of a settlement or area. An HAA may result in the creation, at varying levels of intensity, of individual site-based records informed by area context and/or GIS mapping."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d5b1d864-90f3-4c46-b4c1-2bcefa4c1f86">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5511e0ea-9072-4053-af8e-edbf19c1a8e2", "value": "HISTORIC SEASCAPE CHARACTERISATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fd274f4f-b679-4026-b794-6a81b25835f2", "value": "DISGRIFIO NODWEDDION MORWEDD HANESYDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e06c2a65-72d6-4394-b1b0-2d8d41892933", "value": "A map-based understanding of coastal and marine historic character; principally through the use of GIS for the sustainable management of change from land to sea."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/4999ffa5-47ad-48a3-85a5-c156efb6cce0">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "825d0239-a9e5-4f81-9b5c-ddb08f98266a", "value": "POST EXCAVATION ASSESSMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "8dc6e203-6dad-4f22-8133-d4a2c3a86de9", "value": "ASESIAD \u00d4L-GLODDIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1ddc9f2b-60df-4dc2-8f8d-74ea9fef58de", "value": "An analysis of the potential of an excavation archive to aid research, interpretation and assessment of the archaeological resource. May include a synthesis of structures and features, detailed stratigraphic analysis as well as specialist assessments."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "85d49221-51a5-4573-b0a1-39a97fc56686", "value": "PHOTOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "4c2de6f9-b3f4-4003-9336-a9d4d1bb306c", "value": "AROLWG FFOTOGRAFFIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a840aa33-5646-4206-abe2-8696e2ff8da6", "value": "The taking of photographs to record archaeological and architectural sites or features of interest. For survey using an airborne vehicle or UAV please use AERIAL PHOTOGRAPHY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "247e3214-ed79-4a82-8cf0-4a72cce0183d", "value": "360 DEGREE PHOTOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/4f604a45-8cfe-4a16-a91e-a206df992330">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d408c190-b083-4d49-9a3d-47165765ea88", "value": "AIRBORNE PHOTOGRAMMETRIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "333792fd-57af-4900-a96c-c9b3a50d2d23", "value": "AROLWG FFOTOGRAMETREG YN YR AWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b8f9793b-2ee6-4376-9851-293d31568f06", "value": "The measurement of a surface, either in elevation or plan, determined from measurements derived from two or more photographic images taken from different positions on a mast-mounted or other airborne device such as an UAV; this allows three dimensional viewing of the surface to be mapped. For survey from ground based devices, please use TERRESTRIAL PHOTOGRAMMETRIC SURVEY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e4017aac-a4d5-450c-be3c-cd7e4733c45e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "826353d6-cd6b-400b-8711-8e8412c98e8a", "value": "AIRBORNE RECTIFIED PHOTOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7e8682fe-a434-4d22-9fe8-21f9d2cccd18", "value": "AROLWG FFOTOGRAFFIG UNIONEDIG YN YR AWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6ca0e8c0-4349-4584-bf48-2d05bcfd3660", "value": "Systematic recording of building facades from above using an UAV, mast-mounted device or similar, that produces a seamless mosaic of digital images by identifying control points and defining limits to each image. For survey using ground based devices please use TERRESTRIAL PRECTIFIED PHOTOGRAMMETRIC SURVEY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/02bd329a-6485-4e62-8bec-83a8f10aa2fc">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "73f422a3-442b-427c-a6f1-b9997115e71e", "value": "TERRESTRIAL PHOTOGRAMMETRIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f332bd66-0b33-4241-adc6-e5376b9dc701", "value": "AROLWG FFOTOGRAMETREG AR Y TIR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ca1479d3-4b06-4388-be4c-a285157f0962", "value": "The measurement of a surface, either in elevation or plan, determined from measurements derived from two or more photographic images taken from different positions on the ground ;this allows three dimensional viewing of the surface to be mapped. For survey using a UAV or mast please use AIRBORNE PHOTOGRAMMETRIC SURVEY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/354da9f8-a5ac-4421-925a-14eca4e4a86c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "966dfc19-8a6d-4abf-a3e2-30b6e5291b77", "value": "TERRESTRIAL RECTIFIED PHOTOGRAPHIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a3a41280-df71-41f7-9eab-d4fa5e5e425e", "value": "AROLWG FFOTOGRAFFIG UNIONEDIG AR Y TIR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9d2c985f-a63f-4461-8f2c-bb13b47442d7", "value": "Systematic recording of building facades from the ground that produces a seamless mosaic of digital images by identifying control points and defining limits to each image. For survey using a UAV or mast please use AIRBORNE PRECTIFIED PHOTOGRAMMETRIC SURVEY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a179152f-4f6b-45b1-b698-f0ecdb30c225", "value": "REMOTE SENSING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c7e4f807-4629-41e4-9c6a-960344db1877", "value": "SYNHWYRO O BELL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "4e000505-9da6-45d5-aba9-02ca3a55c847", "value": "Investigation of the archaeological resource through techniques of remote sensing, such as aerial photography and LiDAR."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/191af584-4673-4593-b85a-cd0ec2dba799">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "adcd6ece-ae12-409c-86f2-aae00b3145ca", "value": "AERIAL IMAGERY INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2027f878-23fd-4c98-a1b5-c24f70404e46", "value": "DEHONGLI AWYRLUNIAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "329aadec-1afd-42e1-a94e-d18c31e506ae", "value": "The interpretation of information on aerial photographs from aircraft, remote-controlled aircraft (drones) or satellites, usually resulting in records of archaeological sites and landscapes. This may result in GIS outputs such as polygon layers or use in '3D' rendering and terrain mapping, digital elevation models or other analysis, models or imagery to communicate findings."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/75853282-e34b-4ce5-be33-d589dba11b6e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "66b41ca8-4db3-4bd4-83b1-ac5606145870", "value": "AERIAL PHOTOGRAPHY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "46fcad9c-35f8-43d7-8a6a-cb36eaf58e27", "value": "AWYRLUNIAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d795ba01-10eb-468d-b700-9494c136ccd6", "value": "The taking of photographs from above using photographic equipment mounted on, or used from an aircraft, other airborne vehicle, UVA such as a drone or additionally from a telescopic mast on a ground-based vehicle."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8307dfb7-f748-4138-8f44-f3b98608da26">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "199cdf76-a566-4b88-9c5b-52f4daaf0568", "value": "AERIAL PHOTOGRAPHY INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fe724c52-fea2-4b92-81cd-c3b9a35d9bf4", "value": "DEHONGLI AWYRLUNIAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c326b3e7-bc4b-449c-a877-1ca3406aef60", "value": "The interpretation of information on aerial photographs usually resulting in the production of maps and records of archaeological sites and landscapes. Many aerial photographs may be consulted for a single analytical survey."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/23a9072a-01e7-4852-aa6c-a6b458e1f527">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5390130f-7c8f-4aac-b80d-4df5c2f556bb", "value": "AERIAL RECONNAISSANCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "51ee97a7-531d-44f9-a5d8-62205079cccf", "value": "ARCHWILIO O'R AWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1fa86aa0-f5e2-4ff3-9697-7f8bad6d0814", "value": "Airborne survey to discover, record &amp; monitor archaeological sites &amp; other heritage assets Sites will usually be recorded by aerial photography but may include laser scanning, photogrammetric survey &amp; multi-spectral imaging. Including use of conventional aircraft, drones &amp; satellites."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3b044416-6e5f-434c-81d3-a68338e7e83b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e9a098fa-96af-49d8-b804-3c36556df704", "value": "AIRBORNE LASER SCANNING (LIDAR) SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "abc87f14-0fe7-4380-93f0-b9112b2f98ac", "value": "AROLWG SGANIO \u00c2 LASER YN YR AWYR (LIDAR)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3b054026-03fc-4623-9d4d-59deee63c4e5", "value": "Often called Light detection and ranging (lidar), this is a type of aircraft based remote sensing which records reflected laser pulses. The data can be used to produce very accurate digital elevation models. Including Drones, for ground-based work use TERRESTRIAL LASER SCANNING SURVEY."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c65e3aad-9c62-4de1-ab65-0aaf6f67cfe8">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "6dd26b9d-c461-4504-95b3-88aaaf5ae065", "value": "AIRBORNE LASER SCANNING INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6581af09-4b91-4d8e-b436-2eda9138dfb0", "value": "DEHONGLI SGANIO \u00c2 LASER YN YR AWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "f97ab27c-e3da-43f8-a1be-523e4d299c00", "value": "The interpretation of information on airborne laser scanning (lidar) usually resulting in records of archaeological sites and landscapes. This may result in GIS outputs such as polygon layers, 3D modelling, terain mapping, photogrammetric or digital elevation models or other analysis, models or imagery to communicate findings"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "3aac9043-7dea-458e-8288-07425db43a33", "value": "GEOPHYSICAL SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c28ce24c-3325-4f76-b114-5eba99d1f393", "value": "AROLWG GEOFFISEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "01516b61-35b5-473f-8167-ef211535adfe", "value": "Ground-based mapping of archaeological features using different sensing technologies. Most commonly applied are magnetometers, electrical resistance meters, ground penetrating radar and electromagnetic conductivity."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b6083d30-1c0b-4c00-b449-f4349ea3df5a">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "c09b0595-d93e-4bc0-8f4a-0a142435ac27", "value": "EARTH RESISTANCE (RESISTIVITY) SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6bc88c4a-5240-45f5-9b39-478615317b38", "value": "AROLWG GWRTHEDD DAEAR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "26dfcb04-71ec-453d-ad5a-e5343a7aefe3", "value": "Examination, recording and plotting of variations in the electrical resistivity of soils in order to locate and define buried features."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f401e876-2d91-4806-a514-f7a4fa404011">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5119b350-0336-4c1f-876e-8217dcdcfd21", "value": "ELECTRICAL RESISTIVITY TOMOGRAPHY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b6c3d8f3-884d-44ea-8018-0f46637ac3c3", "value": "TOMOGRAFFEG GWRTHEDD TRYDANOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e70b732e-1ed4-42a8-8d8e-df08ac5633bf", "value": "A geophysical technique for imaging subsurface structures in cross section from electrical measurements made at the surface, or by electrodes in one or more boreholes"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/adf36644-334e-410a-815d-973c2634d58c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f0a7cf43-24eb-4628-99bd-2447e1df57fe", "value": "ELECTROMAGNETIC SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9127272e-b2a3-45b3-b0b4-b9e51d4e3a0e", "value": "AROLWG ELECTROMAGNETIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e74425ec-d110-4689-9df5-c48b222fd98e", "value": "Technique using electromagnetic fields to map subsurface electrical conductivity anomalies. Can be used as a high-sensitivity metal detector."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/921eeb9a-2a86-46d7-bcff-e61de05f0f02">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e650afd5-5dd4-4de8-a6a0-7739e711ee63", "value": "GROUND PENETRATING RADAR SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9bf1c0b4-45c9-4946-a982-9d533e99229a", "value": "AROLWG RADAR TREIDDIO DAEAR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c0dc603b-baf5-4fed-ae91-9e7ce38d1ea5", "value": "A technique that measures the amount of time it takes pulses of electromagnetic energy sent into the ground, from a transmitter, to reflect back from the interfaces between layers and other subsurface features in order to produce a subsurface profile."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/02f7e95f-e7a4-4c0f-a972-a5bb7790ce4f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "88df0ce8-13ba-42a1-8d39-7f1542ec07d2", "value": "MAGNETIC SUSCEPTIBILITY SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ec80ec47-2a70-4527-8903-17142e9632bd", "value": "AROLWG DERBYNNEDD MAGNETIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "86d68a8d-8aed-4636-8d32-8f033318bf80", "value": "The extraction of samples from selected features on a site to identify a characteristic magnetic response from sediments derived from the features in order to predict the response that similar features would produce. Also used to prospect for sites"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2be1264c-0acd-47f0-ad67-139fc5af42b8">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f134d9ec-e189-4b2f-9339-dd57c46369cc", "value": "MULTI SPECTRAL AERIAL PHOTOGRAPHY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "662b0bcd-df92-4074-b5a2-e1794ba63a43", "value": "AWYRLUNIAU AMLSBECTROL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d7c4ebee-9ff0-4954-97db-dcc582c8a173", "value": "Recording using specialist equipment that allows discrete wavelengths in the visible spectrum and beyond to be recorded. The combination of different spectral bands allows features to be identified that would not be visible to the naked eye. This is conducted using photographic equipment mounted on, or used from an aircraft, other airborne vehicle, UVA such as a drone or additionally from a telescopic mast on a ground-based vehicle."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/13117a59-30ce-452c-810e-923429b17ea2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d67646a5-dd6a-4b96-bc01-526f02041319", "value": "SATELLITE IMAGING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "645beb34-6c90-4beb-8f76-d64a5db053a6", "value": "DELWEDDU LLOEREN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "91a48e5e-5b7c-419e-9897-00d3bf68e6fd", "value": "The capture of imagery using an orbiting satellite. The type of imagery is very varied including visible light photography, infrared and multi spectral photography as well as imagery derived from radar and lidar data."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b6349e32-7b6d-431b-9ae4-fb73ac1bfae2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "badb6280-5aad-401b-b76f-85f68e57e68e", "value": "TERRESTRIAL LASER SCANNING (LIDAR) SURVEY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "bf086cb1-083c-4f3c-9160-b5bd6272ae7f", "value": "AROLWG SGANIO \u00c2 LASER AR Y TIR (LIDAR)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6da05879-a855-47a6-aac5-8df2fac39137", "value": "The recording of a surface, or surfaces, using scanning technologies. This can be conducted from a stationary point or moving vehicle. N.B. For drones or other airborne vehicle , UAV use AIRBORNE LASER SCANNING (LIDAR) SURVEY"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/db4a0a95-ed5b-4140-99c6-8efd05875463">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "68d39b1e-fb7f-43c6-b6ac-b95a3638db76", "value": "TERRESTRIAL LASER SCANNING INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7bc9ecac-f818-4fbf-8f51-fe244d633302", "value": "DEHONGLI SGANIO \u00c2 LASER AR Y TIR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b7370b8e-b90f-43a8-b57d-037615372ac8", "value": "The interpretation of information from terrestrial laser scanning (lidar). This may result in building or monument analysis, 3D modelling, photogrammetric or digital elevation models or other analysis, models or imagery to communicate findings"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dd7c086a-a41d-4541-a643-d40fadbe6527">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "1aea194e-8bac-4579-8608-2c71723f4935", "value": "PROJECT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6c5e0911-a9b4-45ee-99df-d14437268fee", "value": "PROSIECT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "28db6fc9-5a32-437e-a08f-0240f0735261", "value": "Used as a group type to group separate events that form a larger project together as a master record to provide a summary/overview description for the project. For instance where a particular project was undertaken through a series of stages over a number of years."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "7befc1e6-4612-4fee-afb8-f330bfd3187c", "value": "3"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d054cca7-3643-452c-b947-998fed9c6bfe", "value": "MANAGEMENT EVENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9570cbec-d97e-436b-88d7-b73ecf060eaa", "value": "DIGWYDDIAD GAN Y RHEOLWYR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "ffaf5944-b48b-4405-8c9b-84d228226cfb", "value": "An event relating to the management of a monument or landscape to enhance its protection, consolidation and / or interpretation."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "95b6977d-9944-4895-86e6-86c571aa3dba", "value": "4"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a2b9ea39-de8b-4f42-a5ac-f3e2015755b7">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "3137bfeb-915d-4a94-ba65-8a4163b9785c", "value": "CONSERVATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "52d3ec51-d7ee-4ad7-9aeb-7bdc6f9bab6b", "value": "CADWRAETH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "47ef4a0c-3398-4a14-a2cb-f4c47245e7cf", "value": "The preservation or repair of a site or monument. This may involve works such as preventing vegetation growth, repairs, or the provision of buffers against erosion. Conservation of structures normally involves the use of traditional techniques, but erosion control frequently requires modern materials and techniques. Principally this works aims to prevent further deterioration and is not intended to restore or reconstruct a monument."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2ca1517e-869b-4fdd-ae86-15abbe7d6970">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "9011ca27-2cd1-486d-87f7-6b081b56069c", "value": "CONSOLIDATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b5f2cf21-efde-4b6e-b030-09e7f6dcdfb7", "value": "CYFNERTHU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a6e4e043-e909-494b-a87c-07036d2cf277", "value": "To repair and/or strengthen a monument that may be in danger of further collapse or deterioration, so that it is preserved for the long term. This may involve the insertion or addition of structures that were not part of the original form of a monument. Traditional skills and material are preferred and usually the process is reversible. Also use for Stabilisation that is not a short-term emergency measure."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d6ed8288-f4f3-493b-9e57-71bcace56358">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "2269a7c4-7bb5-41a9-bdbb-3964ee142d6a", "value": "EMERGENCY STABILISATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fdb48529-8bf8-417b-ac5f-2ec8905cfc1f", "value": "SEFYDLOGI BRYS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "27622134-8332-4269-94e3-b3a9791cc5c0", "value": "The use of short-term methods, such as shoring, to prevent catastrophic failure from occurring before restoration, reconstruction or consolidation can take place"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c63f4350-ce53-4732-b69b-3c124c8c4f6b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d8cf8659-cf96-492c-a380-47548f0b0cc0", "value": "LANDSCAPE INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9b2b6155-3ee7-408e-be14-24e152c0e18a", "value": "DEHONGLIAD O\u2019R DIRWEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d5a93843-debb-4f0b-8e88-8d7eca3f32cc", "value": "A piece of work such as display panel, information leaflet, research thesis or report which attempts to present/communicate the historic use, meaning or function of a landscape and/or its relation to the social, technical, economic, religious etc conditions of its time/area, and/or its place in local tradition. This may incorporate the evidence base for the interpretation (including scientific data where relevant). Interpretation may also be expressed/presented through creative means (including artworks, drama, and music) in addition to, or instead of, conventional informative text and drawings."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/64a71027-1fc7-4c85-834b-30374beac273">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "b6c03318-0faa-441a-be05-d3d367f6781e", "value": "MAINTENANCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "26bee4dc-9e9c-43d8-96f1-581a36c175fc", "value": "GWAITH CYNNAL A CHADW"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "29ef90bb-7905-4e43-81f7-3cba9724ec4d", "value": "Continuous protective and or preventative care to the fabric of a monument used to avoid large-scale conservation works."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/5834fb38-47d0-4a5c-83a3-3e25c73b6565">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "64568f92-20af-4484-85f1-5e592e67f3a0", "value": "MANAGEMENT PLAN LANDSCAPE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "2c1832be-1671-42b6-b539-8845d1659732", "value": "TIRWEDD CYNLLUN RHEOLI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1fbc82b2-b686-465c-bde0-804b5c99b11e", "value": "A document which details how to look after a historic landscape and the monument/features contained within it. It may contain a conservation plan or notes that can be developed further to produce a conservation plan. The plan may detail the necessary works required for a particular areas/monument types, the practicalities and costing of such work recommendations for remedial works or full restorative plans. The plan may also detail alternative uses for an area and take into consideration the current use of the area and its surroundings."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3079f098-7c02-410c-a43e-3f2219f1f6e4">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "a0a76033-b5c9-44b7-8398-dff59b62422b", "value": "MANAGEMENT PLAN MONUMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "05c77823-9b53-4ff7-a435-d907496fda32", "value": "COFADAIL CYNLLUN RHEOLI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9e52de4a-dc89-4408-8de4-bb095cf4adf4", "value": "A document which details how to look after a monument. It may contain a conservation plan or notes that can be developed further to produce a conservation plan. The plan may detail the necessary works required for a monument, the practicalities and costing of such work recommendations for remedial works or full restorative plans. The plan may also detail alternative uses for a site or monument and take into consideration use of the monument and its surrounding area."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/55bcd5d9-9abf-49bd-bc80-a544f3f86f3d">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "50c63c9c-0aea-4ea0-9630-bd2f3d6ff32f", "value": "MONUMENT INTERPRETATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b52168bf-5cb5-4f19-8762-72ff1a36bf8a", "value": "DEHONGLIAD O HENEB"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b94948cc-8ed5-4179-8152-693ad6de6275", "value": "A piece of work, including display panels, information leaflets, research theses or reports which attempts to present/communicate the character and/or function of the monument, and/or its relation to the social, technical, economic, religious etc conditions of its time/area, and/or its place in local tradition. This may incorporate the evidence base for the interpretation (including scientific data where relevant). Interpretation may also be expressed/presented through creative means (including artworks, drama, and music) in addition to, or instead of, conventional informative text and drawings."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/933e51ba-b95e-49be-98b1-5efea56b5ba2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "c330d26f-a9e8-4019-abbb-8ef50d0ae4a5", "value": "RECONSTITUTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "7aa99b88-113e-4044-a4ae-6ecba9423889", "value": "AILGYFANSODDI"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "75243e4e-ea8c-47f8-876f-ca694055d00e", "value": "The piece-by-piece reassembly of a structure either in situ or on a new site when relocation of the monument is necessary. Relocation is normally carried out when it is not possible to preserve the monument at its original site. For small-scale works taking place in-situ, it may be preferable to use Reinstatement."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/8cdfde70-fe9c-4fcd-8215-557464d3965c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d212797b-b181-4ce4-9f4f-3c2772ba7916", "value": "RECONSTRUCTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5ebeebda-63ea-44a4-bafb-ccab591796df", "value": "ADLUNIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3b3b382b-f2f1-4d0d-823f-9c16e73a09f1", "value": "Work carried out on an archaeological site or monument to return it to its original condition and form or that of a particular period in time, going beyond components and construction techniques for which evidence is preserved in the monument itself. Reconstruction may involve the use of modern materials and techniques to stabilise the original structure. Additionally or alternatively, it may involve building up from the surviving structure, using either modern or traditional materials/techniques, in order to produce a facsimile of how the monument is believed to have looked at a given period of its history, this is normally done on analogy with other similar structures, using the best evidence available at the time of the reconstruction."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/1fdcabc4-7a65-474e-ad8d-2e232c3a9275">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "37eaa6f0-13e9-43d0-a5ce-39603fc6e6bd", "value": "REINSTATEMENT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "4cfc054e-ca89-480e-ad76-27e480891625", "value": "ADFERIAD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "63bac77f-d409-41a4-a049-8cbc5774c166", "value": "Work carried out to return original elements of a monument (such as a collapsed wall) to their original position. For more extensive works it may be more appropriate to use Restoration."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/030989f3-8f61-4cdf-b223-a57a4bf96708">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "bf96965d-2564-40d1-9345-70341c5ef148", "value": "RESTORATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "468eb067-3557-456b-9cdc-87438bff3859", "value": "ADFER"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "74e7b308-884a-4805-80ce-7c835214bcf8", "value": "Work carried out on an archaeological site or monument to return it to its original condition and form or that of a particular period in time, conducted within the limits of evidence and stopping at the point of conjecture. It usually involves use of original materials and fabric and the employment of traditional techniques to restore form/composition. It may also involve repairing degradation and/or the removal of later or non-original components and/or accretions. For works of a smaller-scale, Reinstatement may be more appropriate."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f48e8513-79ce-4fb2-979b-e1a85a47084a">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "675ed85e-e04a-4a33-ac65-215941cd9f2c", "value": "VEGETATION CONTROL"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f4f9bd3f-6aa4-4a61-91d2-e950354b88eb", "value": "RHEOLI\u2019R LLYSTYFIANT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "eea19555-3a97-4715-9aa4-cee5f3890a55", "value": "Work carried out to control the growth/spread of vegetation across a site or monument to prevent damage to the site. This may be carried out in conjunction with other conservation works, in which case the term Conservation should be used."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "27c0e099-5449-4205-b603-685d2c6722f5", "value": "SCIENTIFIC TECHNIQUES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fdc51739-8e7c-4715-9a19-22b8ec7a9d3e", "value": "TECHNEGAU GWYDDONOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e3f40c0a-dec5-4917-b927-1218769b19ed", "value": "Broad term for the use of scientific techniques to investigate archaeological features. Use specific narrow term."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "d9ac0699-186e-4035-84a7-033aaf6650a1", "value": "5"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "55597b51-7494-4dc9-bbcf-8b20d4015024", "value": "CHEMICAL TECHNIQUES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "22f2af10-6152-4b95-8e62-eff3bd175866", "value": "TECHNEGAU CEMEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0187c805-cf84-4ebb-a2bc-8b3ce1913dbf", "value": "Examination of a material using chemical means. Use specific narrow term."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/efa59201-f51f-4893-bebd-143ae7b2129a">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "0020bb1f-02a5-47c8-acb1-e42977089c2d", "value": "ALPHA SPECTROMETRY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ca561e2c-0e1d-4a17-af97-caf63961c5ea", "value": "SBECTROMETREG ALFFA"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "2ee22893-e89c-4f95-b54d-ca0f08d5f728", "value": "A technique that uses the emission of alpha particles of specific energies to identify the presence and concentration of certain radioactive isotopes in a sample"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/422c03e1-ef8f-4893-87bd-35f6b0edcc74">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "f8011f90-eb4c-46d8-87e1-048c69305ada", "value": "ANCIENT BIOMOLECULAR ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f666982e-2f5f-47e1-981c-c08598736f38", "value": "DADANSODDI BIOMOLECIWLAU HYNAFOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3825a92a-058a-4379-bc20-6e69810cde37", "value": "Characterisation of organic molecules extracted from fossil or sub-fossil materials, including lipids, DNA etc."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9be054db-3e31-4f2c-8bfe-94085afc0ab0">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "3e13c57a-0d37-4670-af05-fa0c32cd9a58", "value": "GAMMA SPECTROMETRY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "71750554-6004-44ad-b99d-daa10a5591af", "value": "SBECTROMETREG GAMA"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "888fc341-367f-4acb-9254-3f65f78e61de", "value": "A technique that uses the emission of gamma rays of specific energies to identify the presence and concentration of certain radioactive isotopes in a sample"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/069e2583-d525-4ec6-b640-9a8ce23f6400">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "47b34e45-5dab-4cf9-8a32-01bc2b36143c", "value": "INORGANIC PHOSPHORUS ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3af27c25-1a26-4290-a858-ecf22a6eb0e3", "value": "DADANSODDI FFOSFFORWS ANORGANIG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "dae3305e-8f46-4266-9d40-5e7cabfb6707", "value": "The analysis of inorganic phosphorus (P)"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2779cf39-bb40-484b-9323-a1a21003fc49">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "50b95b6c-807a-4b16-bdc5-8f7d9307ee97", "value": "PEAT HUMIFICATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e7ae76d9-bd13-48b0-9d2f-47b8df653925", "value": "HWMYSIAD MAWN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3b5c11e3-564c-40dc-a027-95521c77e21a", "value": "A method of determining peat degradation; quantified as the percentage light transmission value of the extracted humic acids, measured at a specific wavelength."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/081853e6-2f5d-4908-b184-c443b1b9342f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "07c671bc-5bf9-4202-9894-aca80639c18e", "value": "SOIL PHOSPHORUS ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d870caf0-e69b-42f8-8167-f8a25ed58cfd", "value": "DADANSODDI FFOSFFORWS MEWN PRIDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e0d83b7c-0e44-4afc-bb1f-4b618a300d9c", "value": "The analysis of the amount of phosphorus (P) present in a soil."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b3f2644f-2255-4636-b039-f71f3a702d83">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "342b3385-7c58-4bca-b981-13298b756738", "value": "STABLE ISOTOPE ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "1fcc3255-32bc-4829-8105-886902a64405", "value": "DADANSODDI ISOTOPAU SEFYDLOG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "dc86ef8e-c373-4057-aa47-a7a09045d9cd", "value": "Comparison of different proportions of natural occurring isotopes of lead (Pb), strontium (Sr), oxygen (O), carbon (C) and nitrogen (N)."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/80c5a889-9067-4a0c-8188-6b2cf90d8a81">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "79c2f91b-3bf6-426f-8ca1-d68f17e593e6", "value": "TOTAL PHOSPHORUS ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f40398f2-0122-404c-8b14-84a48b96381f", "value": "DADANSODDI CYFANSWM Y FFOSFFORWS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "49e0cdb8-1f77-4c5b-a108-638b09607940", "value": "The analysis of organic plus inorganic phosphorus (P)"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/9abc1158-192f-49ff-a902-9558c2844a5c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "90fa7b6d-c9f3-4ee5-aee6-ed175251ca80", "value": "X-RAY DIFFRACTION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0b691490-12c0-46c0-b66c-c37c585de8ae", "value": "DIFFREITHIANT PELYDRAU X"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "52968223-9528-4416-9087-ba36f5071edb", "value": "A surface technique that uses the diffraction of X-rays to examine the mineral composition of a sample. Useful for identifying corrosion products, pigments etc. but of little use with organic compounds which consist largely of carbon, oxygen and hydrogen."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a6376c3b-2286-402c-a53b-7e16c86560ce">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "eebd712b-adc6-4ced-afd3-6b29e272380e", "value": "X-RAY FLUORESCENCE SPECTROMETRY (XRF)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "04d5110d-0fc6-4da0-a691-c3db56316c23", "value": "SBECTROMETREG FFLWOROLEUEDD PELYDR X (XRF)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d52eac6d-e602-4dbc-99a4-645678496f41", "value": "A surface technique of spectroscopic analysis which relies on the interaction of primary X-rays with the sample to generate a range of secondary X-rays. These have energies characteristic of the elements present in the sample."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e15d2792-0522-4540-801e-0c8e62912524", "value": "DATING TECHNIQUES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "ec52ab17-b45d-429d-8158-e3afb74d955c", "value": "TECHNEGAU DYDDIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "382f8f44-e339-4964-8541-98ba72f09106", "value": "Techniques applied to a material in order to date it or material associated with it. Use more specific terms."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/d4edc190-a451-46df-a641-ea0dbb86ed6a">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "890d59e4-2456-49f3-93d5-5b7ae4747992", "value": "AMINO ACID RACEMISATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b138923f-97fc-45f1-9338-ab99e5f88cf2", "value": "RACEMEIDDIAD ASIDAU AMINO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "de32c2be-6597-45eb-8a72-ba95d56a0fe4", "value": "The measurement of chemical alterations in the amino acids in protein molecules from bones, shells and teeth. Date range can be between 1,000 and several million years."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/32c5c0ec-bb87-4446-b9c3-4cae25372850">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "22e3951d-a35c-4ae2-8d05-4e362d8948d6", "value": "ARCHAEOMAGNETISM"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "264f9409-80cb-4b94-bb45-6532a14d3445", "value": "ARCHAEOMAGNETEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a7a24ad1-9e9d-4515-968b-7f4b610f648c", "value": "Measures the remanent magnetisation direction of magnetic minerals. Useful for dating fired structures, in-situ since their last firing, and for sediments settling from non turbulent water bodies. In the UK, calibration data extends back to 1000BC"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/156d185a-c07f-460b-82fe-84bdde5f106b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "be4d6458-6a80-496a-91c5-760167a064b6", "value": "BIOSTRATIGRAPHY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e22e0465-505c-42d6-9375-1ece6a6fbc54", "value": "BIOSTRATIGRAFFEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "670b5748-eb28-44dc-bcb6-335af8f9b30a", "value": "A technique in which the date is deduced from the presence of fauna and/or flora considered to be characteristic of a given peirod of time or that gives and indication of a probable date."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/30da5510-2ee1-473f-91fb-b9436730e176">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "6ccaf897-ed28-49e3-847a-0f273d592a9e", "value": "DENDROCHRONOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a6c16303-ddb0-4d2a-8ba8-ecc7c2d0264a", "value": "DENDROCRONOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c6813931-2162-4416-916e-fe9c619c7a85", "value": "The measuring of annual tree-ring growth shown by most tree species in temperated regions. Regional chronoliges are required to date any particular piece of wood."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/74af34f0-a6d4-4895-8794-b1da01c63b4b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "3cf0fb14-570c-4815-9ce6-67c40e514e7c", "value": "ELECTRON SPIN RESONANCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "15b2bf1f-3215-4b21-8741-30d12aaf3733", "value": "CYSEINIANT SBIN ELECTRONAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "805f1216-1c93-4648-9af2-8ffff887d5df", "value": "The measurement of trapped electrons by exposure to high-frequency electromagnetic radiation. A useful technique for dating tooth enamel, shells, coral and calcite form 5,000- 1,000,000 years old."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a815bc8f-3fa4-4227-98a4-63b295d5ee87">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "22624520-5c23-482c-8330-912af78ba76b", "value": "FLUORINE, URANIUM AND NITROGEN TESTS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d564291e-34ed-4ae9-bffd-1a0a71834594", "value": "PROFION FFLWORIN, WRANIWM A NITROGEN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "c88fcd9c-7934-4f2c-a0f3-0e5a3d837287", "value": "A relative dating technique for assessing bones from the same deposit. Often used to check for contemporaneity of bones selected for radiocarbon dating or to check for hoaxes such as the Piltdown Man"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a4d37e5a-13fb-4212-bce8-7b80f9c68c63">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5d9779ab-a044-4d0e-aa11-35e6ca2b2084", "value": "INFRA-RED STIMULATED LUMINESCENCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a5fb3f36-320e-41d1-85c2-a3f32b774f16", "value": "YMOLEUEDD A YSGOGWYD GAN ISGOCH"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b8f6b627-95f4-4f19-be18-aa21529262a8", "value": "The light emitted from sedimentary minerals or mineral inclusions in bricks when stimulated in the laboratory by infrared light. Used to date samples up to 250,000 years old; especially appropriate for geological sediments containing feldspars"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/28dff3a8-407e-4db4-8b60-4e5f66e3262c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "fe6282c1-eeff-42fc-b744-438163871a98", "value": "LEAD ISOTOPE DATING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "42248ea7-7432-45b3-bdf3-b2a3b573b6e4", "value": "DYDDIO ISOTOPAU PLWM"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e92e6355-da5d-43bd-9d5d-571fb7330ca6", "value": "A technique which uses the measurement of decay in radioactive lead (Pb) isotopes to determine a date. Useful for sediments and lead-based paints between 1 and 400 years old."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/bbef202c-f62d-4ae4-88cc-c34324709be5">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "64df6cd3-3d4c-4506-8770-dc4f24193964", "value": "MITOCHONDRIAL DNA"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "3c71b798-5520-4db3-a045-c32b78efa8a6", "value": "DNA MITOCONDRIAIDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1c861bff-e4f5-4a01-9c3b-09360badd03d", "value": "A dating technique for the founding of individual populations based on the assumption of steady rates of mutation in mitochondrial DNA. Sometimes used to produce dates for stratigraphic layers containing fossil specimens of populations."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3317ccb1-dcdf-49be-8238-e57530e7264a">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "65f22b41-ad54-4d5a-a784-8bae51753019", "value": "OPTICALLY STIMULATED LUMINESCENCE (OSL)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "5e4c9567-7f46-4ba5-9c6d-aa23ec306066", "value": "YMOLEUEDD A YSGOGWYD YN OPTEGOL (OSL)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e7231b38-0690-4e69-a26d-571d483144ef", "value": "The light emitted from sedimentary minerals or mineral inclusions in bricks when stimulated in the laboratory by light of a different wavelength. Used to date samples up to 250,000 years old; especially appropriate for geological sediments"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e7d75d09-c62e-478a-8010-5c4d8df8036e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "8c67dfa0-6b66-478d-8bb5-3a50bb951c8c", "value": "OXYGEN ISOTOPE ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e1d63664-f753-48dd-b876-317a0756a41f", "value": "DADANSODDI ISOTOPAU OCSIGEN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d4ca7b7c-2f85-4154-b419-b48a3e2f9be3", "value": "The use of oxygen (O) isotope ratios in ice or ocean sediment cores to date global environmental change"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/c28f215d-cabd-4a5f-a1df-05ae07d1436f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e30e9f11-5184-4516-a783-51e3e2884983", "value": "RADIOCARBON DATING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "085d0798-ebdf-448f-b932-7d835ea8f9e8", "value": "DYDDIO RADIOCARBON"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "745946ca-d40b-435a-9e49-c95930368b56", "value": "The measurement of the ratio of the radioactive Carbon 14 (C-14) isotope and non-radioactive carbon isotopes. Useful for dating organic materials such as wood and bone between 500 and 45,000 years old."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/7a8ce7ad-c48d-4627-ac09-16da23bc51b0">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "9a55c7a2-b24f-4949-82a6-c45feb6331e5", "value": "THERMOLUMINESCENCE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "44c61855-9b34-4963-80a8-a31e54a8b026", "value": "THERMO-OLEUEDD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "1748cea2-3ca9-4081-b5a0-567fb19c2d84", "value": "The measurement of the light emitted from sedimentary minerals, mineral inclusions in bricks, burnt flint or unburnt calcite when they are heated. The signal relates to their prior exposure to radioactivity. Used to date samples up to 500,000 years old"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/faef8d85-2393-4264-b385-5121a82c7039">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "1f081213-7591-41a6-a54d-75330efcf5a3", "value": "URANIUM SERIES DATING"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e013c33d-e95a-4d2f-b813-5c43b6337536", "value": "DYDDIO CYFRES WRANIWM"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0153e687-c028-472d-bdff-f6071462a401", "value": "The measurement of the decay of radioactive uranium (U) isotopes. Particularly useful for dating calcite and sometimes bone, tooth and shell up to 70,000 years old."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "dd8e7d71-e1f8-4836-a6f3-da1c33a92db9", "value": "PHYSICAL TECHNIQUES"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "86f61a4d-6d30-4dd1-9532-49baaeaf48f0", "value": "TECHNEGAU FFISEGOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d1b8ed3e-d205-4467-8582-50b8ec201054", "value": "The examination of material by physical means, including detailed observation. Use specific narrow term."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/24970182-83a5-440a-be72-35556c91a1fc">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "67b77eb1-5b3c-4953-adbf-f3273bca895d", "value": "ARCHAEOBOTANY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b7fb0540-d5b6-4fb4-9825-26eb84b4d3aa", "value": "ARCHAEOBOTANEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7e6b78dd-163f-4f7c-8d8f-704de3237e33", "value": "The study of plant remains, typically seeds, fruits, wood, leaves etc, preserved within archaeological deposits and palaeoenvironmental archives. Use palynology when pollen and spores are being analysed as opposed to macroscopic plant remains."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/b86b6670-f7f8-48f7-8b05-d28e8a33910e">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e84455ff-02ad-430e-a697-d9e4f3f54768", "value": "ARCHAEOMALACOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d09ad30d-30a4-4536-af68-448144a5725c", "value": "ARCHAEOMALACOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "a4e4e6df-332d-4e98-98c3-a0122a430df4", "value": "The study of mollusca remains preserved within archaeological deposits and palaeoenvironmental archives."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ed6c611a-e0a7-4141-8af7-e5f738400d6f">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "9788016f-eea0-4d2c-abc9-415c27b0ab1d", "value": "ARCHAEOMETALLURGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6a5a564e-4f45-46d7-ba25-86366b5d2604", "value": "ARCHAEOMETALEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9f2fe77d-b3f3-4ad0-82e3-073f38617b73", "value": "The study of metalworking structures, tools, waste products and finished metal artefacts, from the Bronze Age to the recent past. It can be used in the field and in post excavation to identify and interpret metalworking structures, tools, waste etc."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/00bb0f3c-adf1-4e53-9d80-5983e8deabb9">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "e39c617c-3202-4706-9bae-672e0b6762b1", "value": "DIATOM ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "12c02ed5-c9b7-4789-a9c3-5791981f9b6e", "value": "DADANSODDI DIATOMAU"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "b5e525dc-d034-4b6f-af6f-1a3058aea011", "value": "The study of diatoms preserved in deposits"}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/f3ca409d-72dc-4a1d-ab0d-ed6535158d18">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "acd6cbbe-3821-4c33-8650-7a75302d8336", "value": "FLOTATION"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6396e504-a533-4b4b-84a3-9452e2f1e8e4", "value": "ARNOFIANT"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "9a2f3b16-270a-47ba-99b1-174c34a0d13c", "value": "Method used for the recovering of material by floating large whole earth samples, usually between 40-60 litres per context (or 100% if context contains less than this)."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/997ee459-0c8c-4f01-8f16-8b644c41d10c">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "fa0cbbd5-4b43-4814-91ee-c2ea81d1a953", "value": "HUMAN OSTEOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "a7ff5f1c-bf62-4fac-bda4-7cfb7fc13fc5", "value": "ESGYRNEG POBL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3d152ce0-9c23-45fa-aedf-72488e7e446b", "value": "The study of human remains preserved within archaeological deposits and palaeoenvironmental archives."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/52a1ded2-06c5-40c1-a564-ac64a8ac4a56">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "d5b7876f-1490-449e-9524-263c2da81aef", "value": "MICROMORPHOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "d85ace00-7f09-4526-89bd-efb97d81c8aa", "value": "MICROMORFFOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "856af949-f5d0-43df-a1cd-8859bc03e080", "value": "The microscopic analysis of thin sections of resin impregnated stratigraphy."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3344b74d-ef93-48bb-95b9-7f3912e6c692">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "2ebb6753-d869-42d1-9ffa-3ebfe753c63e", "value": "MORTAR ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c85d5e88-e65b-41f7-9d79-2978a17718cc", "value": "DADANSODDI MORTER"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "d0ca4805-c1bf-4254-98bc-839dbe1551d7", "value": "Sampling and analysis of historic mortars to determine mortar composition. For radiocarbon dating of organic traces within the mortar (relict mortar fuel), use Radiocarbon Dating."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a91efdbf-130a-4606-8134-8309c743ee63">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "7fe4f569-40b8-45ae-b7aa-738bc36a9cc9", "value": "PALAEOENTOMOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "efde5e1e-6baf-414e-a151-ad9b18ba55b4", "value": "PALEOENTOMOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "116fa9e4-6e32-4a90-9560-1d34ed98b365", "value": "The study of insect remains preserved within archaeological deposits and palaeoenvironmental archives."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dc99713a-5bdc-4d43-8cff-ec8dc92390b9">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "57d9ccef-f4fd-4c27-89cb-e5eae6d5938c", "value": "PALAEOENVIRONMENTAL ANALYSIS"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "777682ae-0936-4589-baef-0688b9c89583", "value": "DADANSODDI PALEOAMGYLCHEDDOL"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "fd748936-3a12-42eb-a3a1-d014375e8081", "value": "The study of biological remains preserved within deposits, including peat."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/dd13bd8d-ea7c-42ca-bebc-4d05e010afef">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "2b64cd98-a740-4064-9231-75bf2fe72f11", "value": "PALYNOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fb1e50fe-ce60-4881-b81a-a77615548e5a", "value": "PALYNOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3f34032a-ce26-41a5-8e4d-3e4babbd0b2c", "value": "The study of pollen and non-pollen palyomorphs preserved within deposits, including peat."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6ed44a10-f319-48d9-ad5e-f310750e88ae">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "01863c38-e2e7-4254-9805-e1b996f82362", "value": "POLARISED LIGHT MICROSCOPY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "0f82dbc6-582d-4782-87e9-6ff898c04a73", "value": "MICROSGOPEG GOLAU POLAR"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "0d1417ce-cd4e-442a-9268-d0b7cc3d95e6", "value": "Light microscopy in which vibration directions of the light are constrained into single planes."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/43cd574b-5a26-479d-9c45-9b66b73e1e89">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "8f609818-d82e-4e0b-9199-d223af78938b", "value": "SCANNING ELECTRON MICROSCOPY (SEM)"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "c621cda1-5f3f-48ad-b426-c312ed0693f8", "value": "MICROSGOPEG SGANIO ELECTRONAU (SEM)"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "05074d7c-260a-4556-9df6-ad0b5db37316", "value": "A process using an electron microscope in which the surface of the specimen is scanned by a beam of electrons which are reflected to form an image. Very high magnification is possible."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/e0095e80-60b7-4938-b1ec-dd407c8a9124">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "5040cec6-8214-42dc-ac34-9e6cc6805ddc", "value": "X-RADIOGRAPHY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e8eabd85-b7f3-4755-880d-5214493ee373", "value": "RADIOGRAFFEG X"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "fb0d5437-fa9b-4cf0-a6fe-a1772a2d265a", "value": "The production of an image on a photographic plate as a result of X-rays (very short wavelength electromagnetic radiation) being passed through an object."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/25004069-9428-418d-bef5-0edc5e71467d">
+    <skos:inScheme rdf:resource="http://localhost:8000/670c89f1-73e8-48a0-8610-e44f9dfe2655"/>
+    <skos:prefLabel xml:lang="en">{"id": "97897719-93b4-468c-9074-649aa4bb1804", "value": "ZOOARCHAEOLOGY"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "9823ace8-86db-4e9d-9cfb-0811f3f2f8f6", "value": "S\u0174O-ARCHAEOLEG"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "02d94f2b-a786-4870-a553-51e1090ab6df", "value": "The study of vertebrate remains, excluding human remains, preserved within archaeological deposits and palaeoenvironmental archives. Use archaeomalacology for the study of mollus remains and palaeoentomology for the study of insect remains."}</skos:scopeNote>
+    <skos:broader rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/c836a244-b02a-4c4a-9b36-8a14df8e7987">
+    <skos:prefLabel xml:lang="en">{"id": "11e9c617-b3b0-4e17-af6a-901b78704161", "value": "HEDS Event Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dd7c086a-a41d-4541-a643-d40fadbe6527"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357"/>
+    </skos:member>
+  </skos:Collection>
+  <rdf:Description rdf:about="http://localhost:8000/94ce84df-e868-4635-9976-9bd9ea0eb548">
+    <skos:member rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+    <skos:member rdf:resource="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f"/>
+    <skos:member rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+    <skos:member rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+    <skos:member rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca">
+    <skos:member rdf:resource="http://localhost:8000/739a0510-2c2e-46ac-b165-c62b72ef314f"/>
+    <skos:member rdf:resource="http://localhost:8000/ccc4227c-0dda-4fc0-8da4-97ee4477cc02"/>
+    <skos:member rdf:resource="http://localhost:8000/54ad0e90-5615-44f5-95af-dec8cf157cf8"/>
+    <skos:member rdf:resource="http://localhost:8000/9b599d9d-ccd7-4e3d-96f3-fef4725a3e9d"/>
+    <skos:member rdf:resource="http://localhost:8000/d20f6202-6d6b-4afa-89fb-6efa4aae4c5f"/>
+    <skos:member rdf:resource="http://localhost:8000/32e422cd-e4f7-4b08-b271-137b5888ced3"/>
+    <skos:member rdf:resource="http://localhost:8000/0e29b74c-4a14-42ce-b5ba-d0c5b9d8bb95"/>
+    <skos:member rdf:resource="http://localhost:8000/3f5434d3-103a-45e9-bdab-29afa76782fe"/>
+    <skos:member rdf:resource="http://localhost:8000/55cd4b33-b47d-4989-9883-dce4288c658e"/>
+    <skos:member rdf:resource="http://localhost:8000/9423e818-113b-41e1-a148-91f748579cc5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/459b6604-333e-48cc-a499-8fb51cb1452f">
+    <skos:member rdf:resource="http://localhost:8000/ccc4227c-0dda-4fc0-8da4-97ee4477cc02"/>
+    <skos:member rdf:resource="http://localhost:8000/ad08bb14-4ed7-42b1-a56a-356162a35b8b"/>
+    <skos:member rdf:resource="http://localhost:8000/95a92261-9cb2-4d99-840e-4dcf7c4bd40b"/>
+    <skos:member rdf:resource="http://localhost:8000/cf025692-d6c7-4f92-81e3-749ca9d8053e"/>
+    <skos:member rdf:resource="http://localhost:8000/c22fcead-2bdd-4264-a6d3-e1e322af0a9b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/c22fcead-2bdd-4264-a6d3-e1e322af0a9b">
+    <skos:member rdf:resource="http://localhost:8000/ffa461f9-70d0-4a89-a2e8-5b77f2173999"/>
+    <skos:member rdf:resource="http://localhost:8000/53770364-041e-4abe-9b90-6e4c643e9db5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f">
+    <skos:member rdf:resource="http://localhost:8000/6d486061-19b9-4c65-9610-9127af85a3b4"/>
+    <skos:member rdf:resource="http://localhost:8000/b4d0f312-cd5f-4496-b882-58067220c1aa"/>
+    <skos:member rdf:resource="http://localhost:8000/e732a354-2aab-4754-946c-7ac90e3f3182"/>
+    <skos:member rdf:resource="http://localhost:8000/468d099d-cf72-411e-a6f0-8f91af89c880"/>
+    <skos:member rdf:resource="http://localhost:8000/00e6dc68-6edc-4daa-b22e-76be899ec380"/>
+    <skos:member rdf:resource="http://localhost:8000/59f57be4-daf8-404f-8209-698fb0200d65"/>
+    <skos:member rdf:resource="http://localhost:8000/5c4e7500-7cd8-4a91-ac9e-39bcaabb5917"/>
+    <skos:member rdf:resource="http://localhost:8000/033e2292-ff8e-4b98-85bf-ac5fc0179fd2"/>
+    <skos:member rdf:resource="http://localhost:8000/d90b1a33-b427-433f-bf95-6aebc849f987"/>
+    <skos:member rdf:resource="http://localhost:8000/ff4d3c90-12a9-40a2-9852-14accafbf237"/>
+    <skos:member rdf:resource="http://localhost:8000/11db0525-8fcf-4577-9d8b-e326c04aeb18"/>
+    <skos:member rdf:resource="http://localhost:8000/3f039a1f-98cd-4415-8568-ab40190b6ab4"/>
+    <skos:member rdf:resource="http://localhost:8000/e73f0857-d406-43d6-a65c-c3c73efe4343"/>
+    <skos:member rdf:resource="http://localhost:8000/2a02b89f-fd6d-40a8-8c8d-1555908873f4"/>
+    <skos:member rdf:resource="http://localhost:8000/473cde47-0988-45b1-b7c6-b783af35a7e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023">
+    <skos:member rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+    <skos:member rdf:resource="http://localhost:8000/5899370a-e861-4882-8fc8-841f732acbb4"/>
+    <skos:member rdf:resource="http://localhost:8000/34854cfe-cce6-4a60-9f89-afd405a11947"/>
+    <skos:member rdf:resource="http://localhost:8000/b74c9ad8-11ec-4163-ad4c-ea742c0071ce"/>
+    <skos:member rdf:resource="http://localhost:8000/4f6972d4-1f65-4bf3-b8cd-e7aee6263fbb"/>
+    <skos:member rdf:resource="http://localhost:8000/a4be13e0-fb82-4a54-b82d-46d3611f5fdb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7">
+    <skos:member rdf:resource="http://localhost:8000/8b4179ca-187f-4db1-a4ce-665997d39f88"/>
+    <skos:member rdf:resource="http://localhost:8000/150b6145-4498-440a-9230-8ddd5fbf75d4"/>
+    <skos:member rdf:resource="http://localhost:8000/a3b11e9b-a77e-4fff-80b3-a3cce79ceaf1"/>
+    <skos:member rdf:resource="http://localhost:8000/9ba0f24b-d7b1-4bff-ae6d-b56f42b52444"/>
+    <skos:member rdf:resource="http://localhost:8000/13b4cc55-8f9c-4a4a-ad7a-e0966743d801"/>
+    <skos:member rdf:resource="http://localhost:8000/122b02f2-dcab-441d-a684-bce5a4abfaf7"/>
+    <skos:member rdf:resource="http://localhost:8000/4c84c78a-86a6-409a-bfaf-d6fa251f1dac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2">
+    <skos:member rdf:resource="http://localhost:8000/ccc4227c-0dda-4fc0-8da4-97ee4477cc02"/>
+    <skos:member rdf:resource="http://localhost:8000/54ad0e90-5615-44f5-95af-dec8cf157cf8"/>
+    <skos:member rdf:resource="http://localhost:8000/f2aab9fd-ca2b-4fba-b2ff-4bd4598b812d"/>
+    <skos:member rdf:resource="http://localhost:8000/2e35b137-42c1-4eae-be39-e9c3b16de4fb"/>
+    <skos:member rdf:resource="http://localhost:8000/7a61b8b9-b0f5-49b4-ae54-4517d90dcbac"/>
+    <skos:member rdf:resource="http://localhost:8000/3f5434d3-103a-45e9-bdab-29afa76782fe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/668b789d-56cc-43fb-b630-41e8a3f947ff">
+    <skos:member rdf:resource="http://localhost:8000/d1f43521-dfa0-4874-9ee5-3d4ea63f87ca"/>
+    <skos:member rdf:resource="http://localhost:8000/19eb72a9-0c64-40ef-8f08-9456dd4c5c4f"/>
+    <skos:member rdf:resource="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627"/>
+    <skos:member rdf:resource="http://localhost:8000/3bc80511-e092-47f9-adf9-cd1ee3c82023"/>
+    <skos:member rdf:resource="http://localhost:8000/5f9f64d3-f5a8-4b8b-9e34-e5fff379f6f2"/>
+    <skos:member rdf:resource="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056"/>
+    <skos:member rdf:resource="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/467e93bf-086f-43af-8ddb-f32bdf230627">
+    <skos:member rdf:resource="http://localhost:8000/5bdca7fe-b274-4157-9184-dd6580e7f5ec"/>
+    <skos:member rdf:resource="http://localhost:8000/efa853a6-81d5-4e76-adc4-26268b3f2212"/>
+    <skos:member rdf:resource="http://localhost:8000/d5b1d864-90f3-4c46-b4c1-2bcefa4c1f86"/>
+    <skos:member rdf:resource="http://localhost:8000/4999ffa5-47ad-48a3-85a5-c156efb6cce0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/7b9273fc-e7b3-4058-bf21-8b99eb0fd056">
+    <skos:member rdf:resource="http://localhost:8000/c26b17f2-b09b-49bf-bcff-a75d9ff3f1b6"/>
+    <skos:member rdf:resource="http://localhost:8000/4f604a45-8cfe-4a16-a91e-a206df992330"/>
+    <skos:member rdf:resource="http://localhost:8000/e4017aac-a4d5-450c-be3c-cd7e4733c45e"/>
+    <skos:member rdf:resource="http://localhost:8000/02bd329a-6485-4e62-8bec-83a8f10aa2fc"/>
+    <skos:member rdf:resource="http://localhost:8000/354da9f8-a5ac-4421-925a-14eca4e4a86c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/fcf6da1b-9f18-428a-902f-5d98c67f9852">
+    <skos:member rdf:resource="http://localhost:8000/191af584-4673-4593-b85a-cd0ec2dba799"/>
+    <skos:member rdf:resource="http://localhost:8000/75853282-e34b-4ce5-be33-d589dba11b6e"/>
+    <skos:member rdf:resource="http://localhost:8000/8307dfb7-f748-4138-8f44-f3b98608da26"/>
+    <skos:member rdf:resource="http://localhost:8000/23a9072a-01e7-4852-aa6c-a6b458e1f527"/>
+    <skos:member rdf:resource="http://localhost:8000/3b044416-6e5f-434c-81d3-a68338e7e83b"/>
+    <skos:member rdf:resource="http://localhost:8000/c65e3aad-9c62-4de1-ab65-0aaf6f67cfe8"/>
+    <skos:member rdf:resource="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1"/>
+    <skos:member rdf:resource="http://localhost:8000/114923b0-ad42-4733-8666-cf359656c1a7"/>
+    <skos:member rdf:resource="http://localhost:8000/2be1264c-0acd-47f0-ad67-139fc5af42b8"/>
+    <skos:member rdf:resource="http://localhost:8000/13117a59-30ce-452c-810e-923429b17ea2"/>
+    <skos:member rdf:resource="http://localhost:8000/5899370a-e861-4882-8fc8-841f732acbb4"/>
+    <skos:member rdf:resource="http://localhost:8000/b6349e32-7b6d-431b-9ae4-fb73ac1bfae2"/>
+    <skos:member rdf:resource="http://localhost:8000/db4a0a95-ed5b-4140-99c6-8efd05875463"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/06072bd0-7671-4306-bc33-33d3612ee5c1">
+    <skos:member rdf:resource="http://localhost:8000/b6083d30-1c0b-4c00-b449-f4349ea3df5a"/>
+    <skos:member rdf:resource="http://localhost:8000/f401e876-2d91-4806-a514-f7a4fa404011"/>
+    <skos:member rdf:resource="http://localhost:8000/adf36644-334e-410a-815d-973c2634d58c"/>
+    <skos:member rdf:resource="http://localhost:8000/921eeb9a-2a86-46d7-bcff-e61de05f0f02"/>
+    <skos:member rdf:resource="http://localhost:8000/02f7e95f-e7a4-4c0f-a972-a5bb7790ce4f"/>
+    <skos:member rdf:resource="http://localhost:8000/a3b11e9b-a77e-4fff-80b3-a3cce79ceaf1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/7d8e4583-264d-4e94-aa20-6587c47876c5">
+    <skos:member rdf:resource="http://localhost:8000/a2b9ea39-de8b-4f42-a5ac-f3e2015755b7"/>
+    <skos:member rdf:resource="http://localhost:8000/2ca1517e-869b-4fdd-ae86-15abbe7d6970"/>
+    <skos:member rdf:resource="http://localhost:8000/d6ed8288-f4f3-493b-9e57-71bcace56358"/>
+    <skos:member rdf:resource="http://localhost:8000/c63f4350-ce53-4732-b69b-3c124c8c4f6b"/>
+    <skos:member rdf:resource="http://localhost:8000/64a71027-1fc7-4c85-834b-30374beac273"/>
+    <skos:member rdf:resource="http://localhost:8000/5834fb38-47d0-4a5c-83a3-3e25c73b6565"/>
+    <skos:member rdf:resource="http://localhost:8000/3079f098-7c02-410c-a43e-3f2219f1f6e4"/>
+    <skos:member rdf:resource="http://localhost:8000/55bcd5d9-9abf-49bd-bc80-a544f3f86f3d"/>
+    <skos:member rdf:resource="http://localhost:8000/933e51ba-b95e-49be-98b1-5efea56b5ba2"/>
+    <skos:member rdf:resource="http://localhost:8000/8cdfde70-fe9c-4fcd-8215-557464d3965c"/>
+    <skos:member rdf:resource="http://localhost:8000/1fdcabc4-7a65-474e-ad8d-2e232c3a9275"/>
+    <skos:member rdf:resource="http://localhost:8000/030989f3-8f61-4cdf-b223-a57a4bf96708"/>
+    <skos:member rdf:resource="http://localhost:8000/f48e8513-79ce-4fb2-979b-e1a85a47084a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/79735812-02f7-4444-ba0e-fe633dabd357">
+    <skos:member rdf:resource="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7"/>
+    <skos:member rdf:resource="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2"/>
+    <skos:member rdf:resource="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/f82fbda2-6ac9-4033-b0b1-20c42934e8d7">
+    <skos:member rdf:resource="http://localhost:8000/efa59201-f51f-4893-bebd-143ae7b2129a"/>
+    <skos:member rdf:resource="http://localhost:8000/422c03e1-ef8f-4893-87bd-35f6b0edcc74"/>
+    <skos:member rdf:resource="http://localhost:8000/9be054db-3e31-4f2c-8bfe-94085afc0ab0"/>
+    <skos:member rdf:resource="http://localhost:8000/069e2583-d525-4ec6-b640-9a8ce23f6400"/>
+    <skos:member rdf:resource="http://localhost:8000/2779cf39-bb40-484b-9323-a1a21003fc49"/>
+    <skos:member rdf:resource="http://localhost:8000/081853e6-2f5d-4908-b184-c443b1b9342f"/>
+    <skos:member rdf:resource="http://localhost:8000/b3f2644f-2255-4636-b039-f71f3a702d83"/>
+    <skos:member rdf:resource="http://localhost:8000/80c5a889-9067-4a0c-8188-6b2cf90d8a81"/>
+    <skos:member rdf:resource="http://localhost:8000/9abc1158-192f-49ff-a902-9558c2844a5c"/>
+    <skos:member rdf:resource="http://localhost:8000/a6376c3b-2286-402c-a53b-7e16c86560ce"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/28f988f0-0622-4869-a881-736f1270b2c2">
+    <skos:member rdf:resource="http://localhost:8000/d4edc190-a451-46df-a641-ea0dbb86ed6a"/>
+    <skos:member rdf:resource="http://localhost:8000/32c5c0ec-bb87-4446-b9c3-4cae25372850"/>
+    <skos:member rdf:resource="http://localhost:8000/156d185a-c07f-460b-82fe-84bdde5f106b"/>
+    <skos:member rdf:resource="http://localhost:8000/30da5510-2ee1-473f-91fb-b9436730e176"/>
+    <skos:member rdf:resource="http://localhost:8000/74af34f0-a6d4-4895-8794-b1da01c63b4b"/>
+    <skos:member rdf:resource="http://localhost:8000/a815bc8f-3fa4-4227-98a4-63b295d5ee87"/>
+    <skos:member rdf:resource="http://localhost:8000/a4d37e5a-13fb-4212-bce8-7b80f9c68c63"/>
+    <skos:member rdf:resource="http://localhost:8000/28dff3a8-407e-4db4-8b60-4e5f66e3262c"/>
+    <skos:member rdf:resource="http://localhost:8000/bbef202c-f62d-4ae4-88cc-c34324709be5"/>
+    <skos:member rdf:resource="http://localhost:8000/3317ccb1-dcdf-49be-8238-e57530e7264a"/>
+    <skos:member rdf:resource="http://localhost:8000/e7d75d09-c62e-478a-8010-5c4d8df8036e"/>
+    <skos:member rdf:resource="http://localhost:8000/c28f215d-cabd-4a5f-a1df-05ae07d1436f"/>
+    <skos:member rdf:resource="http://localhost:8000/7a8ce7ad-c48d-4627-ac09-16da23bc51b0"/>
+    <skos:member rdf:resource="http://localhost:8000/faef8d85-2393-4264-b385-5121a82c7039"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://localhost:8000/40e56980-c918-403e-85ad-c49e5516784b">
+    <skos:member rdf:resource="http://localhost:8000/24970182-83a5-440a-be72-35556c91a1fc"/>
+    <skos:member rdf:resource="http://localhost:8000/b86b6670-f7f8-48f7-8b05-d28e8a33910e"/>
+    <skos:member rdf:resource="http://localhost:8000/ed6c611a-e0a7-4141-8af7-e5f738400d6f"/>
+    <skos:member rdf:resource="http://localhost:8000/00bb0f3c-adf1-4e53-9d80-5983e8deabb9"/>
+    <skos:member rdf:resource="http://localhost:8000/f3ca409d-72dc-4a1d-ab0d-ed6535158d18"/>
+    <skos:member rdf:resource="http://localhost:8000/997ee459-0c8c-4f01-8f16-8b644c41d10c"/>
+    <skos:member rdf:resource="http://localhost:8000/52a1ded2-06c5-40c1-a564-ac64a8ac4a56"/>
+    <skos:member rdf:resource="http://localhost:8000/3344b74d-ef93-48bb-95b9-7f3912e6c692"/>
+    <skos:member rdf:resource="http://localhost:8000/a91efdbf-130a-4606-8134-8309c743ee63"/>
+    <skos:member rdf:resource="http://localhost:8000/dc99713a-5bdc-4d43-8cff-ec8dc92390b9"/>
+    <skos:member rdf:resource="http://localhost:8000/dd13bd8d-ea7c-42ca-bebc-4d05e010afef"/>
+    <skos:member rdf:resource="http://localhost:8000/6ed44a10-f319-48d9-ad5e-f310750e88ae"/>
+    <skos:member rdf:resource="http://localhost:8000/43cd574b-5a26-479d-9c45-9b66b73e1e89"/>
+    <skos:member rdf:resource="http://localhost:8000/e0095e80-60b7-4938-b1ec-dd407c8a9124"/>
+    <skos:member rdf:resource="http://localhost:8000/25004069-9428-418d-bef5-0edc5e71467d"/>
+  </rdf:Description>
+</rdf:RDF>

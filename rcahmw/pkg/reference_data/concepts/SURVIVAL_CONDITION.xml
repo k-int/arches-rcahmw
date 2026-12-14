@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1">
+    <dcterms:title xml:lang="en">{"id": "647a7cb2-2965-4bc7-a651-d245cce8af0e", "value": "HEDS Survival Condition"}</dcterms:title>
+    <dcterms:title xml:lang="cy">{"id": "f427a6bd-723d-4770-8bd4-a17e33d65731", "value": "CYFLWR GOROESI"}</dcterms:title>
+    <dcterms:description xml:lang="en">{"id": "e656867b-4c1f-4141-b2d1-0c1e12dc29f0", "value": "An overall snapshot assessment of the current or last known broad condition status of a monument in relation to the general survival of such monuments for the period they represent. Different parts of the monument may be better preserved than others and this should be used as a general overarching term considering percentage of survival, ease of monument identification as well as age of site."}</dcterms:description>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/93975f90-eadd-4e00-b1e3-8358ca4f70ea"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/3c3632ce-0603-4d6e-9c7a-bf55312c8ddd"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/3664ac2d-53ae-4a50-9b88-044b1501669d"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/0af5d618-1554-4037-8ace-0d1cc6a4ff72"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/ba3ca987-440a-4720-ae70-eac68b4c0b96"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/155f7e0d-7d1f-4c9d-b642-bf1e77cd1368"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/2050fd51-a5ca-4ec4-ab8c-a07fab9f3adc"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/a30403c9-d249-49f9-84c0-6062bde260a8"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/27ebe9fc-7147-49f8-a427-259238bdefa6"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/2713a30b-a02e-46df-8bb3-3de8f8fba787"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/ee54f980-60df-4828-a2bd-57090cd281a6"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/6e664a74-a1a0-4a33-a9e1-8d2acee70e19"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/93975f90-eadd-4e00-b1e3-8358ca4f70ea">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "31b09944-37d3-4cdd-9f43-faa636cc7f43", "value": "INTACT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "22e034e6-4687-44f8-a719-72defc4d62fa", "value": "CYFAN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "bf80e3cd-ac6f-4a9d-aae7-b1981e9e9fe9", "value": "All of the features of interest are well preserved for the period they represent and the original form can be established."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "b0dd17fc-5d45-4e81-afd9-9cc22ea3ee2f", "value": "1"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3c3632ce-0603-4d6e-9c7a-bf55312c8ddd">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "c4d48b18-bd20-4e2c-83bb-d76b09cb3a01", "value": "NEAR INTACT"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "53d8f33f-4ef3-41cb-81ce-623ff0955784", "value": "BRON \u00c2 BOD YN GYFAN"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "77f93a2c-700b-4557-842a-ee850b6abccf", "value": "Nearly all of the features of interest are well preserved for the period they represent, however, some features may be damaged or be obscured by later alterations or additions. Sufficient features survive to allow the original form to be established."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "c2074e6f-b325-4334-92be-42b53a7cb5b3", "value": "2"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/3664ac2d-53ae-4a50-9b88-044b1501669d">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "eb78f93d-956b-4e12-9dc3-d37f6ea80034", "value": "DAMAGED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "691639a6-de07-490c-92cd-499496e13e1e", "value": "DIFRODWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e92c88f7-7d88-4990-8ee7-53730398b99a", "value": "Decay or damage to most of the original features during the passage of time is apparent and/or some significant features are missing. Some of its original form can no longer be established. NOTE: The use of the term damaged does not necessarily relate to wilful damage or vandalism."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "90059f97-2b8a-4444-8ceb-41a5b5480eb0", "value": "3"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/0af5d618-1554-4037-8ace-0d1cc6a4ff72">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "8f8dddca-8f7c-4cd2-853c-2bc88e8b2819", "value": "NEAR DESTROYED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "4518fb82-2f06-480b-bb2b-8b4da4dc8711", "value": "BRON \u00c2\u2019I DDINISTRIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "3536fc7c-8bf3-45cd-8705-02f6f2424c5c", "value": "The majority of the features are destroyed and may only survive as buried remains or partially excavated features."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "beca7315-5ca3-4a05-86d6-b3fbef2da17e", "value": "4"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ba3ca987-440a-4720-ae70-eac68b4c0b96">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "6b19cca0-0dcc-488f-ac8c-f2c6957076a0", "value": "DESTROYED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "e79fe385-3fa9-403e-a7aa-3a9488004100", "value": "DINISTRIWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "21357a85-6352-4bde-b0d6-f79a4c10527f", "value": "All features are known to be completely destroyed. No further information can be gained from future investigation of the site. If buried features, foundations or basements remain, or potentially remain use Near Destroyed."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "65623dfe-1495-4bb7-a737-9e065ade5450", "value": "5"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/155f7e0d-7d1f-4c9d-b642-bf1e77cd1368">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "63c55c2f-96a0-49be-9774-fab30ba55829", "value": "CONVERTED or RE-USED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "aedfd750-739c-4119-aaf3-7ea78bd5801c", "value": "TROSWYD neu AILDDEFNYDDIO"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e9b3eafe-218d-40e4-bb76-368dde3435de", "value": "Site has been converted or reused for another purpose other than its original function e.g. Barn converted to a dwelling or quarry reused as a reservoir."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "8d7318fb-d679-49cb-a81f-c0668ce21938", "value": "6"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2050fd51-a5ca-4ec4-ab8c-a07fab9f3adc">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "54b9c7d1-e0db-4eca-b769-43365075f4be", "value": "EXCAVATED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "00b673bf-45fd-4045-9a5e-40959331837a", "value": "CLODDIWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6ab30a36-125c-4cdf-ba86-fdb0317b2be1", "value": "The feature or part thereof has been subjected to archaeological excavation. Where the whole feature has been excavated and is now therefore destroyed use Excavated rather than destroyed."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "19de8c71-2393-490b-ad69-229d4b22ad38", "value": "7"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/a30403c9-d249-49f9-84c0-6062bde260a8">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "7b8f0917-5544-49fc-ad98-2d0dacb5222d", "value": "MOVED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "b70d5f88-6ec4-47e8-9069-65007cb0d7f9", "value": "SYMUDWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "08ad4fbe-ae9d-4a6e-bbca-d427bf43559f", "value": "Applicable mostly to portable monuments or relocated monuments (may be moved FROM or moved TO). Should be used as a subsidiary term in conjunction with another term on the list if known."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "adbd54d4-2118-4547-a68e-1ffba75918ba", "value": "8"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/27ebe9fc-7147-49f8-a427-259238bdefa6">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "6c3602d7-b9e0-454a-b344-a43c4ec6bbae", "value": "RESTORED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "fc65f2bf-a27c-46fb-9bba-f732fdd97dea", "value": "ADFERWYD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "e5bd777d-e418-41d5-9ebf-502bc6a3a9b2", "value": "Work has been carried out on an archaeological site or monument to return it to its original condition and form, or that of a particular period in time."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "a3ca6855-faf4-4215-a34b-463b2696e689", "value": "9"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/2713a30b-a02e-46df-8bb3-3de8f8fba787">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "9ebd3ee6-397b-4811-8f77-0040986bf1cb", "value": "NOT APPLICABLE"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "6065d156-96b8-4237-aa13-916e83844072", "value": "DDIM YN GYMWYS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7f53aa67-5d80-455f-85c6-d952f3c68328", "value": "For use for intangible features such as Placename Evidence, Historical Events, Battlefields or natural features."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "600de644-2862-49a7-a658-8371b57a921c", "value": "10"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/ee54f980-60df-4828-a2bd-57090cd281a6">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "bb2ca84c-3ef9-431a-aadf-6a831464bc3f", "value": "NOT KNOWN"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "74c9cf95-55fb-4537-927f-ff88e1c2d1a1", "value": "ANHYSBYS"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "6fbb4ba8-3ada-4f1b-8065-dbaa77a6cdc0", "value": "No information available. Features of interest could not be investigated at the time of assessment for any reason or site could not be found."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "6cd28944-6d9e-402b-8e77-6c46cd87193b", "value": "11"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://localhost:8000/6e664a74-a1a0-4a33-a9e1-8d2acee70e19">
+    <skos:inScheme rdf:resource="http://localhost:8000/4e941705-04c8-495e-aa81-1351fd51a9c1"/>
+    <skos:prefLabel xml:lang="en">{"id": "7544d5fb-59e2-4aa7-9058-02c72323a5e4", "value": "NOT RECORDED"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="cy">{"id": "f78f9e06-bf57-4153-867a-c216e358b1e0", "value": "HEB EI GOFNOD"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "cf4a5db5-2172-443d-a6fd-3ea57d60b0bc", "value": "The Survival Condition for the site was not recorded at the time of survey."}</skos:scopeNote>
+    <arches:sortorder xml:lang="en">{"id": "4a7b0c9a-015f-400d-b0c3-402e8ac93722", "value": "12"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/c5480bf7-2dc0-4478-870a-6d2a1308fb3a">
+    <skos:prefLabel xml:lang="en">{"id": "29907858-c267-4df8-b1ad-8f5c05a0c33e", "value": "HEDS Survival Condition"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/93975f90-eadd-4e00-b1e3-8358ca4f70ea"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3c3632ce-0603-4d6e-9c7a-bf55312c8ddd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3664ac2d-53ae-4a50-9b88-044b1501669d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0af5d618-1554-4037-8ace-0d1cc6a4ff72"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ba3ca987-440a-4720-ae70-eac68b4c0b96"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/155f7e0d-7d1f-4c9d-b642-bf1e77cd1368"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2050fd51-a5ca-4ec4-ab8c-a07fab9f3adc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a30403c9-d249-49f9-84c0-6062bde260a8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/27ebe9fc-7147-49f8-a427-259238bdefa6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2713a30b-a02e-46df-8bb3-3de8f8fba787"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ee54f980-60df-4828-a2bd-57090cd281a6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6e664a74-a1a0-4a33-a9e1-8d2acee70e19"/>
+    </skos:member>
+  </skos:Collection>
+</rdf:RDF>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:arches="http://localhost:8000/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:ConceptScheme rdf:about="http://localhost:8000/57e25000-37eb-4565-9992-7f00a1cdbbb6">
+    <dcterms:title xml:lang="en">{"id": "ac9c6420-60aa-4d21-90b2-61d69d61ec2e", "value": "Use Phase Sequence Type"}</dcterms:title>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/c010964a-9a5c-44f9-8066-324f5d6f3b7a"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/83c1bfe6-cb45-4c15-9563-895af2bbb9ef"/>
+    <skos:hasTopConcept rdf:resource="http://localhost:8000/30b89569-32a9-4f41-ad4f-651ff6bf0dd1"/>
+  </skos:ConceptScheme>
+
+  <skos:Concept rdf:about="http://localhost:8000/c010964a-9a5c-44f9-8066-324f5d6f3b7a">
+    <skos:inScheme rdf:resource="http://localhost:8000/57e25000-37eb-4565-9992-7f00a1cdbbb6"/>
+    <skos:prefLabel xml:lang="en">{"id": "a8e35757-903d-457e-8387-96715fcce823", "value": "Original"}</skos:prefLabel>
+    <arches:sortorder xml:lang="en">{"id": "73f1cf25-87bb-4803-a9dc-8d1f1b504ace", "value": "1"}</arches:sortorder>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/83c1bfe6-cb45-4c15-9563-895af2bbb9ef">
+    <skos:inScheme rdf:resource="http://localhost:8000/57e25000-37eb-4565-9992-7f00a1cdbbb6"/>
+    <skos:prefLabel xml:lang="en">{"id": "295f92d8-2d5b-4627-b639-3f6c73ad8116", "value": "Later"}</skos:prefLabel>
+    <arches:sortorder xml:lang="en">{"id": "d5b19071-601e-4605-a7ea-5bba8dd7db93", "value": "2"}</arches:sortorder>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/30b89569-32a9-4f41-ad4f-651ff6bf0dd1">
+    <skos:inScheme rdf:resource="http://localhost:8000/57e25000-37eb-4565-9992-7f00a1cdbbb6"/>
+    <skos:prefLabel xml:lang="en">{"id": "b77d80ad-2562-419b-ade2-fff2e3548013", "value": "Current"}</skos:prefLabel>
+    <arches:sortorder xml:lang="en">{"id": "b9ecf076-d798-42e9-b95c-a88866d63e79", "value": "3"}</arches:sortorder>
+  </skos:Concept>
+
+  <skos:Collection rdf:about="http://localhost:8000/b40db9f7-4986-4fcf-9a98-dcd2eda951d2">
+    <skos:prefLabel xml:lang="en">{"id": "dd6fff97-9ac6-4da2-ba7b-e3cb2bb2f1a9", "value": "Use Phase Sequence Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c010964a-9a5c-44f9-8066-324f5d6f3b7a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/83c1bfe6-cb45-4c15-9563-895af2bbb9ef"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/30b89569-32a9-4f41-ad4f-651ff6bf0dd1"/>
+    </skos:member>
+  </skos:Collection>
+</rdf:RDF>

@@ -9,12 +9,12 @@
 <!-- Make Baptism Pool preferred label for Immersion Font and add external and internal baptism pool children -->
 
 <skos:ConceptScheme rdf:about="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8">
-    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://www.archesproject.org/488e13fb-62d5-3943-a915-dfa4187fe8e8"}</dcterms:identifier>
+    <dcterms:identifier xml:lang="en">{"id": "e1569128-e15b-4fc6-a868-61665d93a753", "value": "http://purl.org/heritagedata/schemes/eh_com"}</dcterms:identifier>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7"/>
 </skos:ConceptScheme>
 
 <skos:Concept rdf:about="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7">
-    <dcterms:identifier xml:lang="en">{"id": "ced064c1-04da-41d8-ad0e-efad1d136e4e", "value": "http://purl.org/heritagedata/schemes/eh_com/concepts/137788"}</dcterms:identifier>
+    <dcterms:identifier xml:lang="en">{"id": "dbcb5110-724f-4a37-9f43-3913d0cdf4f7", "value": "http://purl.org/heritagedata/schemes/eh_com/concepts/137774"}</dcterms:identifier>
     <skos:scopeNote xml:lang="en">{"id": "6b09d431-c72d-4f75-9c51-9a388556b3e7", "value": "Accessories used in furnishing and embellishing a building or structure."}</skos:scopeNote>
     <skos:prefLabel xml:lang="en">{"id": "5da06b53-92e4-43e1-8221-db97d04154e9", "value": "Fixtures And Fittings"}</skos:prefLabel>
     <skos:inScheme rdf:resource="http://localhost:8000/488e13fb-62d5-3943-a915-dfa4187fe8e8"/>
@@ -52,7 +52,7 @@
 </skos:Concept>
 
 <skos:Collection rdf:about="http://localhost:8000/1a161d2b-5887-4ad2-800e-ffa073f3b2bd">
-    <skos:prefLabel xml:lang="en">{"id": "45f3157e-cfb5-407d-8565-6f910581e281", "value": "FISH Components Thesaurus"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "b1db45d9-b7bf-4423-a27c-f5262cc14a67", "value": "FISH Components Thesaurus"}</skos:prefLabel>
     
     <skos:member>
         <skos:Concept rdf:about="http://localhost:8000/7d06de13-0010-331d-8467-b25ded7a57b7">
@@ -60,8 +60,8 @@
                 <skos:Concept rdf:about="http://localhost:8000/fb278851-9d06-380f-a0f4-d59ca5d5c669">
                     <skos:member>
                         <skos:Concept rdf:about="http://localhost:8000/8e44a107-44fa-3cb9-8ece-6264befadeb3">
-                            <skos:member rdf:resource="49846c7f-8fa3-4757-b777-235b894436f7"/>
-                            <skos:member rdf:resource="26d3e937-6048-4899-8e9a-93a9aad3d3cd"/>
+                            <skos:member rdf:resource="http://localhost:8000/49846c7f-8fa3-4757-b777-235b894436f7"/>
+                            <skos:member rdf:resource="http://localhost:8000/26d3e937-6048-4899-8e9a-93a9aad3d3cd"/>
                         </skos:Concept>
                     </skos:member>
                 </skos:Concept>        

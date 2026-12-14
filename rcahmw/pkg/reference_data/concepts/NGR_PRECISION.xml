@@ -6,7 +6,8 @@
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
   <skos:ConceptScheme rdf:about="http://localhost:8000/2e9fe666-a735-418c-9793-462bf04a2350">
-    <dcterms:title xml:lang="en">{"id": "cea8d1b5-1621-4d7e-aba6-99c0b9609dd3", "value": "NGR Precision"}</dcterms:title>
+    <dcterms:title xml:lang="en">{"id": "cea8d1b5-1621-4d7e-aba6-99c0b9609dd3", "value": "HEDS NGR Precision"}</dcterms:title>
+    <dcterms:title xml:lang="cy">{"id": "5b0d9a3e-7c41-4f8e-9d2a-3e6f1c8b4a72", "value": "DISGRIFIAD O FANWL-GYWIRDEB CYFEIRNODAU Y GRID CENEDLAETHOL"}</dcterms:title>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/b6bce7c1-b118-4caf-8f52-7853efce0cb3"/>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/515b31e9-124e-4a9c-9c84-a1dda65e9e57"/>
     <skos:hasTopConcept rdf:resource="http://localhost:8000/6fdd5044-f43f-4464-a0f4-2da2e6849dcc"/>
@@ -91,8 +92,7 @@
   </skos:Concept>
   
   <skos:Collection rdf:about="http://localhost:8000/66ad70c3-6739-4572-8ea7-bb7102772a93">
-    <skos:prefLabel xml:lang="en">{"id": "68c59f20-d8c6-4842-80f3-7e8dbf6aab74", "value":
-      "NGR Precision"}</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">{"id": "68c59f20-d8c6-4842-80f3-7e8dbf6aab74", "value": "HEDS NGR Precision"}</skos:prefLabel>
     <skos:member>
     <skos:Concept rdf:about="http://localhost:8000/b6bce7c1-b118-4caf-8f52-7853efce0cb3"/>
     </skos:member>
